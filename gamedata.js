@@ -7,7 +7,54 @@ window.FH_GAMEDATA = {
       "en": "Beast Tyrant",
       "zh": "獸王",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-beast-tyrant.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-beast-tyrant-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-beast-tyrant-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "berserker",
@@ -15,7 +62,54 @@ window.FH_GAMEDATA = {
       "en": "Berserker",
       "zh": "狂戰士",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-berserker.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-berserker-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-berserker-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "bladeswarm",
@@ -23,7 +117,54 @@ window.FH_GAMEDATA = {
       "en": "Bladeswarm",
       "zh": "刃蜂群",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-bladeswarm.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-bladeswarm-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-bladeswarm-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "brute",
@@ -31,7 +172,54 @@ window.FH_GAMEDATA = {
       "en": "Brute",
       "zh": "野蠻人",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-brute.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-brute-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-brute-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "cragheart",
@@ -39,7 +227,54 @@ window.FH_GAMEDATA = {
       "en": "Cragheart",
       "zh": "岩心",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-cragheart.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-cragheart-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-cragheart-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "doomstalker",
@@ -47,7 +282,54 @@ window.FH_GAMEDATA = {
       "en": "Doomstalker",
       "zh": "厄運獵手",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-doomstalker.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-doomstalker-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-doomstalker-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "elementalist",
@@ -55,7 +337,54 @@ window.FH_GAMEDATA = {
       "en": "Elementalist",
       "zh": "元素師",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-elementalist.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-elementalist-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-elementalist-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "mindthief",
@@ -63,7 +392,54 @@ window.FH_GAMEDATA = {
       "en": "Mindthief",
       "zh": "竊心者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-mindthief.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-mindthief-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-mindthief-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "nightshroud",
@@ -71,7 +447,54 @@ window.FH_GAMEDATA = {
       "en": "Nightshroud",
       "zh": "夜幕",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-nightshroud.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-nightshroud-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-nightshroud-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "plagueherald",
@@ -79,7 +502,54 @@ window.FH_GAMEDATA = {
       "en": "Plagueherald",
       "zh": "瘟疫使者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-plagueherald.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-plagueherald-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-plagueherald-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "quartermaster",
@@ -87,7 +557,54 @@ window.FH_GAMEDATA = {
       "en": "Quartermaster",
       "zh": "軍需官",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-quartermaster.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-quartermaster-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-quartermaster-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "sawbones",
@@ -95,7 +612,54 @@ window.FH_GAMEDATA = {
       "en": "Sawbones",
       "zh": "鋸骨醫",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-sawbones.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-sawbones-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-sawbones-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "scoundrel",
@@ -103,7 +667,54 @@ window.FH_GAMEDATA = {
       "en": "Scoundrel",
       "zh": "惡棍",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-scoundrel.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-scoundrel-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-scoundrel-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "soothsinger",
@@ -111,7 +722,54 @@ window.FH_GAMEDATA = {
       "en": "Soothsinger",
       "zh": "吟遊詩人",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-soothsinger.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-soothsinger-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-soothsinger-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "spellweaver",
@@ -119,7 +777,54 @@ window.FH_GAMEDATA = {
       "en": "Spellweaver",
       "zh": "織法者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-spellweaver.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-spellweaver-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-spellweaver-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "summoner",
@@ -127,7 +832,54 @@ window.FH_GAMEDATA = {
       "en": "Summoner",
       "zh": "召喚師",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-summoner.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-summoner-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-summoner-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "sunkeeper",
@@ -135,7 +887,54 @@ window.FH_GAMEDATA = {
       "en": "Sunkeeper",
       "zh": "守日者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-sunkeeper.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-sunkeeper-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-sunkeeper-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "tinkerer",
@@ -143,7 +942,54 @@ window.FH_GAMEDATA = {
       "en": "Tinkerer",
       "zh": "工匠",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/gloomhaven/gh-tinkerer.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-tinkerer-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-tinkerer-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "diviner",
@@ -151,7 +997,54 @@ window.FH_GAMEDATA = {
       "en": "Diviner",
       "zh": "占卜師",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/forgotten-circles/fc-diviner.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-diviner-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-diviner-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "bannerspear",
@@ -159,7 +1052,54 @@ window.FH_GAMEDATA = {
       "en": "Banner Spear",
       "zh": "戰旗長矛",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-banner-spear.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-banner-spear-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-banner-spear-perks.png",
+      "perksList": [
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one 'Shield 1' rolling card",
+          "zh": "將 1 張 -1 替換為 1 張「護盾 1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one '+1 (Add +1 for each ally adjacent to target)' card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（目標相鄰每名友軍 +1）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one +1 (Disarm) card",
+          "zh": "加入 1 張「+1（繳械）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one +2 (Push 1) card",
+          "zh": "加入 1 張「+2（推擊 1）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two 'Heal 1, self' rolling cards",
+          "zh": "加入 2 張「治療 1，自身（滾動）」"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "At the end of each long rest, one ally within Range 3 may perform 'Move 2'",
+          "zh": "每次長休結束時，距離 3 內一名友軍可執行「移動 2」"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you open a door with a move ability, add +3 Move",
+          "zh": "每當你以移動能力開門時，獲得 +3 移動"
+        }
+      ]
     },
     {
       "id": "blinkblade",
@@ -167,7 +1107,64 @@ window.FH_GAMEDATA = {
       "en": "Blinkblade",
       "zh": "瞬刃者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-blinkblade.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-blinkblade-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-blinkblade-perks.png",
+      "perksList": [
+        {
+          "boxes": 1,
+          "en": "Remove one -2 card",
+          "zh": "移除 1 張 -2"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one -1 card with one +0 (Wound) card",
+          "zh": "將 1 張 -1 替換為 1 張「+0（流血）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one +1 (Immobilize) card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（定身）」"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one 'Place in active area: next attack +2 Attack' card",
+          "zh": "將 1 張 +0 替換為 1 張「置於啟動區：下次攻擊 +2」"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace two +1 cards with two +2 cards",
+          "zh": "將 2 張 +1 替換為 2 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one -1 (Gain 1 Time Token) card",
+          "zh": "加入 1 張「-1（獲得 1 時間標記）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one '+2 (Regenerate, self)' rolling card",
+          "zh": "加入 1 張「+2（再生，自身）（滾動）」"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you short rest, you may spend one item for no effect to refresh a different spent item",
+          "zh": "每當短休時，可消耗一件裝備（無效果）以重整另一件已消耗裝備"
+        },
+        {
+          "boxes": 1,
+          "en": "At the start of your first turn each scenario, you may perform 'Move 3'",
+          "zh": "每場劇本你的首回合開始時，可執行「移動 3」"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you would gain Immobilize, prevent the condition",
+          "zh": "每當你將獲得「定身」時，免疫該狀態"
+        }
+      ]
     },
     {
       "id": "boneshaper",
@@ -175,7 +1172,54 @@ window.FH_GAMEDATA = {
       "en": "Boneshaper",
       "zh": "塑骨師",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-boneshaper.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-boneshaper-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-boneshaper-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Replace one -1 card with one +0 (Curse) card",
+          "zh": "將 1 張 -1 替換為 1 張「+0（詛咒）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one -1 card with one +0 (Poison) card",
+          "zh": "將 1 張 -1 替換為 1 張「+0（中毒）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one +1 (Kill enemy to summon Shambling Skeleton) card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（擊殺敵人時召喚蹣跚骷髏）」"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one '+1 (Heal 1, ally)' rolling card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（治療 1，友軍）（滾動）」"
+        },
+        {
+          "boxes": 3,
+          "en": "Add two '+1 (Heal 1, self)' rolling cards",
+          "zh": "加入 2 張「+1（治療 1，自身）（滾動）」"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you long rest, you may perform 'Heal 2, self' and gain Poison",
+          "zh": "每當長休時，可執行「治療 2，自身」並獲得中毒"
+        },
+        {
+          "boxes": 1,
+          "en": "At the start of each scenario, you may play a level 1 card to summon a Shambling Skeleton",
+          "zh": "每場劇本開始時，可打出一張 1 級卡召喚一隻蹣跚骷髏"
+        }
+      ]
     },
     {
       "id": "crashingtide",
@@ -183,7 +1227,54 @@ window.FH_GAMEDATA = {
       "en": "Crashing Tide",
       "zh": "珊瑚",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-crashing-tide.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-crashing-tide-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-crashing-tide-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "deathwalker",
@@ -191,7 +1282,59 @@ window.FH_GAMEDATA = {
       "en": "Deathwalker",
       "zh": "行死徒",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-deathwalker.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-deathwalker-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-deathwalker-perks.png",
+      "perksList": [
+        {
+          "boxes": 1,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +1 (Curse) card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（詛咒）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one +2 (Dark) card",
+          "zh": "加入 1 張「+2（暗元素）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one 'Disarm' rolling and one 'Muddle' rolling card",
+          "zh": "加入 1 張「繳械（滾動）」與 1 張「混亂（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two 'Heal 1, ally' rolling cards",
+          "zh": "加入 2 張「治療 1，友軍（滾動）」"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects",
+          "zh": "無視劇本負面效果"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you long rest, you may move one Shadow up to 3 hexes",
+          "zh": "每當長休時，可將一個暗影移動最多 3 格"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you short rest, you may Consume Dark to perform 'Muddle, Range 3'",
+          "zh": "每當短休時，可消耗暗元素執行「混亂，射程 3」"
+        }
+      ]
     },
     {
       "id": "deepwraith",
@@ -199,7 +1342,54 @@ window.FH_GAMEDATA = {
       "en": "Deepwraith",
       "zh": "深淵幽靈",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-deepwraith.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-deepwraith-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-deepwraith-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "drifter",
@@ -207,7 +1397,59 @@ window.FH_GAMEDATA = {
       "en": "Drifter",
       "zh": "漂泊者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-drifter.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-drifter-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-drifter-perks.png",
+      "perksList": [
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one +2 (Immobilize) card",
+          "zh": "將 1 張 +0 替換為 1 張「+2（定身）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one +2 (Push 2) card",
+          "zh": "將 1 張 +0 替換為 1 張「+2（推擊 2）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one +3 card",
+          "zh": "加入 1 張 +3"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and add one +1 card",
+          "zh": "無視劇本負面效果並加入 1 張 +1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and add one +1 card",
+          "zh": "無視裝備負面效果並加入 1 張 +1"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you long rest, you may move one of your character tokens backward 1 slot",
+          "zh": "每當長休時，可將你的一枚角色指示物向後移動 1 格"
+        },
+        {
+          "boxes": 1,
+          "en": "At the end of each scenario, you may discard up to two loot cards to draw that many new loot cards",
+          "zh": "每場劇本結束時，可棄掉最多 2 張戰利品卡並重抽等量戰利品卡"
+        }
+      ]
     },
     {
       "id": "frozenfist",
@@ -215,7 +1457,54 @@ window.FH_GAMEDATA = {
       "en": "Frozen Fist",
       "zh": "霜拳",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-frozen-fist.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-frozen-fist-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-frozen-fist-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "geminate",
@@ -223,7 +1512,59 @@ window.FH_GAMEDATA = {
       "en": "Geminate",
       "zh": "雙生體",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-geminate.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-geminate-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-geminate-perks.png",
+      "perksList": [
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +0 (Consume any element: +2 Attack) card",
+          "zh": "將 1 張 -1 替換為 1 張「+0（消耗任一元素：+2 攻擊）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one +1 (Poison) card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（中毒）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace one +0 card with one +1 (Wound) card",
+          "zh": "將 1 張 +0 替換為 1 張「+1（流血）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Replace two +0 cards with two 'Pierce 3' rolling cards",
+          "zh": "將 2 張 +0 替換為 2 張「穿刺 3（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add one '2x (Brittle, self)' card",
+          "zh": "加入 1 張「2x（脆弱，自身）」"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects",
+          "zh": "無視劇本負面效果"
+        },
+        {
+          "boxes": 1,
+          "en": "Whenever you short rest, you may remove one negative condition from one ally within Range 3",
+          "zh": "每當短休時，可移除距離 3 內一名友軍的 1 個負面狀態"
+        },
+        {
+          "boxes": 1,
+          "en": "Once each scenario, when you give yourself a negative condition, give it to an enemy within Range 2 instead",
+          "zh": "每場劇本一次，當你使自身獲得負面狀態時，改為施加給距離 2 內一名敵人"
+        }
+      ]
     },
     {
       "id": "hive",
@@ -231,7 +1572,54 @@ window.FH_GAMEDATA = {
       "en": "Hive",
       "zh": "蜂巢 / 稜鏡",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-hive.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-hive-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-hive-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "infuser",
@@ -239,7 +1627,54 @@ window.FH_GAMEDATA = {
       "en": "Infuser",
       "zh": "星界",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-infuser.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-infuser-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-infuser-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "metalmosaic",
@@ -247,7 +1682,54 @@ window.FH_GAMEDATA = {
       "en": "Metal Mosaic",
       "zh": "鑽頭",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-metal-mosaic.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-metal-mosaic-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-metal-mosaic-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "painconduit",
@@ -255,7 +1737,54 @@ window.FH_GAMEDATA = {
       "en": "Pain Conduit",
       "zh": "枷鎖",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-pain-conduit.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-pain-conduit-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-pain-conduit-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "pyroclast",
@@ -263,7 +1792,54 @@ window.FH_GAMEDATA = {
       "en": "Pyroclast",
       "zh": "碎屑炎魔",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-pyroclast.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-pyroclast-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-pyroclast-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "shattersong",
@@ -271,7 +1847,54 @@ window.FH_GAMEDATA = {
       "en": "Shattersong",
       "zh": "碎歌者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-shattersong.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-shattersong-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-shattersong-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "snowdancer",
@@ -279,7 +1902,54 @@ window.FH_GAMEDATA = {
       "en": "Snowdancer",
       "zh": "雪舞者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-snowdancer.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-snowdancer-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-snowdancer-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "trapper",
@@ -287,7 +1957,54 @@ window.FH_GAMEDATA = {
       "en": "Trapper",
       "zh": "陷阱師",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/frosthaven/fh-trapper.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-trapper-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-trapper-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "demolitionist",
@@ -295,7 +2012,54 @@ window.FH_GAMEDATA = {
       "en": "Demolitionist",
       "zh": "爆破專家",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/jaws-of-the-lion/jl-demolitionist-front.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-demolitionist-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-demolitionist-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "hatchet",
@@ -303,7 +2067,54 @@ window.FH_GAMEDATA = {
       "en": "Hatchet",
       "zh": "飛斧手",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/jaws-of-the-lion/jl-hatchet-front.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-hatchet-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-hatchet-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "redguard",
@@ -311,7 +2122,54 @@ window.FH_GAMEDATA = {
       "en": "Red Guard",
       "zh": "赤衛軍",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/jaws-of-the-lion/jl-red-guard-front.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-red-guard-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-red-guard-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     },
     {
       "id": "voidwarden",
@@ -319,7 +2177,54 @@ window.FH_GAMEDATA = {
       "en": "Voidwarden",
       "zh": "虛空守望者",
       "mat": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-mats/jaws-of-the-lion/jl-voidwarden-front.png",
-      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-voidwarden-perks.png"
+      "perks": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/character-perks/frosthaven/fh-voidwarden-perks.png",
+      "perksList": [
+        {
+          "boxes": 2,
+          "en": "Remove two -1 cards",
+          "zh": "移除 2 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Replace one -2 card with one +0 card",
+          "zh": "將 1 張 -2 替換為 1 張 +0"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one -1 card with one +1 card",
+          "zh": "將 1 張 -1 替換為 1 張 +1"
+        },
+        {
+          "boxes": 3,
+          "en": "Replace one +0 card with one +2 card",
+          "zh": "將 1 張 +0 替換為 1 張 +2"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two +1 rolling cards",
+          "zh": "加入 2 張「+1（滾動）」"
+        },
+        {
+          "boxes": 2,
+          "en": "Add two class condition / element rolling cards",
+          "zh": "加入 2 張職業狀態 / 元素（滾動）卡"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore scenario effects and remove one -1 card",
+          "zh": "無視劇本負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 1,
+          "en": "Ignore item -1 effects and remove one -1 card",
+          "zh": "無視裝備負面效果並移除 1 張 -1"
+        },
+        {
+          "boxes": 2,
+          "en": "Class passive mastery perk (Long rest / Scenario start bonus)",
+          "zh": "職業專屬被動專精（長休 / 開場增益）"
+        }
+      ]
     }
   ],
   "items": {
@@ -330,7 +2235,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass-back.png",
+      "numInt": 1,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "1": {
       "num": "001",
@@ -339,7 +2253,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass-back.png",
+      "numInt": 1,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "002": {
       "num": "002",
@@ -348,7 +2271,16 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet-back.png",
+      "numInt": 2,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "2": {
       "num": "002",
@@ -357,7 +2289,16 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet-back.png",
+      "numInt": 2,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "003": {
       "num": "003",
@@ -366,7 +2307,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak-back.png",
+      "numInt": 3,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "3": {
       "num": "003",
@@ -375,7 +2325,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak-back.png",
+      "numInt": 3,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "004": {
       "num": "004",
@@ -384,7 +2343,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor-back.png",
+      "numInt": 4,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "4": {
       "num": "004",
@@ -393,7 +2361,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor-back.png",
+      "numInt": 4,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "005": {
       "num": "005",
@@ -402,7 +2379,16 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots-back.png",
+      "numInt": 5,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "5": {
       "num": "005",
@@ -411,7 +2397,16 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots-back.png",
+      "numInt": 5,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "006": {
       "num": "006",
@@ -420,7 +2415,16 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers-back.png",
+      "numInt": 6,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "6": {
       "num": "006",
@@ -429,7 +2433,16 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers-back.png",
+      "numInt": 6,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "007": {
       "num": "007",
@@ -438,7 +2451,16 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow-back.png",
+      "numInt": 7,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 2
+        },
+        "herbs": {}
+      }
     },
     "7": {
       "num": "007",
@@ -447,7 +2469,16 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow-back.png",
+      "numInt": 7,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 2
+        },
+        "herbs": {}
+      }
     },
     "008": {
       "num": "008",
@@ -456,7 +2487,17 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear-back.png",
+      "numInt": 8,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "8": {
       "num": "008",
@@ -465,7 +2506,17 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear-back.png",
+      "numInt": 8,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "009": {
       "num": "009",
@@ -474,7 +2525,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter-back.png",
+      "numInt": 9,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "9": {
       "num": "009",
@@ -483,7 +2544,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter-back.png",
+      "numInt": 9,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "010": {
       "num": "010",
@@ -492,7 +2563,16 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield-back.png",
+      "numInt": 10,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "10": {
       "num": "010",
@@ -501,7 +2581,16 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield-back.png",
+      "numInt": 10,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "011": {
       "num": "011",
@@ -510,7 +2599,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm-back.png",
+      "numInt": 11,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "11": {
       "num": "011",
@@ -519,7 +2618,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm-back.png",
+      "numInt": 11,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "012": {
       "num": "012",
@@ -528,7 +2637,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor-back.png",
+      "numInt": 12,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "12": {
       "num": "012",
@@ -537,7 +2655,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor-back.png",
+      "numInt": 12,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "013": {
       "num": "013",
@@ -546,7 +2673,16 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers-back.png",
+      "numInt": 13,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "13": {
       "num": "013",
@@ -555,7 +2691,16 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers-back.png",
+      "numInt": 13,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "014": {
       "num": "014",
@@ -564,7 +2709,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword-back.png",
+      "numInt": 14,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "14": {
       "num": "014",
@@ -573,7 +2728,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword-back.png",
+      "numInt": 14,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "015": {
       "num": "015",
@@ -582,7 +2747,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield-back.png",
+      "numInt": 15,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {},
+        "reqItem": "010"
+      }
     },
     "15": {
       "num": "015",
@@ -591,7 +2767,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield-back.png",
+      "numInt": 15,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {},
+        "reqItem": "010"
+      }
     },
     "016": {
       "num": "016",
@@ -600,7 +2787,19 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet-back.png",
+      "numInt": 16,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "002"
+      }
     },
     "16": {
       "num": "016",
@@ -609,7 +2808,19 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet-back.png",
+      "numInt": 16,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "002"
+      }
     },
     "017": {
       "num": "017",
@@ -618,7 +2829,19 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor-back.png",
+      "numInt": 17,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        },
+        "reqItem": "004"
+      }
     },
     "17": {
       "num": "017",
@@ -627,7 +2850,19 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor-back.png",
+      "numInt": 17,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        },
+        "reqItem": "004"
+      }
     },
     "018": {
       "num": "018",
@@ -636,7 +2871,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots-back.png",
+      "numInt": 18,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "18": {
       "num": "018",
@@ -645,7 +2890,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots-back.png",
+      "numInt": 18,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "019": {
       "num": "019",
@@ -654,7 +2909,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer-back.png",
+      "numInt": 19,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "19": {
       "num": "019",
@@ -663,7 +2928,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer-back.png",
+      "numInt": 19,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "020": {
       "num": "020",
@@ -672,7 +2947,17 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow-back.png",
+      "numInt": 20,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "007"
+      }
     },
     "20": {
       "num": "020",
@@ -681,7 +2966,17 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow-back.png",
+      "numInt": 20,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "007"
+      }
     },
     "021": {
       "num": "021",
@@ -690,7 +2985,16 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood-back.png",
+      "numInt": 21,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "21": {
       "num": "021",
@@ -699,7 +3003,16 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood-back.png",
+      "numInt": 21,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "022": {
       "num": "022",
@@ -708,7 +3021,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor-back.png",
+      "numInt": 22,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3
+        },
+        "herbs": {},
+        "reqItem": "012"
+      }
     },
     "22": {
       "num": "022",
@@ -717,7 +3040,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor-back.png",
+      "numInt": 22,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3
+        },
+        "herbs": {},
+        "reqItem": "012"
+      }
     },
     "023": {
       "num": "023",
@@ -726,7 +3059,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves-back.png",
+      "numInt": 23,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "23": {
       "num": "023",
@@ -735,7 +3078,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves-back.png",
+      "numInt": 23,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "024": {
       "num": "024",
@@ -744,7 +3097,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade-back.png",
+      "numInt": 24,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "24": {
       "num": "024",
@@ -753,7 +3117,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade-back.png",
+      "numInt": 24,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "025": {
       "num": "025",
@@ -762,7 +3137,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter-back.png",
+      "numInt": 25,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1
+        },
+        "reqItem": "009"
+      }
     },
     "25": {
       "num": "025",
@@ -771,7 +3156,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter-back.png",
+      "numInt": 25,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1
+        },
+        "reqItem": "009"
+      }
     },
     "026": {
       "num": "026",
@@ -780,7 +3175,19 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses-back.png",
+      "numInt": 26,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Rockroot": 1
+        },
+        "reqItem": "001"
+      }
     },
     "26": {
       "num": "026",
@@ -789,7 +3196,19 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses-back.png",
+      "numInt": 26,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Rockroot": 1
+        },
+        "reqItem": "001"
+      }
     },
     "027": {
       "num": "027",
@@ -798,7 +3217,19 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding-back.png",
+      "numInt": 27,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "003"
+      }
     },
     "27": {
       "num": "027",
@@ -807,7 +3238,19 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding-back.png",
+      "numInt": 27,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "003"
+      }
     },
     "028": {
       "num": "028",
@@ -816,7 +3259,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots-back.png",
+      "numInt": 28,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {},
+        "reqItem": "005"
+      }
     },
     "28": {
       "num": "028",
@@ -825,7 +3278,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots-back.png",
+      "numInt": 28,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {},
+        "reqItem": "005"
+      }
     },
     "029": {
       "num": "029",
@@ -834,7 +3297,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe-back.png",
+      "numInt": 29,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "29": {
       "num": "029",
@@ -843,7 +3316,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe-back.png",
+      "numInt": 29,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "030": {
       "num": "030",
@@ -852,7 +3335,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet-back.png",
+      "numInt": 30,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "30": {
       "num": "030",
@@ -861,7 +3354,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet-back.png",
+      "numInt": 30,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "031": {
       "num": "031",
@@ -870,7 +3373,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm-back.png",
+      "numInt": 31,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        },
+        "reqItem": "011"
+      }
     },
     "31": {
       "num": "031",
@@ -879,7 +3394,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm-back.png",
+      "numInt": 31,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        },
+        "reqItem": "011"
+      }
     },
     "032": {
       "num": "032",
@@ -888,7 +3415,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor-back.png",
+      "numInt": 32,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "32": {
       "num": "032",
@@ -897,7 +3434,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor-back.png",
+      "numInt": 32,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "033": {
       "num": "033",
@@ -906,7 +3453,19 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots-back.png",
+      "numInt": 33,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "33": {
       "num": "033",
@@ -915,7 +3474,19 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots-back.png",
+      "numInt": 33,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "034": {
       "num": "034",
@@ -924,7 +3495,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb-back.png",
+      "numInt": 34,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "34": {
       "num": "034",
@@ -933,7 +3515,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb-back.png",
+      "numInt": 34,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "035": {
       "num": "035",
@@ -942,7 +3535,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield-back.png",
+      "numInt": 35,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {},
+        "reqItem": "015"
+      }
     },
     "35": {
       "num": "035",
@@ -951,7 +3555,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield-back.png",
+      "numInt": 35,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {},
+        "reqItem": "015"
+      }
     },
     "036": {
       "num": "036",
@@ -960,7 +3575,19 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet-back.png",
+      "numInt": 36,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        },
+        "reqItem": "016"
+      }
     },
     "36": {
       "num": "036",
@@ -969,7 +3596,19 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet-back.png",
+      "numInt": 36,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        },
+        "reqItem": "016"
+      }
     },
     "037": {
       "num": "037",
@@ -978,7 +3617,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak-back.png",
+      "numInt": 37,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "37": {
       "num": "037",
@@ -987,7 +3637,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak-back.png",
+      "numInt": 37,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "038": {
       "num": "038",
@@ -996,7 +3657,19 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes-back.png",
+      "numInt": 38,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "013"
+      }
     },
     "38": {
       "num": "038",
@@ -1005,7 +3678,19 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes-back.png",
+      "numInt": 38,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "013"
+      }
     },
     "039": {
       "num": "039",
@@ -1014,7 +3699,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe-back.png",
+      "numInt": 39,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        },
+        "reqItem": "024"
+      }
     },
     "39": {
       "num": "039",
@@ -1023,7 +3720,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe-back.png",
+      "numInt": 39,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        },
+        "reqItem": "024"
+      }
     },
     "040": {
       "num": "040",
@@ -1032,7 +3741,19 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow-back.png",
+      "numInt": 40,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1
+        },
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "020"
+      }
     },
     "40": {
       "num": "040",
@@ -1041,7 +3762,19 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow-back.png",
+      "numInt": 40,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1
+        },
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "020"
+      }
     },
     "041": {
       "num": "041",
@@ -1050,7 +3783,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm-back.png",
+      "numInt": 41,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "031"
+      }
     },
     "41": {
       "num": "041",
@@ -1059,7 +3804,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm-back.png",
+      "numInt": 41,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "031"
+      }
     },
     "042": {
       "num": "042",
@@ -1068,7 +3825,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor-back.png",
+      "numInt": 42,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "42": {
       "num": "042",
@@ -1077,7 +3844,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor-back.png",
+      "numInt": 42,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
     },
     "043": {
       "num": "043",
@@ -1086,7 +3863,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots-back.png",
+      "numInt": 43,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {},
+        "reqItem": "018"
+      }
     },
     "43": {
       "num": "043",
@@ -1095,7 +3883,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots-back.png",
+      "numInt": 43,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {},
+        "reqItem": "018"
+      }
     },
     "044": {
       "num": "044",
@@ -1104,7 +3903,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution-back.png",
+      "numInt": 44,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "44": {
       "num": "044",
@@ -1113,7 +3924,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution-back.png",
+      "numInt": 44,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "045": {
       "num": "045",
@@ -1122,7 +3945,20 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter-back.png",
+      "numInt": 45,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        },
+        "reqItem": "025"
+      }
     },
     "45": {
       "num": "045",
@@ -1131,7 +3967,20 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter-back.png",
+      "numInt": 45,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        },
+        "reqItem": "025"
+      }
     },
     "046": {
       "num": "046",
@@ -1140,7 +3989,20 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles-back.png",
+      "numInt": 46,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Rockroot": 1
+        },
+        "reqItem": "026"
+      }
     },
     "46": {
       "num": "046",
@@ -1149,7 +4011,20 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles-back.png",
+      "numInt": 46,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Rockroot": 1
+        },
+        "reqItem": "026"
+      }
     },
     "047": {
       "num": "047",
@@ -1158,7 +4033,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom-back.png",
+      "numInt": 47,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 2
+        }
+      }
     },
     "47": {
       "num": "047",
@@ -1167,7 +4053,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom-back.png",
+      "numInt": 47,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 2
+        }
+      }
     },
     "048": {
       "num": "048",
@@ -1176,7 +4073,19 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes-back.png",
+      "numInt": 48,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "48": {
       "num": "048",
@@ -1185,7 +4094,19 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes-back.png",
+      "numInt": 48,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "049": {
       "num": "049",
@@ -1194,7 +4115,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger-back.png",
+      "numInt": 49,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1,
+          "Axenut": 1
+        }
+      }
     },
     "49": {
       "num": "049",
@@ -1203,7 +4136,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger-back.png",
+      "numInt": 49,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1,
+          "Axenut": 1
+        }
+      }
     },
     "050": {
       "num": "050",
@@ -1212,7 +4157,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity-back.png",
+      "numInt": 50,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "50": {
       "num": "050",
@@ -1221,7 +4178,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity-back.png",
+      "numInt": 50,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "051a": {
       "num": "051a",
@@ -1230,7 +4199,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar-back.png",
+      "numInt": 51,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "51a": {
       "num": "051a",
@@ -1239,7 +4218,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar-back.png",
+      "numInt": 51,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "051b": {
       "num": "051b",
@@ -1248,7 +4237,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar-back.png",
+      "numInt": 51,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "51b": {
       "num": "051b",
@@ -1257,7 +4256,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar-back.png",
+      "numInt": 51,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "052a": {
       "num": "052a",
@@ -1266,7 +4275,18 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens-back.png",
+      "numInt": 52,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "52a": {
       "num": "052a",
@@ -1275,7 +4295,18 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens-back.png",
+      "numInt": 52,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "052b": {
       "num": "052b",
@@ -1284,7 +4315,18 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens-back.png",
+      "numInt": 52,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "52b": {
       "num": "052b",
@@ -1293,7 +4335,18 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens-back.png",
+      "numInt": 52,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "053a": {
       "num": "053a",
@@ -1302,7 +4355,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots-back.png",
+      "numInt": 53,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "53a": {
       "num": "053a",
@@ -1311,7 +4374,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots-back.png",
+      "numInt": 53,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "053b": {
       "num": "053b",
@@ -1320,7 +4393,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots-back.png",
+      "numInt": 53,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "53b": {
       "num": "053b",
@@ -1329,7 +4412,17 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots-back.png",
+      "numInt": 53,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "054a": {
       "num": "054a",
@@ -1338,7 +4431,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers-back.png",
+      "numInt": 54,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
     },
     "54a": {
       "num": "054a",
@@ -1347,7 +4451,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers-back.png",
+      "numInt": 54,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
     },
     "054b": {
       "num": "054b",
@@ -1356,7 +4471,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers-back.png",
+      "numInt": 54,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
     },
     "54b": {
       "num": "054b",
@@ -1365,7 +4491,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers-back.png",
+      "numInt": 54,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
     },
     "055a": {
       "num": "055a",
@@ -1374,7 +4511,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet-back.png",
+      "numInt": 55,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "55a": {
       "num": "055a",
@@ -1383,7 +4532,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet-back.png",
+      "numInt": 55,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "055b": {
       "num": "055b",
@@ -1392,7 +4553,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet-back.png",
+      "numInt": 55,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "55b": {
       "num": "055b",
@@ -1401,7 +4574,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet-back.png",
+      "numInt": 55,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "056a": {
       "num": "056a",
@@ -1410,7 +4595,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet-back.png",
+      "numInt": 56,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "56a": {
       "num": "056a",
@@ -1419,7 +4614,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet-back.png",
+      "numInt": 56,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "056b": {
       "num": "056b",
@@ -1428,7 +4633,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet-back.png",
+      "numInt": 56,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "56b": {
       "num": "056b",
@@ -1437,7 +4652,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet-back.png",
+      "numInt": 56,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "057a": {
       "num": "057a",
@@ -1446,7 +4671,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel-back.png",
+      "numInt": 57,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "57a": {
       "num": "057a",
@@ -1455,7 +4690,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel-back.png",
+      "numInt": 57,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "057b": {
       "num": "057b",
@@ -1464,7 +4709,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel-back.png",
+      "numInt": 57,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "57b": {
       "num": "057b",
@@ -1473,7 +4728,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel-back.png",
+      "numInt": 57,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "058a": {
       "num": "058a",
@@ -1482,7 +4747,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword-back.png",
+      "numInt": 58,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "58a": {
       "num": "058a",
@@ -1491,7 +4767,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword-back.png",
+      "numInt": 58,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "058b": {
       "num": "058b",
@@ -1500,7 +4787,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword-back.png",
+      "numInt": 58,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "58b": {
       "num": "058b",
@@ -1509,7 +4807,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword-back.png",
+      "numInt": 58,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
     },
     "059a": {
       "num": "059a",
@@ -1518,7 +4827,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise-back.png",
+      "numInt": 59,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "59a": {
       "num": "059a",
@@ -1527,7 +4848,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise-back.png",
+      "numInt": 59,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "059b": {
       "num": "059b",
@@ -1536,7 +4869,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise-back.png",
+      "numInt": 59,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "59b": {
       "num": "059b",
@@ -1545,7 +4890,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise-back.png",
+      "numInt": 59,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "060a": {
       "num": "060a",
@@ -1554,7 +4911,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets-back.png",
+      "numInt": 60,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 3
+        },
+        "herbs": {}
+      }
     },
     "60a": {
       "num": "060a",
@@ -1563,7 +4929,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets-back.png",
+      "numInt": 60,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 3
+        },
+        "herbs": {}
+      }
     },
     "060b": {
       "num": "060b",
@@ -1572,7 +4947,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets-back.png",
+      "numInt": 60,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 3
+        },
+        "herbs": {}
+      }
     },
     "60b": {
       "num": "060b",
@@ -1581,7 +4965,16 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets-back.png",
+      "numInt": 60,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 3
+        },
+        "herbs": {}
+      }
     },
     "061a": {
       "num": "061a",
@@ -1590,7 +4983,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell-back.png",
+      "numInt": 61,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "61a": {
       "num": "061a",
@@ -1599,7 +5002,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell-back.png",
+      "numInt": 61,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "061b": {
       "num": "061b",
@@ -1608,7 +5021,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell-back.png",
+      "numInt": 61,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "61b": {
       "num": "061b",
@@ -1617,7 +5040,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell-back.png",
+      "numInt": 61,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "062a": {
       "num": "062a",
@@ -1626,7 +5059,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots-back.png",
+      "numInt": 62,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "62a": {
       "num": "062a",
@@ -1635,7 +5079,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots-back.png",
+      "numInt": 62,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "062b": {
       "num": "062b",
@@ -1644,7 +5099,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots-back.png",
+      "numInt": 62,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "62b": {
       "num": "062b",
@@ -1653,7 +5119,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots-back.png",
+      "numInt": 62,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "063a": {
       "num": "063a",
@@ -1662,7 +5139,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers-back.png",
+      "numInt": 63,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "63a": {
       "num": "063a",
@@ -1671,7 +5159,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers-back.png",
+      "numInt": 63,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "063b": {
       "num": "063b",
@@ -1680,7 +5179,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers-back.png",
+      "numInt": 63,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "63b": {
       "num": "063b",
@@ -1689,7 +5199,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers-back.png",
+      "numInt": 63,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "064a": {
       "num": "064a",
@@ -1698,7 +5219,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator-back.png",
+      "numInt": 64,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "64a": {
       "num": "064a",
@@ -1707,7 +5240,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator-back.png",
+      "numInt": 64,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "064b": {
       "num": "064b",
@@ -1716,7 +5261,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator-back.png",
+      "numInt": 64,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "64b": {
       "num": "064b",
@@ -1725,7 +5282,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator-back.png",
+      "numInt": 64,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "065a": {
       "num": "065a",
@@ -1734,7 +5303,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder-back.png",
+      "numInt": 65,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "65a": {
       "num": "065a",
@@ -1743,7 +5323,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder-back.png",
+      "numInt": 65,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "065b": {
       "num": "065b",
@@ -1752,7 +5343,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder-back.png",
+      "numInt": 65,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "65b": {
       "num": "065b",
@@ -1761,7 +5363,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder-back.png",
+      "numInt": 65,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "066": {
       "num": "066",
@@ -1770,7 +5383,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life-back.png",
+      "numInt": 66,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "66": {
       "num": "066",
@@ -1779,7 +5404,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life-back.png",
+      "numInt": 66,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "067": {
       "num": "067",
@@ -1788,7 +5425,18 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses-back.png",
+      "numInt": 67,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
     },
     "67": {
       "num": "067",
@@ -1797,7 +5445,18 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses-back.png",
+      "numInt": 67,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
     },
     "068": {
       "num": "068",
@@ -1806,7 +5465,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor-back.png",
+      "numInt": 68,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "68": {
       "num": "068",
@@ -1815,7 +5484,17 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor-back.png",
+      "numInt": 68,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
     },
     "069": {
       "num": "069",
@@ -1824,7 +5503,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak-back.png",
+      "numInt": 69,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
     },
     "69": {
       "num": "069",
@@ -1833,7 +5523,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak-back.png",
+      "numInt": 69,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
     },
     "070": {
       "num": "070",
@@ -1842,7 +5543,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe-back.png",
+      "numInt": 70,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
     },
     "70": {
       "num": "070",
@@ -1851,7 +5563,18 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe-back.png",
+      "numInt": 70,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
     },
     "071": {
       "num": "071",
@@ -1860,7 +5583,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots-back.png",
+      "numInt": 71,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "71": {
       "num": "071",
@@ -1869,7 +5603,18 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots-back.png",
+      "numInt": 71,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "072": {
       "num": "072",
@@ -1878,7 +5623,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff-back.png",
+      "numInt": 72,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "72": {
       "num": "072",
@@ -1887,7 +5643,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff-back.png",
+      "numInt": 72,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
     },
     "073": {
       "num": "073",
@@ -1896,7 +5663,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton-back.png",
+      "numInt": 73,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "73": {
       "num": "073",
@@ -1905,7 +5684,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton-back.png",
+      "numInt": 73,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "074": {
       "num": "074",
@@ -1914,7 +5705,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades-back.png",
+      "numInt": 74,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Axenut": 1
+        }
+      }
     },
     "74": {
       "num": "074",
@@ -1923,7 +5726,19 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades-back.png",
+      "numInt": 74,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Axenut": 1
+        }
+      }
     },
     "075": {
       "num": "075",
@@ -1932,7 +5747,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet-back.png",
+      "numInt": 75,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
     },
     "75": {
       "num": "075",
@@ -1941,7 +5768,19 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet-back.png",
+      "numInt": 75,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
     },
     "076": {
       "num": "076",
@@ -1950,7 +5789,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command-back.png",
+      "numInt": 76,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "76": {
       "num": "076",
@@ -1959,7 +5808,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command-back.png",
+      "numInt": 76,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
     },
     "077": {
       "num": "077",
@@ -1968,7 +5827,17 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon-back.png",
+      "numInt": 77,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "77": {
       "num": "077",
@@ -1977,7 +5846,17 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon-back.png",
+      "numInt": 77,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "078": {
       "num": "078",
@@ -1986,7 +5865,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales-back.png",
+      "numInt": 78,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "78": {
       "num": "078",
@@ -1995,7 +5883,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales-back.png",
+      "numInt": 78,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
     },
     "079": {
       "num": "079",
@@ -2004,7 +5901,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl-back.png",
+      "numInt": 79,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "79": {
       "num": "079",
@@ -2013,7 +5921,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl-back.png",
+      "numInt": 79,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
     },
     "080": {
       "num": "080",
@@ -2022,7 +5941,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone-back.png",
+      "numInt": 80,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Rockroot": 2
+        }
+      }
     },
     "80": {
       "num": "080",
@@ -2031,7 +5959,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone-back.png",
+      "numInt": 80,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Rockroot": 2
+        }
+      }
     },
     "081": {
       "num": "081",
@@ -2040,7 +5977,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum-back.png",
+      "numInt": 81,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "81": {
       "num": "081",
@@ -2049,7 +5997,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum-back.png",
+      "numInt": 81,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
     },
     "082": {
       "num": "082",
@@ -2058,7 +6017,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube-back.png",
+      "numInt": 82,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "82": {
       "num": "082",
@@ -2067,7 +6036,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube-back.png",
+      "numInt": 82,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
     },
     "083": {
       "num": "083",
@@ -2076,7 +6055,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion-back.png",
+      "numInt": 83,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Axenut": 1
+        }
+      }
     },
     "83": {
       "num": "083",
@@ -2085,7 +6074,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion-back.png",
+      "numInt": 83,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Axenut": 1
+        }
+      }
     },
     "084": {
       "num": "084",
@@ -2094,7 +6093,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion-back.png",
+      "numInt": 84,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "84": {
       "num": "084",
@@ -2103,7 +6112,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion-back.png",
+      "numInt": 84,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "085": {
       "num": "085",
@@ -2112,7 +6131,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion-back.png",
+      "numInt": 85,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Flamefruit": 1
+        }
+      }
     },
     "85": {
       "num": "085",
@@ -2121,7 +6150,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion-back.png",
+      "numInt": 85,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Flamefruit": 1
+        }
+      }
     },
     "086": {
       "num": "086",
@@ -2130,7 +6169,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion-back.png",
+      "numInt": 86,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "86": {
       "num": "086",
@@ -2139,7 +6188,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion-back.png",
+      "numInt": 86,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "087": {
       "num": "087",
@@ -2148,7 +6207,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion-back.png",
+      "numInt": 87,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "87": {
       "num": "087",
@@ -2157,7 +6226,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion-back.png",
+      "numInt": 87,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "088": {
       "num": "088",
@@ -2166,7 +6245,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion-back.png",
+      "numInt": 88,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "88": {
       "num": "088",
@@ -2175,7 +6264,17 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion-back.png",
+      "numInt": 88,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "089": {
       "num": "089",
@@ -2184,7 +6283,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion-back.png",
+      "numInt": 89,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "89": {
       "num": "089",
@@ -2193,7 +6302,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion-back.png",
+      "numInt": 89,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "090": {
       "num": "090",
@@ -2202,7 +6321,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion-back.png",
+      "numInt": 90,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "90": {
       "num": "090",
@@ -2211,7 +6340,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion-back.png",
+      "numInt": 90,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "091": {
       "num": "091",
@@ -2220,7 +6359,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water-back.png",
+      "numInt": 91,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Snowthistle": 1,
+          "Arrowvine": 1
+        }
+      }
     },
     "91": {
       "num": "091",
@@ -2229,7 +6378,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water-back.png",
+      "numInt": 91,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Snowthistle": 1,
+          "Arrowvine": 1
+        }
+      }
     },
     "092": {
       "num": "092",
@@ -2238,7 +6397,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion-back.png",
+      "numInt": 92,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Corpsecap": 1
+        }
+      }
     },
     "92": {
       "num": "092",
@@ -2247,7 +6416,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion-back.png",
+      "numInt": 92,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Corpsecap": 1
+        }
+      }
     },
     "093": {
       "num": "093",
@@ -2256,7 +6435,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion-back.png",
+      "numInt": 93,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Flamefruit": 1
+        }
+      }
     },
     "93": {
       "num": "093",
@@ -2265,7 +6454,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion-back.png",
+      "numInt": 93,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Flamefruit": 1
+        }
+      }
     },
     "094": {
       "num": "094",
@@ -2274,7 +6473,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion-back.png",
+      "numInt": 94,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Corpsecap": 1
+        }
+      }
     },
     "94": {
       "num": "094",
@@ -2283,7 +6492,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion-back.png",
+      "numInt": 94,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Corpsecap": 1
+        }
+      }
     },
     "095": {
       "num": "095",
@@ -2292,7 +6511,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial-back.png",
+      "numInt": 95,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "95": {
       "num": "095",
@@ -2301,7 +6530,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial-back.png",
+      "numInt": 95,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 1,
+          "Rockroot": 1
+        }
+      }
     },
     "096": {
       "num": "096",
@@ -2310,7 +6549,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial-back.png",
+      "numInt": 96,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Corpsecap": 1
+        }
+      }
     },
     "96": {
       "num": "096",
@@ -2319,7 +6568,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial-back.png",
+      "numInt": 96,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Corpsecap": 1
+        }
+      }
     },
     "097": {
       "num": "097",
@@ -2328,7 +6587,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial-back.png",
+      "numInt": 97,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "97": {
       "num": "097",
@@ -2337,7 +6606,17 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial-back.png",
+      "numInt": 97,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "098": {
       "num": "098",
@@ -2346,7 +6625,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture-back.png",
+      "numInt": 98,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 2
+        }
+      }
     },
     "98": {
       "num": "098",
@@ -2355,7 +6643,16 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture-back.png",
+      "numInt": 98,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 2
+        }
+      }
     },
     "099": {
       "num": "099",
@@ -2364,7 +6661,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion-back.png",
+      "numInt": 99,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "99": {
       "num": "099",
@@ -2373,7 +6681,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion-back.png",
+      "numInt": 99,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "100": {
       "num": "100",
@@ -2382,7 +6701,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-100-major-stamina-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-100-major-stamina-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-100-major-stamina-potion-back.png",
+      "numInt": 100,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "101": {
       "num": "101",
@@ -2391,7 +6721,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-101-major-power-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-101-major-power-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-101-major-power-potion-back.png",
+      "numInt": 101,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "102": {
       "num": "102",
@@ -2400,7 +6741,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-102-major-element-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-102-major-element-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-102-major-element-potion-back.png",
+      "numInt": 102,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "103": {
       "num": "103",
@@ -2409,7 +6761,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-103-major-cure-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-103-major-cure-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-103-major-cure-potion-back.png",
+      "numInt": 103,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "104": {
       "num": "104",
@@ -2418,7 +6781,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-104-swiftness-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-104-swiftness-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-104-swiftness-potion-back.png",
+      "numInt": 104,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "105": {
       "num": "105",
@@ -2427,7 +6801,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-105-major-fireshield-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-105-major-fireshield-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-105-major-fireshield-potion-back.png",
+      "numInt": 105,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "106": {
       "num": "106",
@@ -2436,7 +6821,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-106-stonewall-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-106-stonewall-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-106-stonewall-potion-back.png",
+      "numInt": 106,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "107": {
       "num": "107",
@@ -2445,7 +6841,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-107-vigor-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-107-vigor-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-107-vigor-potion-back.png",
+      "numInt": 107,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "108": {
       "num": "108",
@@ -2454,7 +6861,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-108-holy-rain.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-108-holy-rain-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-108-holy-rain-back.png",
+      "numInt": 108,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "109": {
       "num": "109",
@@ -2463,7 +6881,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-109-major-renewing-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-109-major-renewing-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-109-major-renewing-potion-back.png",
+      "numInt": 109,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "110": {
       "num": "110",
@@ -2472,7 +6901,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-110-precision-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-110-precision-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-110-precision-potion-back.png",
+      "numInt": 110,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "111": {
       "num": "111",
@@ -2481,7 +6921,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-111-major-frenzy-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-111-major-frenzy-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-111-major-frenzy-potion-back.png",
+      "numInt": 111,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "112": {
       "num": "112",
@@ -2490,7 +6941,18 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-112-hammer-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-112-hammer-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-112-hammer-potion-back.png",
+      "numInt": 112,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "113": {
       "num": "113",
@@ -2499,7 +6961,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-113-expertise-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-113-expertise-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-113-expertise-potion-back.png",
+      "numInt": 113,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "114": {
       "num": "114",
@@ -2508,7 +6981,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-114-foresight-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-114-foresight-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-114-foresight-potion-back.png",
+      "numInt": 114,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "115": {
       "num": "115",
@@ -2517,7 +7001,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-115-infusion-potion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-115-infusion-potion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-115-infusion-potion-back.png",
+      "numInt": 115,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "116": {
       "num": "116",
@@ -2526,7 +7021,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-116-plague-flask.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-116-plague-flask-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-116-plague-flask-back.png",
+      "numInt": 116,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "117": {
       "num": "117",
@@ -2535,7 +7041,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-117-inferno-flask.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-117-inferno-flask-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-117-inferno-flask-back.png",
+      "numInt": 117,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "118": {
       "num": "118",
@@ -2544,7 +7061,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-118-fulminant-flask.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-118-fulminant-flask-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-118-fulminant-flask-back.png",
+      "numInt": 118,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "119": {
       "num": "119",
@@ -2553,7 +7081,18 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-119-deadly-mixture.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-119-deadly-mixture-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-119-deadly-mixture-back.png",
+      "numInt": 119,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
     },
     "120": {
       "num": "120",
@@ -2562,7 +7101,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-120-amulet-of-life.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-120-amulet-of-life-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-120-amulet-of-life-back.png",
+      "numInt": 120,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
     },
     "121": {
       "num": "121",
@@ -2571,7 +7117,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-121-circlet-of-elements.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-121-circlet-of-elements-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-121-circlet-of-elements-back.png",
+      "numInt": 121,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
     },
     "122": {
       "num": "122",
@@ -2580,7 +7133,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-122-wardens-robes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-122-wardens-robes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-122-wardens-robes-back.png",
+      "numInt": 122,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
     },
     "123": {
       "num": "123",
@@ -2589,7 +7149,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-123-leather-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-123-leather-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-123-leather-armor-back.png",
+      "numInt": 123,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
     },
     "124": {
       "num": "124",
@@ -2598,7 +7165,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-124-winged-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-124-winged-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-124-winged-shoes-back.png",
+      "numInt": 124,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
     },
     "125": {
       "num": "125",
@@ -2607,7 +7181,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-125-boots-of-speed.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-125-boots-of-speed-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-125-boots-of-speed-back.png",
+      "numInt": 125,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
     },
     "126": {
       "num": "126",
@@ -2616,7 +7197,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-126-weighted-net.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-126-weighted-net-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-126-weighted-net-back.png",
+      "numInt": 126,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
     },
     "127": {
       "num": "127",
@@ -2625,7 +7213,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-127-poison-dagger.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-127-poison-dagger-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-127-poison-dagger-back.png",
+      "numInt": 127,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
     },
     "128": {
       "num": "128",
@@ -2634,7 +7229,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-128-heater-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-128-heater-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-128-heater-shield-back.png",
+      "numInt": 128,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
     },
     "129": {
       "num": "129",
@@ -2643,7 +7245,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-129-eagle-eye-goggles.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-129-eagle-eye-goggles-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-129-eagle-eye-goggles-back.png",
+      "numInt": 129,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "130": {
       "num": "130",
@@ -2652,7 +7261,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-130-iron-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-130-iron-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-130-iron-helmet-back.png",
+      "numInt": 130,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
     },
     "131": {
       "num": "131",
@@ -2661,7 +7277,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-131-chainmail.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-131-chainmail-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-131-chainmail-back.png",
+      "numInt": 131,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "132": {
       "num": "132",
@@ -2670,7 +7293,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-132-cloak-of-pockets.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-132-cloak-of-pockets-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-132-cloak-of-pockets-back.png",
+      "numInt": 132,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "133": {
       "num": "133",
@@ -2679,7 +7309,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-133-nimble-legguards.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-133-nimble-legguards-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-133-nimble-legguards-back.png",
+      "numInt": 133,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "134": {
       "num": "134",
@@ -2688,7 +7325,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-134-comfortable-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-134-comfortable-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-134-comfortable-shoes-back.png",
+      "numInt": 134,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "135": {
       "num": "135",
@@ -2697,7 +7341,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-135-armorbane-bow.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-135-armorbane-bow-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-135-armorbane-bow-back.png",
+      "numInt": 135,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "136": {
       "num": "136",
@@ -2706,7 +7357,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-136-battle-axe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-136-battle-axe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-136-battle-axe-back.png",
+      "numInt": 136,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "137": {
       "num": "137",
@@ -2715,7 +7373,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-137-tower-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-137-tower-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-137-tower-shield-back.png",
+      "numInt": 137,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "138": {
       "num": "138",
@@ -2724,7 +7389,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-138-heavy-basinet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-138-heavy-basinet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-138-heavy-basinet-back.png",
+      "numInt": 138,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "139": {
       "num": "139",
@@ -2733,7 +7405,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-139-horned-helm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-139-horned-helm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-139-horned-helm-back.png",
+      "numInt": 139,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "140": {
       "num": "140",
@@ -2742,7 +7421,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-140-mantle-of-summoning.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-140-mantle-of-summoning-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-140-mantle-of-summoning-back.png",
+      "numInt": 140,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "141": {
       "num": "141",
@@ -2751,7 +7437,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-141-studded-leather.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-141-studded-leather-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-141-studded-leather-back.png",
+      "numInt": 141,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "142": {
       "num": "142",
@@ -2760,7 +7453,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-142-boots-of-quickness.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-142-boots-of-quickness-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-142-boots-of-quickness-back.png",
+      "numInt": 142,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "143": {
       "num": "143",
@@ -2769,7 +7469,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-143-endurance-footwraps.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-143-endurance-footwraps-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-143-endurance-footwraps-back.png",
+      "numInt": 143,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "144": {
       "num": "144",
@@ -2778,7 +7485,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-144-staff-of-eminence.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-144-staff-of-eminence-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-144-staff-of-eminence-back.png",
+      "numInt": 144,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "145": {
       "num": "145",
@@ -2787,7 +7501,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-145-versatile-dagger.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-145-versatile-dagger-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-145-versatile-dagger-back.png",
+      "numInt": 145,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "146": {
       "num": "146",
@@ -2796,7 +7517,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-146-hooked-chain.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-146-hooked-chain-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-146-hooked-chain-back.png",
+      "numInt": 146,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "147": {
       "num": "147",
@@ -2805,7 +7533,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-147-mask-of-terror.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-147-mask-of-terror-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-147-mask-of-terror-back.png",
+      "numInt": 147,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
     },
     "148": {
       "num": "148",
@@ -2814,7 +7549,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-148-circlet-of-sanctity.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-148-circlet-of-sanctity-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-148-circlet-of-sanctity-back.png",
+      "numInt": 148,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "149": {
       "num": "149",
@@ -2823,7 +7565,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-149-platemail.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-149-platemail-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-149-platemail-back.png",
+      "numInt": 149,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
     },
     "150": {
       "num": "150",
@@ -2832,7 +7581,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-150-robes-of-the-oak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-150-robes-of-the-oak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-150-robes-of-the-oak-back.png",
+      "numInt": 150,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "151": {
       "num": "151",
@@ -2841,7 +7597,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-151-serene-sandals.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-151-serene-sandals-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-151-serene-sandals-back.png",
+      "numInt": 151,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
     },
     "152": {
       "num": "152",
@@ -2850,7 +7613,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-152-steel-sabatons.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-152-steel-sabatons-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-152-steel-sabatons-back.png",
+      "numInt": 152,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
     },
     "153": {
       "num": "153",
@@ -2859,7 +7629,14 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-153-long-spear.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-153-long-spear-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-153-long-spear-back.png",
+      "numInt": 153,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "154": {
       "num": "154",
@@ -2868,7 +7645,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-154-volatile-bomb.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-154-volatile-bomb-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-154-volatile-bomb-back.png",
+      "numInt": 154,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "155": {
       "num": "155",
@@ -2877,7 +7661,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-155-wall-shield.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-155-wall-shield-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-155-wall-shield-back.png",
+      "numInt": 155,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
     },
     "156": {
       "num": "156",
@@ -2886,7 +7677,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-156-moon-earring.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-156-moon-earring-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-156-moon-earring-back.png",
+      "numInt": 156,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
     },
     "157": {
       "num": "157",
@@ -2895,7 +7693,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-157-steel-ring.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-157-steel-ring-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-157-steel-ring-back.png",
+      "numInt": 157,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
     },
     "158": {
       "num": "158",
@@ -2904,7 +7709,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-158-deep-earth-brooch.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-158-deep-earth-brooch-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-158-deep-earth-brooch-back.png",
+      "numInt": 158,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "159": {
       "num": "159",
@@ -2913,7 +7725,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-159-glorious-bracelet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-159-glorious-bracelet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-159-glorious-bracelet-back.png",
+      "numInt": 159,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "160": {
       "num": "160",
@@ -2922,7 +7741,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-160-sun-earring.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-160-sun-earring-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-160-sun-earring-back.png",
+      "numInt": 160,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "161": {
       "num": "161",
@@ -2931,7 +7757,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-161-strategists-ring.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-161-strategists-ring-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-161-strategists-ring-back.png",
+      "numInt": 161,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "162": {
       "num": "162",
@@ -2940,7 +7773,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-162-howling-ice-brooch.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-162-howling-ice-brooch-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-162-howling-ice-brooch-back.png",
+      "numInt": 162,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "163": {
       "num": "163",
@@ -2949,7 +7789,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-163-stunning-bracelet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-163-stunning-bracelet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-163-stunning-bracelet-back.png",
+      "numInt": 163,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "164": {
       "num": "164",
@@ -2958,7 +7805,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-164-star-earring.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-164-star-earring-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-164-star-earring-back.png",
+      "numInt": 164,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "165": {
       "num": "165",
@@ -2967,7 +7821,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-165-ring-of-haste.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-165-ring-of-haste-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-165-ring-of-haste-back.png",
+      "numInt": 165,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "166": {
       "num": "166",
@@ -2976,7 +7837,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-166-blazing-sun-brooch.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-166-blazing-sun-brooch-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-166-blazing-sun-brooch-back.png",
+      "numInt": 166,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "167": {
       "num": "167",
@@ -2985,7 +7853,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-167-attractive-bracelet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-167-attractive-bracelet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-167-attractive-bracelet-back.png",
+      "numInt": 167,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "168": {
       "num": "168",
@@ -2994,7 +7869,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-168-circlet-of-eyes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-168-circlet-of-eyes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-168-circlet-of-eyes-back.png",
+      "numInt": 168,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
     },
     "169": {
       "num": "169",
@@ -3003,7 +7885,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-169-fateful-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-169-fateful-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-169-fateful-charm-back.png",
+      "numInt": 169,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "170": {
       "num": "170",
@@ -3012,7 +7901,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-170-eye-of-truth.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-170-eye-of-truth-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-170-eye-of-truth-back.png",
+      "numInt": 170,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "171": {
       "num": "171",
@@ -3021,7 +7917,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-171-rejuvenating-charm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-171-rejuvenating-charm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-171-rejuvenating-charm-back.png",
+      "numInt": 171,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "172": {
       "num": "172",
@@ -3030,7 +7933,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-172-cap-of-premonition.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-172-cap-of-premonition-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-172-cap-of-premonition-back.png",
+      "numInt": 172,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "173": {
       "num": "173",
@@ -3039,7 +7949,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-173-multi-colored-cloak.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-173-multi-colored-cloak-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-173-multi-colored-cloak-back.png",
+      "numInt": 173,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "174": {
       "num": "174",
@@ -3048,7 +7965,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-174-magnetic-cape.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-174-magnetic-cape-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-174-magnetic-cape-back.png",
+      "numInt": 174,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "175": {
       "num": "175",
@@ -3057,7 +7981,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-175-mirrored-armor.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-175-mirrored-armor-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-175-mirrored-armor-back.png",
+      "numInt": 175,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "176": {
       "num": "176",
@@ -3066,7 +7997,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-176-blinking-cape.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-176-blinking-cape-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-176-blinking-cape-back.png",
+      "numInt": 176,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "177": {
       "num": "177",
@@ -3075,7 +8013,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-177-boots-of-transference.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-177-boots-of-transference-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-177-boots-of-transference-back.png",
+      "numInt": 177,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "178": {
       "num": "178",
@@ -3084,7 +8029,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-178-tranquil-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-178-tranquil-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-178-tranquil-shoes-back.png",
+      "numInt": 178,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "179": {
       "num": "179",
@@ -3093,7 +8045,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-179-burst-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-179-burst-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-179-burst-boots-back.png",
+      "numInt": 179,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "180": {
       "num": "180",
@@ -3102,7 +8061,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-180-boots-of-greed.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-180-boots-of-greed-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-180-boots-of-greed-back.png",
+      "numInt": 180,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "181": {
       "num": "181",
@@ -3111,7 +8077,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-181-translocation-rod.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-181-translocation-rod-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-181-translocation-rod-back.png",
+      "numInt": 181,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
     },
     "182": {
       "num": "182",
@@ -3120,7 +8093,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-182-wing-clippers.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-182-wing-clippers-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-182-wing-clippers-back.png",
+      "numInt": 182,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "183": {
       "num": "183",
@@ -3129,7 +8109,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-183-decanter-of-mists.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-183-decanter-of-mists-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-183-decanter-of-mists-back.png",
+      "numInt": 183,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "184": {
       "num": "184",
@@ -3138,7 +8125,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-184-flashing-axe.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-184-flashing-axe-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-184-flashing-axe-back.png",
+      "numInt": 184,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "185": {
       "num": "185",
@@ -3147,7 +8141,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-185-mirrored-knife.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-185-mirrored-knife-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-185-mirrored-knife-back.png",
+      "numInt": 185,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "186": {
       "num": "186",
@@ -3156,7 +8157,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-186-wild-growth-seeds.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-186-wild-growth-seeds-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-186-wild-growth-seeds-back.png",
+      "numInt": 186,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
     },
     "187": {
       "num": "187",
@@ -3165,7 +8173,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-187-dangerous-gear.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-187-dangerous-gear-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-187-dangerous-gear-back.png",
+      "numInt": 187,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "188": {
       "num": "188",
@@ -3174,7 +8189,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-188-freezing-crystal.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-188-freezing-crystal-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-188-freezing-crystal-back.png",
+      "numInt": 188,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "189": {
       "num": "189",
@@ -3183,7 +8205,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-189-ring-of-the-night.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-189-ring-of-the-night-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-189-ring-of-the-night-back.png",
+      "numInt": 189,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
     },
     "190": {
       "num": "190",
@@ -3192,7 +8221,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-190-white-card.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-190-white-card-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-190-white-card-back.png",
+      "numInt": 190,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "191": {
       "num": "191",
@@ -3201,7 +8237,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-191-corrupted-scroll.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-191-corrupted-scroll-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-191-corrupted-scroll-back.png",
+      "numInt": 191,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
     },
     "192": {
       "num": "192",
@@ -3210,7 +8253,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-192-enticing-bell.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-192-enticing-bell-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-192-enticing-bell-back.png",
+      "numInt": 192,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "193": {
       "num": "193",
@@ -3219,7 +8269,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-193-mind-thieving-helmet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-193-mind-thieving-helmet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-193-mind-thieving-helmet-back.png",
+      "numInt": 193,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "194": {
       "num": "194",
@@ -3228,7 +8285,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-194-temporal-amulet.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-194-temporal-amulet-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-194-temporal-amulet-back.png",
+      "numInt": 194,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "195": {
       "num": "195",
@@ -3237,7 +8301,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-195-tri-corner-hat.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-195-tri-corner-hat-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-195-tri-corner-hat-back.png",
+      "numInt": 195,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "196": {
       "num": "196",
@@ -3246,7 +8317,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-196-choker-of-sacrifice.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-196-choker-of-sacrifice-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-196-choker-of-sacrifice-back.png",
+      "numInt": 196,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "197": {
       "num": "197",
@@ -3255,7 +8333,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-197-aesther-diadem.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-197-aesther-diadem-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-197-aesther-diadem-back.png",
+      "numInt": 197,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "198": {
       "num": "198",
@@ -3264,7 +8349,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-198-hunters-necklace.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-198-hunters-necklace-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-198-hunters-necklace-back.png",
+      "numInt": 198,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "199": {
       "num": "199",
@@ -3273,7 +8365,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-199-opulent-shoes.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-199-opulent-shoes-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-199-opulent-shoes-back.png",
+      "numInt": 199,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "200": {
       "num": "200",
@@ -3282,7 +8381,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-200-eventide-scepter.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-200-eventide-scepter-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-200-eventide-scepter-back.png",
+      "numInt": 200,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "201": {
       "num": "201",
@@ -3291,7 +8397,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-201-wave-blade.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-201-wave-blade-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-201-wave-blade-back.png",
+      "numInt": 201,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "202": {
       "num": "202",
@@ -3300,7 +8413,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-202-giant-piranha-pig-spine.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-202-giant-piranha-pig-spine-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-202-giant-piranha-pig-spine-back.png",
+      "numInt": 202,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "203": {
       "num": "203",
@@ -3309,7 +8429,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-203-scepter-of-control.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-203-scepter-of-control-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-203-scepter-of-control-back.png",
+      "numInt": 203,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "204": {
       "num": "204",
@@ -3318,7 +8445,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-204-severed-claw.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-204-severed-claw-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-204-severed-claw-back.png",
+      "numInt": 204,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "205": {
       "num": "205",
@@ -3327,7 +8461,14 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-205-harpoon.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-205-harpoon-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-205-harpoon-back.png",
+      "numInt": 205,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "206": {
       "num": "206",
@@ -3336,7 +8477,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-206-giant-sword.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-206-giant-sword-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-206-giant-sword-back.png",
+      "numInt": 206,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "207": {
       "num": "207",
@@ -3345,7 +8493,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-207-fishhook.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-207-fishhook-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-207-fishhook-back.png",
+      "numInt": 207,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "208": {
       "num": "208",
@@ -3354,7 +8509,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-208-titan-nail.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-208-titan-nail-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-208-titan-nail-back.png",
+      "numInt": 208,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "209": {
       "num": "209",
@@ -3363,7 +8525,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-209-sword-of-mastery.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-209-sword-of-mastery-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-209-sword-of-mastery-back.png",
+      "numInt": 209,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "210": {
       "num": "210",
@@ -3372,7 +8541,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-210-tanjo.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-210-tanjo-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-210-tanjo-back.png",
+      "numInt": 210,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "211": {
       "num": "211",
@@ -3381,7 +8557,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-211-boom-barrel.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-211-boom-barrel-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-211-boom-barrel-back.png",
+      "numInt": 211,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "212": {
       "num": "212",
@@ -3390,7 +8573,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-212-elemental-stone.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-212-elemental-stone-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-212-elemental-stone-back.png",
+      "numInt": 212,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "213": {
       "num": "213",
@@ -3399,7 +8589,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-213-key-of-seasons.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-213-key-of-seasons-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-213-key-of-seasons-back.png",
+      "numInt": 213,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "214": {
       "num": "214",
@@ -3408,7 +8605,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-214-cup-of-ventillion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-214-cup-of-ventillion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-214-cup-of-ventillion-back.png",
+      "numInt": 214,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "215": {
       "num": "215",
@@ -3417,7 +8621,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-215-befuddling-mug.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-215-befuddling-mug-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-215-befuddling-mug-back.png",
+      "numInt": 215,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "216": {
       "num": "216",
@@ -3426,7 +8637,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-216-tome-of-elements.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-216-tome-of-elements-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-216-tome-of-elements-back.png",
+      "numInt": 216,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "217": {
       "num": "217",
@@ -3435,7 +8653,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-217-tome-of-time.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-217-tome-of-time-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-217-tome-of-time-back.png",
+      "numInt": 217,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "218": {
       "num": "218",
@@ -3444,7 +8669,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-218-tome-of-life.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-218-tome-of-life-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-218-tome-of-life-back.png",
+      "numInt": 218,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "219": {
       "num": "219",
@@ -3453,7 +8685,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-219-tome-of-conflict.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-219-tome-of-conflict-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-219-tome-of-conflict-back.png",
+      "numInt": 219,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "220": {
       "num": "220",
@@ -3462,7 +8701,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-220-belaras-quill.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-220-belaras-quill-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-220-belaras-quill-back.png",
+      "numInt": 220,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "221": {
       "num": "221",
@@ -3471,7 +8717,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-221-ice-shiv.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-221-ice-shiv-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-221-ice-shiv-back.png",
+      "numInt": 221,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "222": {
       "num": "222",
@@ -3480,7 +8733,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-222-black-box.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-222-black-box-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-222-black-box-back.png",
+      "numInt": 222,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "223": {
       "num": "223",
@@ -3489,7 +8749,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-223-lightning-rod.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-223-lightning-rod-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-223-lightning-rod-back.png",
+      "numInt": 223,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "224": {
       "num": "224",
@@ -3498,7 +8765,14 @@ window.FH_GAMEDATA = {
       "slot": "body",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-224-armor-of-empathy.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-224-armor-of-empathy-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-224-armor-of-empathy-back.png",
+      "numInt": 224,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "225": {
       "num": "225",
@@ -3507,7 +8781,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-225-algox-carving.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-225-algox-carving-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-225-algox-carving-back.png",
+      "numInt": 225,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "226": {
       "num": "226",
@@ -3516,7 +8797,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-226-unfettered-arm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-226-unfettered-arm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-226-unfettered-arm-back.png",
+      "numInt": 226,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "227": {
       "num": "227",
@@ -3525,7 +8813,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-227-data-drive.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-227-data-drive-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-227-data-drive-back.png",
+      "numInt": 227,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "228": {
       "num": "228",
@@ -3534,7 +8829,14 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-228-extendable-pole.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-228-extendable-pole-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-228-extendable-pole-back.png",
+      "numInt": 228,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "229": {
       "num": "229",
@@ -3543,7 +8845,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-229-exquisite-map.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-229-exquisite-map-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-229-exquisite-map-back.png",
+      "numInt": 229,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "230": {
       "num": "230",
@@ -3552,7 +8861,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-230-examination-glass.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-230-examination-glass-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-230-examination-glass-back.png",
+      "numInt": 230,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "231": {
       "num": "231",
@@ -3561,7 +8877,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-231-skinning-knife.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-231-skinning-knife-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-231-skinning-knife-back.png",
+      "numInt": 231,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "232": {
       "num": "232",
@@ -3570,7 +8893,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-232-orchid-wand.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-232-orchid-wand-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-232-orchid-wand-back.png",
+      "numInt": 232,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "233": {
       "num": "233",
@@ -3579,7 +8909,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-233-dead-raven.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-233-dead-raven-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-233-dead-raven-back.png",
+      "numInt": 233,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "234": {
       "num": "234",
@@ -3588,7 +8925,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-234-ooze-vial.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-234-ooze-vial-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-234-ooze-vial-back.png",
+      "numInt": 234,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "235": {
       "num": "235",
@@ -3597,7 +8941,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-235-small-rat.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-235-small-rat-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-235-small-rat-back.png",
+      "numInt": 235,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "236": {
       "num": "236",
@@ -3606,7 +8957,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-236-cracked-mirror.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-236-cracked-mirror-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-236-cracked-mirror-back.png",
+      "numInt": 236,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "237": {
       "num": "237",
@@ -3615,7 +8973,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-237-mesmerizing-seashell.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-237-mesmerizing-seashell-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-237-mesmerizing-seashell-back.png",
+      "numInt": 237,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "238": {
       "num": "238",
@@ -3624,7 +8989,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-238-cracked-idol.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-238-cracked-idol-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-238-cracked-idol-back.png",
+      "numInt": 238,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "239": {
       "num": "239",
@@ -3633,7 +9005,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-239-eye-of-the-storm.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-239-eye-of-the-storm-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-239-eye-of-the-storm-back.png",
+      "numInt": 239,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "240": {
       "num": "240",
@@ -3642,7 +9021,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-240-demons-gem.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-240-demons-gem-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-240-demons-gem-back.png",
+      "numInt": 240,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "241": {
       "num": "241",
@@ -3651,7 +9037,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-241-shimmering-powder.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-241-shimmering-powder-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-241-shimmering-powder-back.png",
+      "numInt": 241,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "242": {
       "num": "242",
@@ -3660,7 +9053,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-242-lucky-dice.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-242-lucky-dice-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-242-lucky-dice-back.png",
+      "numInt": 242,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "243": {
       "num": "243",
@@ -3669,7 +9069,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-243-cursed-rock.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-243-cursed-rock-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-243-cursed-rock-back.png",
+      "numInt": 243,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "244": {
       "num": "244",
@@ -3678,7 +9085,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-244-ember-energy-source.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-244-ember-energy-source-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-244-ember-energy-source-back.png",
+      "numInt": 244,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "245a": {
       "num": "245a",
@@ -3687,7 +9101,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245a-ancient-coin.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245a-ancient-coin-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245a-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "245b": {
       "num": "245b",
@@ -3696,7 +9117,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245b-ancient-coin.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245b-ancient-coin-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245b-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "245c": {
       "num": "245c",
@@ -3705,7 +9133,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245c-ancient-coin.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245c-ancient-coin-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245c-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "245d": {
       "num": "245d",
@@ -3714,7 +9149,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245d-ancient-coin.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245d-ancient-coin-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245d-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "246": {
       "num": "246",
@@ -3723,7 +9165,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-246-key-card.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-246-key-card-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-246-key-card-back.png",
+      "numInt": 246,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "247": {
       "num": "247",
@@ -3732,7 +9181,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-247-trainers-net.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-247-trainers-net-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-247-trainers-net-back.png",
+      "numInt": 247,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "248": {
       "num": "248",
@@ -3741,7 +9197,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-248-wanderers-club.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-248-wanderers-club-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-248-wanderers-club-back.png",
+      "numInt": 248,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "249": {
       "num": "249",
@@ -3750,7 +9213,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-249-recalibration-trigger.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-249-recalibration-trigger-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-249-recalibration-trigger-back.png",
+      "numInt": 249,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "250": {
       "num": "250",
@@ -3759,7 +9229,14 @@ window.FH_GAMEDATA = {
       "slot": "twohand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-250-spear-of-justice.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-250-spear-of-justice-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-250-spear-of-justice-back.png",
+      "numInt": 250,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "251": {
       "num": "251",
@@ -3768,7 +9245,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-251-soul-urn.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-251-soul-urn-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-251-soul-urn-back.png",
+      "numInt": 251,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "252": {
       "num": "252",
@@ -3777,7 +9261,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-252-black-earth-codex.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-252-black-earth-codex-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-252-black-earth-codex-back.png",
+      "numInt": 252,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "253": {
       "num": "253",
@@ -3786,7 +9277,14 @@ window.FH_GAMEDATA = {
       "slot": "head",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-253-mask-of-duality.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-253-mask-of-duality-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-253-mask-of-duality-back.png",
+      "numInt": 253,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "254": {
       "num": "254",
@@ -3795,7 +9293,14 @@ window.FH_GAMEDATA = {
       "slot": "onehand",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-254-ancestral-blade.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-254-ancestral-blade-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-254-ancestral-blade-back.png",
+      "numInt": 254,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "255": {
       "num": "255",
@@ -3804,7 +9309,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-255-mountains-heart.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-255-mountains-heart-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-255-mountains-heart-back.png",
+      "numInt": 255,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "256": {
       "num": "256",
@@ -3813,7 +9325,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-256-sonorous-shard.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-256-sonorous-shard-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-256-sonorous-shard-back.png",
+      "numInt": 256,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "257": {
       "num": "257",
@@ -3822,7 +9341,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-257-sly-camouflage.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-257-sly-camouflage-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-257-sly-camouflage-back.png",
+      "numInt": 257,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "258": {
       "num": "258",
@@ -3831,7 +9357,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-258-skull-of-agony.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-258-skull-of-agony-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-258-skull-of-agony-back.png",
+      "numInt": 258,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "259": {
       "num": "259",
@@ -3840,7 +9373,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-259-storm-carving.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-259-storm-carving-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-259-storm-carving-back.png",
+      "numInt": 259,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "260": {
       "num": "260",
@@ -3849,7 +9389,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-260-freezing-orb.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-260-freezing-orb-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-260-freezing-orb-back.png",
+      "numInt": 260,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "261": {
       "num": "261",
@@ -3858,7 +9405,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-261-energized-module.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-261-energized-module-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-261-energized-module-back.png",
+      "numInt": 261,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "262": {
       "num": "262",
@@ -3867,7 +9421,14 @@ window.FH_GAMEDATA = {
       "slot": "legs",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-262-exhaust-boots.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-262-exhaust-boots-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-262-exhaust-boots-back.png",
+      "numInt": 262,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "263": {
       "num": "263",
@@ -3876,7 +9437,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-263-warlords-skull.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-263-warlords-skull-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-263-warlords-skull-back.png",
+      "numInt": 263,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     },
     "264": {
       "num": "264",
@@ -3885,7 +9453,14 @@ window.FH_GAMEDATA = {
       "slot": "small",
       "effect": "",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-264-spiraled-medallion.png",
-      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-264-spiraled-medallion-back.png"
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-264-spiraled-medallion-back.png",
+      "numInt": 264,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     }
   },
   "personalQuests": {
@@ -5466,7 +11041,17 @@ window.FH_GAMEDATA = {
       "num": "01",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-01-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-01-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-02": {
       "code": "FH-BE-02",
@@ -5475,7 +11060,17 @@ window.FH_GAMEDATA = {
       "num": "02",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-02-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-02-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-03": {
       "code": "FH-BE-03",
@@ -5484,7 +11079,17 @@ window.FH_GAMEDATA = {
       "num": "03",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-03-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-03-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-04": {
       "code": "FH-BE-04",
@@ -5493,7 +11098,17 @@ window.FH_GAMEDATA = {
       "num": "04",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-04-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-04-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-05": {
       "code": "FH-BE-05",
@@ -5502,7 +11117,17 @@ window.FH_GAMEDATA = {
       "num": "05",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-05-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-05-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-06": {
       "code": "FH-BE-06",
@@ -5511,7 +11136,17 @@ window.FH_GAMEDATA = {
       "num": "06",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-06-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-06-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-07": {
       "code": "FH-BE-07",
@@ -5520,7 +11155,17 @@ window.FH_GAMEDATA = {
       "num": "07",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-07-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-07-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-08": {
       "code": "FH-BE-08",
@@ -5529,7 +11174,17 @@ window.FH_GAMEDATA = {
       "num": "08",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-08-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-08-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-09": {
       "code": "FH-BE-09",
@@ -5538,7 +11193,17 @@ window.FH_GAMEDATA = {
       "num": "09",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-09-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-09-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-10": {
       "code": "FH-BE-10",
@@ -5547,7 +11212,17 @@ window.FH_GAMEDATA = {
       "num": "10",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-10-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-10-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-11": {
       "code": "FH-BE-11",
@@ -5556,7 +11231,17 @@ window.FH_GAMEDATA = {
       "num": "11",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-11-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-11-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-12": {
       "code": "FH-BE-12",
@@ -5565,7 +11250,17 @@ window.FH_GAMEDATA = {
       "num": "12",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-12-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-12-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-13": {
       "code": "FH-BE-13",
@@ -5574,7 +11269,17 @@ window.FH_GAMEDATA = {
       "num": "13",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-13-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-13-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-14": {
       "code": "FH-BE-14",
@@ -5583,7 +11288,17 @@ window.FH_GAMEDATA = {
       "num": "14",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-14-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-14-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-15": {
       "code": "FH-BE-15",
@@ -5592,7 +11307,17 @@ window.FH_GAMEDATA = {
       "num": "15",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-15-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-15-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-16": {
       "code": "FH-BE-16",
@@ -5601,7 +11326,17 @@ window.FH_GAMEDATA = {
       "num": "16",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-16-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-16-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-17": {
       "code": "FH-BE-17",
@@ -5610,7 +11345,17 @@ window.FH_GAMEDATA = {
       "num": "17",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-17-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-17-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-18": {
       "code": "FH-BE-18",
@@ -5619,7 +11364,17 @@ window.FH_GAMEDATA = {
       "num": "18",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-18-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-18-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-BE-19": {
       "code": "FH-BE-19",
@@ -5628,7 +11383,17 @@ window.FH_GAMEDATA = {
       "num": "19",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-19-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/boat/fh-be-19-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-01": {
       "code": "FH-SOE-01",
@@ -5637,7 +11402,17 @@ window.FH_GAMEDATA = {
       "num": "01",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-01-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-01-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "Loud hammering echoes from Frosthaven's eastern palisade. Local carpenters are arguing over whether to reinforce the watchtower or expand the storage sheds before the next supply ship arrives.",
+      "storyZh": "冰港東側木柵欄傳來陣陣敲打聲。當地木匠們正為了一件事爭論不休：究竟該在下一艘補給船抵達前加固瞭望塔，還是擴建儲藏棚？",
+      "optAEn": "Back the watchtower reinforcement crew.",
+      "optAZh": "支持加固瞭望塔防禦的工匠組。",
+      "optBEn": "Support expanding the resource storage sheds.",
+      "optBZh": "支持擴建資源儲藏棚的提議。",
+      "resAEn": "The new watchtower stands tall over the harbor. Gain +2 Defense.",
+      "resAZh": "新建的瞭望塔高聳於港口之上。獲得 +2 防禦。",
+      "resBEn": "Organized storage prevents spoilage and waste. Gain 2 Lumber and 1 Hide.",
+      "resBZh": "井然有序的倉儲避免了物資損耗。獲得 2 木材與 1 獸皮。"
     },
     "FH-SOE-02": {
       "code": "FH-SOE-02",
@@ -5646,7 +11421,17 @@ window.FH_GAMEDATA = {
       "num": "02",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-02-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-02-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-03": {
       "code": "FH-SOE-03",
@@ -5655,7 +11440,17 @@ window.FH_GAMEDATA = {
       "num": "03",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-03-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-03-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-04": {
       "code": "FH-SOE-04",
@@ -5664,7 +11459,17 @@ window.FH_GAMEDATA = {
       "num": "04",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-04-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-04-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-05": {
       "code": "FH-SOE-05",
@@ -5673,7 +11478,17 @@ window.FH_GAMEDATA = {
       "num": "05",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-05-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-05-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-06": {
       "code": "FH-SOE-06",
@@ -5682,7 +11497,17 @@ window.FH_GAMEDATA = {
       "num": "06",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-06-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-06-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-07": {
       "code": "FH-SOE-07",
@@ -5691,7 +11516,17 @@ window.FH_GAMEDATA = {
       "num": "07",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-07-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-07-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-08": {
       "code": "FH-SOE-08",
@@ -5700,7 +11535,17 @@ window.FH_GAMEDATA = {
       "num": "08",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-08-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-08-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-09": {
       "code": "FH-SOE-09",
@@ -5709,7 +11554,17 @@ window.FH_GAMEDATA = {
       "num": "09",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-09-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-09-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-10": {
       "code": "FH-SOE-10",
@@ -5718,7 +11573,17 @@ window.FH_GAMEDATA = {
       "num": "10",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-10-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-10-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-11": {
       "code": "FH-SOE-11",
@@ -5727,7 +11592,17 @@ window.FH_GAMEDATA = {
       "num": "11",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-11-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-11-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-12": {
       "code": "FH-SOE-12",
@@ -5736,7 +11611,17 @@ window.FH_GAMEDATA = {
       "num": "12",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-12-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-12-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-13": {
       "code": "FH-SOE-13",
@@ -5745,7 +11630,17 @@ window.FH_GAMEDATA = {
       "num": "13",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-13-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-13-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-14": {
       "code": "FH-SOE-14",
@@ -5754,7 +11649,17 @@ window.FH_GAMEDATA = {
       "num": "14",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-14-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-14-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-15": {
       "code": "FH-SOE-15",
@@ -5763,7 +11668,17 @@ window.FH_GAMEDATA = {
       "num": "15",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-15-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-15-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-16": {
       "code": "FH-SOE-16",
@@ -5772,7 +11687,17 @@ window.FH_GAMEDATA = {
       "num": "16",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-16-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-16-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-17": {
       "code": "FH-SOE-17",
@@ -5781,7 +11706,17 @@ window.FH_GAMEDATA = {
       "num": "17",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-17-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-17-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-18": {
       "code": "FH-SOE-18",
@@ -5790,7 +11725,17 @@ window.FH_GAMEDATA = {
       "num": "18",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-18-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-18-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-19": {
       "code": "FH-SOE-19",
@@ -5799,7 +11744,17 @@ window.FH_GAMEDATA = {
       "num": "19",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-19-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-19-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-20": {
       "code": "FH-SOE-20",
@@ -5808,7 +11763,17 @@ window.FH_GAMEDATA = {
       "num": "20",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-20-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-20-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-21": {
       "code": "FH-SOE-21",
@@ -5817,7 +11782,17 @@ window.FH_GAMEDATA = {
       "num": "21",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-21-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-21-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-22": {
       "code": "FH-SOE-22",
@@ -5826,7 +11801,17 @@ window.FH_GAMEDATA = {
       "num": "22",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-22-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-22-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-23": {
       "code": "FH-SOE-23",
@@ -5835,7 +11820,17 @@ window.FH_GAMEDATA = {
       "num": "23",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-23-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-23-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-24": {
       "code": "FH-SOE-24",
@@ -5844,7 +11839,17 @@ window.FH_GAMEDATA = {
       "num": "24",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-24-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-24-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-25": {
       "code": "FH-SOE-25",
@@ -5853,7 +11858,17 @@ window.FH_GAMEDATA = {
       "num": "25",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-25-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-25-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-26": {
       "code": "FH-SOE-26",
@@ -5862,7 +11877,17 @@ window.FH_GAMEDATA = {
       "num": "26",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-26-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-26-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-27": {
       "code": "FH-SOE-27",
@@ -5871,7 +11896,17 @@ window.FH_GAMEDATA = {
       "num": "27",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-27-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-27-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-28": {
       "code": "FH-SOE-28",
@@ -5880,7 +11915,17 @@ window.FH_GAMEDATA = {
       "num": "28",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-28-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-28-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-29": {
       "code": "FH-SOE-29",
@@ -5889,7 +11934,17 @@ window.FH_GAMEDATA = {
       "num": "29",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-29-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-29-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-30": {
       "code": "FH-SOE-30",
@@ -5898,7 +11953,17 @@ window.FH_GAMEDATA = {
       "num": "30",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-30-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-30-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-31": {
       "code": "FH-SOE-31",
@@ -5907,7 +11972,17 @@ window.FH_GAMEDATA = {
       "num": "31",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-31-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-31-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-32": {
       "code": "FH-SOE-32",
@@ -5916,7 +11991,17 @@ window.FH_GAMEDATA = {
       "num": "32",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-32-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-32-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-33": {
       "code": "FH-SOE-33",
@@ -5925,7 +12010,17 @@ window.FH_GAMEDATA = {
       "num": "33",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-33-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-33-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-34": {
       "code": "FH-SOE-34",
@@ -5934,7 +12029,17 @@ window.FH_GAMEDATA = {
       "num": "34",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-34-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-34-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-35": {
       "code": "FH-SOE-35",
@@ -5943,7 +12048,17 @@ window.FH_GAMEDATA = {
       "num": "35",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-35-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-35-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-36": {
       "code": "FH-SOE-36",
@@ -5952,7 +12067,17 @@ window.FH_GAMEDATA = {
       "num": "36",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-36-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-36-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-37": {
       "code": "FH-SOE-37",
@@ -5961,7 +12086,17 @@ window.FH_GAMEDATA = {
       "num": "37",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-37-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-37-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-38": {
       "code": "FH-SOE-38",
@@ -5970,7 +12105,17 @@ window.FH_GAMEDATA = {
       "num": "38",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-38-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-38-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-39": {
       "code": "FH-SOE-39",
@@ -5979,7 +12124,17 @@ window.FH_GAMEDATA = {
       "num": "39",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-39-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-39-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-40": {
       "code": "FH-SOE-40",
@@ -5988,7 +12143,17 @@ window.FH_GAMEDATA = {
       "num": "40",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-40-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-40-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-41": {
       "code": "FH-SOE-41",
@@ -5997,7 +12162,17 @@ window.FH_GAMEDATA = {
       "num": "41",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-41-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-41-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-42": {
       "code": "FH-SOE-42",
@@ -6006,7 +12181,17 @@ window.FH_GAMEDATA = {
       "num": "42",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-42-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-42-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-43": {
       "code": "FH-SOE-43",
@@ -6015,7 +12200,17 @@ window.FH_GAMEDATA = {
       "num": "43",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-43-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-43-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-44": {
       "code": "FH-SOE-44",
@@ -6024,7 +12219,17 @@ window.FH_GAMEDATA = {
       "num": "44",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-44-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-44-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-45": {
       "code": "FH-SOE-45",
@@ -6033,7 +12238,17 @@ window.FH_GAMEDATA = {
       "num": "45",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-45-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-45-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-46": {
       "code": "FH-SOE-46",
@@ -6042,7 +12257,17 @@ window.FH_GAMEDATA = {
       "num": "46",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-46-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-46-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-47": {
       "code": "FH-SOE-47",
@@ -6051,7 +12276,17 @@ window.FH_GAMEDATA = {
       "num": "47",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-47-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-47-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-48": {
       "code": "FH-SOE-48",
@@ -6060,7 +12295,17 @@ window.FH_GAMEDATA = {
       "num": "48",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-48-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-48-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-49": {
       "code": "FH-SOE-49",
@@ -6069,7 +12314,17 @@ window.FH_GAMEDATA = {
       "num": "49",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-49-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-49-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-50": {
       "code": "FH-SOE-50",
@@ -6078,7 +12333,17 @@ window.FH_GAMEDATA = {
       "num": "50",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-50-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-50-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-51": {
       "code": "FH-SOE-51",
@@ -6087,7 +12352,17 @@ window.FH_GAMEDATA = {
       "num": "51",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-51-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-51-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-52": {
       "code": "FH-SOE-52",
@@ -6096,7 +12371,17 @@ window.FH_GAMEDATA = {
       "num": "52",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-52-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-52-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-53": {
       "code": "FH-SOE-53",
@@ -6105,7 +12390,17 @@ window.FH_GAMEDATA = {
       "num": "53",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-53-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-53-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-54": {
       "code": "FH-SOE-54",
@@ -6114,7 +12409,17 @@ window.FH_GAMEDATA = {
       "num": "54",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-54-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-54-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-55": {
       "code": "FH-SOE-55",
@@ -6123,7 +12428,17 @@ window.FH_GAMEDATA = {
       "num": "55",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-55-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-55-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-56": {
       "code": "FH-SOE-56",
@@ -6132,7 +12447,17 @@ window.FH_GAMEDATA = {
       "num": "56",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-56-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-56-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-57": {
       "code": "FH-SOE-57",
@@ -6141,7 +12466,17 @@ window.FH_GAMEDATA = {
       "num": "57",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-57-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-57-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-58": {
       "code": "FH-SOE-58",
@@ -6150,7 +12485,17 @@ window.FH_GAMEDATA = {
       "num": "58",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-58-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-58-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-59": {
       "code": "FH-SOE-59",
@@ -6159,7 +12504,17 @@ window.FH_GAMEDATA = {
       "num": "59",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-59-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-59-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-60": {
       "code": "FH-SOE-60",
@@ -6168,7 +12523,17 @@ window.FH_GAMEDATA = {
       "num": "60",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-60-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-60-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-61": {
       "code": "FH-SOE-61",
@@ -6177,7 +12542,17 @@ window.FH_GAMEDATA = {
       "num": "61",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-61-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-61-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-62": {
       "code": "FH-SOE-62",
@@ -6186,7 +12561,17 @@ window.FH_GAMEDATA = {
       "num": "62",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-62-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-62-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-63": {
       "code": "FH-SOE-63",
@@ -6195,7 +12580,17 @@ window.FH_GAMEDATA = {
       "num": "63",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-63-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-63-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-64": {
       "code": "FH-SOE-64",
@@ -6204,7 +12599,17 @@ window.FH_GAMEDATA = {
       "num": "64",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-64-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-64-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SOE-65": {
       "code": "FH-SOE-65",
@@ -6213,7 +12618,17 @@ window.FH_GAMEDATA = {
       "num": "65",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-65-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-soe-65-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-01": {
       "code": "FH-WOE-01",
@@ -6222,7 +12637,17 @@ window.FH_GAMEDATA = {
       "num": "01",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-01-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-01-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "A heavy blizzard batters Frosthaven's walls through the night. At dawn, guards spot a wounded Aesther traveler collapsed near the southern gate, clutching a sealed crystal vial.",
+      "storyZh": "猛烈的暴風雪整夜拍打著冰港城牆。黎明時分，衛兵發現一名受傷的艾瑟旅人倒在南門附近，手中緊握著一個密封的水晶瓶。",
+      "optAEn": "Bring the traveler to the Alchemist for immediate treatment.",
+      "optAZh": "立即將旅人送往煉金術士處進行救治。",
+      "optBEn": "Confiscate the crystal vial first and question the stranger at the Barracks.",
+      "optBZh": "先沒收水晶瓶，並將這名陌生人帶往兵營盤問。",
+      "resAEn": "Once recovered, the Aesther shares planar distillation secrets. Gain 1 Flamefruit, 1 Snowthistle, and +1 Morale.",
+      "resAZh": "康復後的艾瑟人分享了位面蒸餾的秘訣。獲得 1 焰果、1 雪薊與 +1 士氣。",
+      "resBEn": "The vial cracks during interrogation, releasing a burst of frost energy. Gain 1 Metal, lose 1 Morale.",
+      "resBZh": "盤問過程中水晶瓶破裂，釋出一股寒霜能量。獲得 1 金屬，失去 1 士氣。"
     },
     "FH-WOE-02": {
       "code": "FH-WOE-02",
@@ -6231,7 +12656,17 @@ window.FH_GAMEDATA = {
       "num": "02",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-02-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-02-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-03": {
       "code": "FH-WOE-03",
@@ -6240,7 +12675,17 @@ window.FH_GAMEDATA = {
       "num": "03",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-03-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-03-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-04": {
       "code": "FH-WOE-04",
@@ -6249,7 +12694,17 @@ window.FH_GAMEDATA = {
       "num": "04",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-04-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-04-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-05": {
       "code": "FH-WOE-05",
@@ -6258,7 +12713,17 @@ window.FH_GAMEDATA = {
       "num": "05",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-05-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-05-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-06": {
       "code": "FH-WOE-06",
@@ -6267,7 +12732,17 @@ window.FH_GAMEDATA = {
       "num": "06",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-06-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-06-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-07": {
       "code": "FH-WOE-07",
@@ -6276,7 +12751,17 @@ window.FH_GAMEDATA = {
       "num": "07",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-07-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-07-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-08": {
       "code": "FH-WOE-08",
@@ -6285,7 +12770,17 @@ window.FH_GAMEDATA = {
       "num": "08",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-08-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-08-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-09": {
       "code": "FH-WOE-09",
@@ -6294,7 +12789,17 @@ window.FH_GAMEDATA = {
       "num": "09",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-09-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-09-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-10": {
       "code": "FH-WOE-10",
@@ -6303,7 +12808,17 @@ window.FH_GAMEDATA = {
       "num": "10",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-10-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-10-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-11": {
       "code": "FH-WOE-11",
@@ -6312,7 +12827,17 @@ window.FH_GAMEDATA = {
       "num": "11",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-11-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-11-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-12": {
       "code": "FH-WOE-12",
@@ -6321,7 +12846,17 @@ window.FH_GAMEDATA = {
       "num": "12",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-12-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-12-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-13": {
       "code": "FH-WOE-13",
@@ -6330,7 +12865,17 @@ window.FH_GAMEDATA = {
       "num": "13",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-13-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-13-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-14": {
       "code": "FH-WOE-14",
@@ -6339,7 +12884,17 @@ window.FH_GAMEDATA = {
       "num": "14",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-14-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-14-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-15": {
       "code": "FH-WOE-15",
@@ -6348,7 +12903,17 @@ window.FH_GAMEDATA = {
       "num": "15",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-15-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-15-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-16": {
       "code": "FH-WOE-16",
@@ -6357,7 +12922,17 @@ window.FH_GAMEDATA = {
       "num": "16",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-16-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-16-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-17": {
       "code": "FH-WOE-17",
@@ -6366,7 +12941,17 @@ window.FH_GAMEDATA = {
       "num": "17",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-17-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-17-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-18": {
       "code": "FH-WOE-18",
@@ -6375,7 +12960,17 @@ window.FH_GAMEDATA = {
       "num": "18",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-18-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-18-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-19": {
       "code": "FH-WOE-19",
@@ -6384,7 +12979,17 @@ window.FH_GAMEDATA = {
       "num": "19",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-19-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-19-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-20": {
       "code": "FH-WOE-20",
@@ -6393,7 +12998,17 @@ window.FH_GAMEDATA = {
       "num": "20",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-20-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-20-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-21": {
       "code": "FH-WOE-21",
@@ -6402,7 +13017,17 @@ window.FH_GAMEDATA = {
       "num": "21",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-21-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-21-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-22": {
       "code": "FH-WOE-22",
@@ -6411,7 +13036,17 @@ window.FH_GAMEDATA = {
       "num": "22",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-22-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-22-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-23": {
       "code": "FH-WOE-23",
@@ -6420,7 +13055,17 @@ window.FH_GAMEDATA = {
       "num": "23",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-23-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-23-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-24": {
       "code": "FH-WOE-24",
@@ -6429,7 +13074,17 @@ window.FH_GAMEDATA = {
       "num": "24",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-24-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-24-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-25": {
       "code": "FH-WOE-25",
@@ -6438,7 +13093,17 @@ window.FH_GAMEDATA = {
       "num": "25",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-25-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-25-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-26": {
       "code": "FH-WOE-26",
@@ -6447,7 +13112,17 @@ window.FH_GAMEDATA = {
       "num": "26",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-26-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-26-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-27": {
       "code": "FH-WOE-27",
@@ -6456,7 +13131,17 @@ window.FH_GAMEDATA = {
       "num": "27",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-27-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-27-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-28": {
       "code": "FH-WOE-28",
@@ -6465,7 +13150,17 @@ window.FH_GAMEDATA = {
       "num": "28",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-28-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-28-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-29": {
       "code": "FH-WOE-29",
@@ -6474,7 +13169,17 @@ window.FH_GAMEDATA = {
       "num": "29",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-29-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-29-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-30": {
       "code": "FH-WOE-30",
@@ -6483,7 +13188,17 @@ window.FH_GAMEDATA = {
       "num": "30",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-30-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-30-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-31": {
       "code": "FH-WOE-31",
@@ -6492,7 +13207,17 @@ window.FH_GAMEDATA = {
       "num": "31",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-31-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-31-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-32": {
       "code": "FH-WOE-32",
@@ -6501,7 +13226,17 @@ window.FH_GAMEDATA = {
       "num": "32",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-32-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-32-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-33": {
       "code": "FH-WOE-33",
@@ -6510,7 +13245,17 @@ window.FH_GAMEDATA = {
       "num": "33",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-33-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-33-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-34": {
       "code": "FH-WOE-34",
@@ -6519,7 +13264,17 @@ window.FH_GAMEDATA = {
       "num": "34",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-34-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-34-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-35": {
       "code": "FH-WOE-35",
@@ -6528,7 +13283,17 @@ window.FH_GAMEDATA = {
       "num": "35",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-35-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-35-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-36": {
       "code": "FH-WOE-36",
@@ -6537,7 +13302,17 @@ window.FH_GAMEDATA = {
       "num": "36",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-36-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-36-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-37": {
       "code": "FH-WOE-37",
@@ -6546,7 +13321,17 @@ window.FH_GAMEDATA = {
       "num": "37",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-37-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-37-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-38": {
       "code": "FH-WOE-38",
@@ -6555,7 +13340,17 @@ window.FH_GAMEDATA = {
       "num": "38",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-38-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-38-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-39": {
       "code": "FH-WOE-39",
@@ -6564,7 +13359,17 @@ window.FH_GAMEDATA = {
       "num": "39",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-39-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-39-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-40": {
       "code": "FH-WOE-40",
@@ -6573,7 +13378,17 @@ window.FH_GAMEDATA = {
       "num": "40",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-40-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-40-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-41": {
       "code": "FH-WOE-41",
@@ -6582,7 +13397,17 @@ window.FH_GAMEDATA = {
       "num": "41",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-41-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-41-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-42": {
       "code": "FH-WOE-42",
@@ -6591,7 +13416,17 @@ window.FH_GAMEDATA = {
       "num": "42",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-42-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-42-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-43": {
       "code": "FH-WOE-43",
@@ -6600,7 +13435,17 @@ window.FH_GAMEDATA = {
       "num": "43",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-43-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-43-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-44": {
       "code": "FH-WOE-44",
@@ -6609,7 +13454,17 @@ window.FH_GAMEDATA = {
       "num": "44",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-44-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-44-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-45": {
       "code": "FH-WOE-45",
@@ -6618,7 +13473,17 @@ window.FH_GAMEDATA = {
       "num": "45",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-45-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-45-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-46": {
       "code": "FH-WOE-46",
@@ -6627,7 +13492,17 @@ window.FH_GAMEDATA = {
       "num": "46",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-46-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-46-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-47": {
       "code": "FH-WOE-47",
@@ -6636,7 +13511,17 @@ window.FH_GAMEDATA = {
       "num": "47",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-47-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-47-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-48": {
       "code": "FH-WOE-48",
@@ -6645,7 +13530,17 @@ window.FH_GAMEDATA = {
       "num": "48",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-48-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-48-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-49": {
       "code": "FH-WOE-49",
@@ -6654,7 +13549,17 @@ window.FH_GAMEDATA = {
       "num": "49",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-49-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-49-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-50": {
       "code": "FH-WOE-50",
@@ -6663,7 +13568,17 @@ window.FH_GAMEDATA = {
       "num": "50",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-50-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-50-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-51": {
       "code": "FH-WOE-51",
@@ -6672,7 +13587,17 @@ window.FH_GAMEDATA = {
       "num": "51",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-51-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-51-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-52": {
       "code": "FH-WOE-52",
@@ -6681,7 +13606,17 @@ window.FH_GAMEDATA = {
       "num": "52",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-52-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-52-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-53": {
       "code": "FH-WOE-53",
@@ -6690,7 +13625,17 @@ window.FH_GAMEDATA = {
       "num": "53",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-53-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-53-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-54": {
       "code": "FH-WOE-54",
@@ -6699,7 +13644,17 @@ window.FH_GAMEDATA = {
       "num": "54",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-54-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-54-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-55": {
       "code": "FH-WOE-55",
@@ -6708,7 +13663,17 @@ window.FH_GAMEDATA = {
       "num": "55",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-55-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-55-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-56": {
       "code": "FH-WOE-56",
@@ -6717,7 +13682,17 @@ window.FH_GAMEDATA = {
       "num": "56",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-56-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-56-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-57": {
       "code": "FH-WOE-57",
@@ -6726,7 +13701,17 @@ window.FH_GAMEDATA = {
       "num": "57",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-57-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-57-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-58": {
       "code": "FH-WOE-58",
@@ -6735,7 +13720,17 @@ window.FH_GAMEDATA = {
       "num": "58",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-58-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-58-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-59": {
       "code": "FH-WOE-59",
@@ -6744,7 +13739,17 @@ window.FH_GAMEDATA = {
       "num": "59",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-59-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-59-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-60": {
       "code": "FH-WOE-60",
@@ -6753,7 +13758,17 @@ window.FH_GAMEDATA = {
       "num": "60",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-60-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-60-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-61": {
       "code": "FH-WOE-61",
@@ -6762,7 +13777,17 @@ window.FH_GAMEDATA = {
       "num": "61",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-61-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-61-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-62": {
       "code": "FH-WOE-62",
@@ -6771,7 +13796,17 @@ window.FH_GAMEDATA = {
       "num": "62",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-62-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-62-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-63": {
       "code": "FH-WOE-63",
@@ -6780,7 +13815,17 @@ window.FH_GAMEDATA = {
       "num": "63",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-63-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-63-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-64": {
       "code": "FH-WOE-64",
@@ -6789,7 +13834,17 @@ window.FH_GAMEDATA = {
       "num": "64",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-64-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-64-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-65": {
       "code": "FH-WOE-65",
@@ -6798,7 +13853,17 @@ window.FH_GAMEDATA = {
       "num": "65",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-65-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-65-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-66": {
       "code": "FH-WOE-66",
@@ -6807,7 +13872,17 @@ window.FH_GAMEDATA = {
       "num": "66",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-66-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-66-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-67": {
       "code": "FH-WOE-67",
@@ -6816,7 +13891,17 @@ window.FH_GAMEDATA = {
       "num": "67",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-67-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-67-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-68": {
       "code": "FH-WOE-68",
@@ -6825,7 +13910,17 @@ window.FH_GAMEDATA = {
       "num": "68",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-68-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-68-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-69": {
       "code": "FH-WOE-69",
@@ -6834,7 +13929,17 @@ window.FH_GAMEDATA = {
       "num": "69",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-69-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-69-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-70": {
       "code": "FH-WOE-70",
@@ -6843,7 +13948,17 @@ window.FH_GAMEDATA = {
       "num": "70",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-70-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-70-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-71": {
       "code": "FH-WOE-71",
@@ -6852,7 +13967,17 @@ window.FH_GAMEDATA = {
       "num": "71",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-71-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-71-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-72": {
       "code": "FH-WOE-72",
@@ -6861,7 +13986,17 @@ window.FH_GAMEDATA = {
       "num": "72",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-72-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-72-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-73": {
       "code": "FH-WOE-73",
@@ -6870,7 +14005,17 @@ window.FH_GAMEDATA = {
       "num": "73",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-73-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-73-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-74": {
       "code": "FH-WOE-74",
@@ -6879,7 +14024,17 @@ window.FH_GAMEDATA = {
       "num": "74",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-74-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-74-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-75": {
       "code": "FH-WOE-75",
@@ -6888,7 +14043,17 @@ window.FH_GAMEDATA = {
       "num": "75",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-75-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-75-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-76": {
       "code": "FH-WOE-76",
@@ -6897,7 +14062,17 @@ window.FH_GAMEDATA = {
       "num": "76",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-76-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-76-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-77": {
       "code": "FH-WOE-77",
@@ -6906,7 +14081,17 @@ window.FH_GAMEDATA = {
       "num": "77",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-77-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-77-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-78": {
       "code": "FH-WOE-78",
@@ -6915,7 +14100,17 @@ window.FH_GAMEDATA = {
       "num": "78",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-78-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-78-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-79": {
       "code": "FH-WOE-79",
@@ -6924,7 +14119,17 @@ window.FH_GAMEDATA = {
       "num": "79",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-79-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-79-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-80": {
       "code": "FH-WOE-80",
@@ -6933,7 +14138,17 @@ window.FH_GAMEDATA = {
       "num": "80",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-80-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-80-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WOE-81": {
       "code": "FH-WOE-81",
@@ -6942,7 +14157,17 @@ window.FH_GAMEDATA = {
       "num": "81",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-81-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/outpost/fh-woe-81-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-01": {
       "code": "FH-SRE-01",
@@ -6951,7 +14176,17 @@ window.FH_GAMEDATA = {
       "num": "01",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-01-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-01-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "The summer thaw has turned the forest track into a rushing stream of meltwater. A merchant caravan from Whitefire Wood is stuck axle-deep in the mud, its driver shouting for aid as scavengers circle the treeline.",
+      "storyZh": "夏季融雪將林間小道變成了湍急的溪流。一支來自白火森林的商隊車軸深陷泥濘，車夫大聲呼救，而林線邊緣正有拾荒者虎視眈眈。",
+      "optAEn": "Wade into the freezing mud to haul the wagon free and drive off the scavengers.",
+      "optAZh": "涉入冰冷的泥濘將貨車拉出，並驅趕周圍的拾荒者。",
+      "optBEn": "Demand a hefty salvage fee before lifting a finger.",
+      "optBZh": "要求對方先支付一筆可觀的救援費才肯出手相助。",
+      "resAEn": "The grateful merchant rewards you with rare herbs and spreads word of your heroism. Gain 1 Arrowvine, 1 Axenut, and +1 Prosperity.",
+      "resAZh": "感激的商人贈予你們珍貴草藥，並四處宣揚你們的義舉。獲得 1 箭藤、1 斧堅果與 +1 繁榮度。",
+      "resBEn": "The merchant grudgingly pays up. Each character gains 5 Gold; lose 1 Morale.",
+      "resBZh": "商人極不情願地付了錢。每位角色獲得 5 金幣；失去 1 士氣。"
     },
     "FH-SRE-02": {
       "code": "FH-SRE-02",
@@ -6960,7 +14195,17 @@ window.FH_GAMEDATA = {
       "num": "02",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-02-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-02-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-03": {
       "code": "FH-SRE-03",
@@ -6969,7 +14214,17 @@ window.FH_GAMEDATA = {
       "num": "03",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-03-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-03-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-04": {
       "code": "FH-SRE-04",
@@ -6978,7 +14233,17 @@ window.FH_GAMEDATA = {
       "num": "04",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-04-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-04-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-05": {
       "code": "FH-SRE-05",
@@ -6987,7 +14252,17 @@ window.FH_GAMEDATA = {
       "num": "05",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-05-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-05-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-06": {
       "code": "FH-SRE-06",
@@ -6996,7 +14271,17 @@ window.FH_GAMEDATA = {
       "num": "06",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-06-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-06-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-07": {
       "code": "FH-SRE-07",
@@ -7005,7 +14290,17 @@ window.FH_GAMEDATA = {
       "num": "07",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-07-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-07-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-08": {
       "code": "FH-SRE-08",
@@ -7014,7 +14309,17 @@ window.FH_GAMEDATA = {
       "num": "08",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-08-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-08-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-09": {
       "code": "FH-SRE-09",
@@ -7023,7 +14328,17 @@ window.FH_GAMEDATA = {
       "num": "09",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-09-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-09-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-10": {
       "code": "FH-SRE-10",
@@ -7032,7 +14347,17 @@ window.FH_GAMEDATA = {
       "num": "10",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-10-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-10-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-11": {
       "code": "FH-SRE-11",
@@ -7041,7 +14366,17 @@ window.FH_GAMEDATA = {
       "num": "11",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-11-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-11-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-12": {
       "code": "FH-SRE-12",
@@ -7050,7 +14385,17 @@ window.FH_GAMEDATA = {
       "num": "12",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-12-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-12-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-13": {
       "code": "FH-SRE-13",
@@ -7059,7 +14404,17 @@ window.FH_GAMEDATA = {
       "num": "13",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-13-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-13-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-14": {
       "code": "FH-SRE-14",
@@ -7068,7 +14423,17 @@ window.FH_GAMEDATA = {
       "num": "14",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-14-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-14-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-15": {
       "code": "FH-SRE-15",
@@ -7077,7 +14442,17 @@ window.FH_GAMEDATA = {
       "num": "15",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-15-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-15-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-16": {
       "code": "FH-SRE-16",
@@ -7086,7 +14461,17 @@ window.FH_GAMEDATA = {
       "num": "16",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-16-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-16-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-17": {
       "code": "FH-SRE-17",
@@ -7095,7 +14480,17 @@ window.FH_GAMEDATA = {
       "num": "17",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-17-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-17-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-18": {
       "code": "FH-SRE-18",
@@ -7104,7 +14499,17 @@ window.FH_GAMEDATA = {
       "num": "18",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-18-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-18-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-19": {
       "code": "FH-SRE-19",
@@ -7113,7 +14518,17 @@ window.FH_GAMEDATA = {
       "num": "19",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-19-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-19-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-20": {
       "code": "FH-SRE-20",
@@ -7122,7 +14537,17 @@ window.FH_GAMEDATA = {
       "num": "20",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-20-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-20-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-21": {
       "code": "FH-SRE-21",
@@ -7131,7 +14556,17 @@ window.FH_GAMEDATA = {
       "num": "21",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-21-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-21-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-22": {
       "code": "FH-SRE-22",
@@ -7140,7 +14575,17 @@ window.FH_GAMEDATA = {
       "num": "22",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-22-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-22-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-23": {
       "code": "FH-SRE-23",
@@ -7149,7 +14594,17 @@ window.FH_GAMEDATA = {
       "num": "23",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-23-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-23-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-24": {
       "code": "FH-SRE-24",
@@ -7158,7 +14613,17 @@ window.FH_GAMEDATA = {
       "num": "24",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-24-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-24-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-25": {
       "code": "FH-SRE-25",
@@ -7167,7 +14632,17 @@ window.FH_GAMEDATA = {
       "num": "25",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-25-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-25-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-26": {
       "code": "FH-SRE-26",
@@ -7176,7 +14651,17 @@ window.FH_GAMEDATA = {
       "num": "26",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-26-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-26-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-27": {
       "code": "FH-SRE-27",
@@ -7185,7 +14670,17 @@ window.FH_GAMEDATA = {
       "num": "27",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-27-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-27-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-28": {
       "code": "FH-SRE-28",
@@ -7194,7 +14689,17 @@ window.FH_GAMEDATA = {
       "num": "28",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-28-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-28-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-29": {
       "code": "FH-SRE-29",
@@ -7203,7 +14708,17 @@ window.FH_GAMEDATA = {
       "num": "29",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-29-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-29-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-30": {
       "code": "FH-SRE-30",
@@ -7212,7 +14727,17 @@ window.FH_GAMEDATA = {
       "num": "30",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-30-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-30-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-31": {
       "code": "FH-SRE-31",
@@ -7221,7 +14746,17 @@ window.FH_GAMEDATA = {
       "num": "31",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-31-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-31-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-32": {
       "code": "FH-SRE-32",
@@ -7230,7 +14765,17 @@ window.FH_GAMEDATA = {
       "num": "32",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-32-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-32-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-33": {
       "code": "FH-SRE-33",
@@ -7239,7 +14784,17 @@ window.FH_GAMEDATA = {
       "num": "33",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-33-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-33-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-34": {
       "code": "FH-SRE-34",
@@ -7248,7 +14803,17 @@ window.FH_GAMEDATA = {
       "num": "34",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-34-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-34-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-35": {
       "code": "FH-SRE-35",
@@ -7257,7 +14822,17 @@ window.FH_GAMEDATA = {
       "num": "35",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-35-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-35-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-36": {
       "code": "FH-SRE-36",
@@ -7266,7 +14841,17 @@ window.FH_GAMEDATA = {
       "num": "36",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-36-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-36-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-37": {
       "code": "FH-SRE-37",
@@ -7275,7 +14860,17 @@ window.FH_GAMEDATA = {
       "num": "37",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-37-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-37-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-38": {
       "code": "FH-SRE-38",
@@ -7284,7 +14879,17 @@ window.FH_GAMEDATA = {
       "num": "38",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-38-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-38-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-39": {
       "code": "FH-SRE-39",
@@ -7293,7 +14898,17 @@ window.FH_GAMEDATA = {
       "num": "39",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-39-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-39-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-40": {
       "code": "FH-SRE-40",
@@ -7302,7 +14917,17 @@ window.FH_GAMEDATA = {
       "num": "40",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-40-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-40-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-41": {
       "code": "FH-SRE-41",
@@ -7311,7 +14936,17 @@ window.FH_GAMEDATA = {
       "num": "41",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-41-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-41-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-42": {
       "code": "FH-SRE-42",
@@ -7320,7 +14955,17 @@ window.FH_GAMEDATA = {
       "num": "42",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-42-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-42-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-43": {
       "code": "FH-SRE-43",
@@ -7329,7 +14974,17 @@ window.FH_GAMEDATA = {
       "num": "43",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-43-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-43-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-44": {
       "code": "FH-SRE-44",
@@ -7338,7 +14993,17 @@ window.FH_GAMEDATA = {
       "num": "44",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-44-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-44-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-45": {
       "code": "FH-SRE-45",
@@ -7347,7 +15012,17 @@ window.FH_GAMEDATA = {
       "num": "45",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-45-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-45-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-46": {
       "code": "FH-SRE-46",
@@ -7356,7 +15031,17 @@ window.FH_GAMEDATA = {
       "num": "46",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-46-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-46-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-47": {
       "code": "FH-SRE-47",
@@ -7365,7 +15050,17 @@ window.FH_GAMEDATA = {
       "num": "47",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-47-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-47-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-48": {
       "code": "FH-SRE-48",
@@ -7374,7 +15069,17 @@ window.FH_GAMEDATA = {
       "num": "48",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-48-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-48-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-49": {
       "code": "FH-SRE-49",
@@ -7383,7 +15088,17 @@ window.FH_GAMEDATA = {
       "num": "49",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-49-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-49-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-50": {
       "code": "FH-SRE-50",
@@ -7392,7 +15107,17 @@ window.FH_GAMEDATA = {
       "num": "50",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-50-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-50-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-51": {
       "code": "FH-SRE-51",
@@ -7401,7 +15126,17 @@ window.FH_GAMEDATA = {
       "num": "51",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-51-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-51-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-SRE-52": {
       "code": "FH-SRE-52",
@@ -7410,7 +15145,17 @@ window.FH_GAMEDATA = {
       "num": "52",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-52-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-sre-52-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-01": {
       "code": "FH-WRE-01",
@@ -7419,7 +15164,17 @@ window.FH_GAMEDATA = {
       "num": "01",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-01-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-01-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "A freezing gale sweeps down from the Copperneck peaks as your party trudges along the snow-choked trail. Ahead, an overturned supply sled lies half-buried in a drift, guarded by two desperate Algox scouts shivering beside a dying fire.",
+      "storyZh": "刺骨的寒風從銅頸山脈呼嘯而下，你們在積雪深厚的道路上艱難前行。前方一輛翻覆的補給雪橇半埋在雪堆中，兩名絕望的阿爾戈克斯斥候正瑟縮在將熄的火堆旁守著雪橇。",
+      "optAEn": "Offer them warm rations and help right the sled peacefully.",
+      "optAZh": "分給他們溫熱的口糧，並和平地協助扶正雪橇。",
+      "optBEn": "Ambush the weakened scouts and claim the supplies for Frosthaven.",
+      "optBZh": "突襲虛弱的斥候，將這批補給物資帶回冰港。",
+      "resAEn": "Moved by your mercy, the scouts share half the timber and mark safe paths ahead. Gain 2 Lumber and +1 Morale.",
+      "resAZh": "斥候被你們的善意感動，分出了一半木材並標記出安全路徑。獲得 2 木材與 +1 士氣。",
+      "resBEn": "You seize the cargo easily, though the bitter act weighs on the party. Gain 3 Lumber, 1 Metal, and lose 1 Morale.",
+      "resBZh": "你們輕鬆奪取了貨物，但這冷酷的舉動讓隊伍心情沉重。獲得 3 木材、1 金屬，並失去 1 士氣。"
     },
     "FH-WRE-02": {
       "code": "FH-WRE-02",
@@ -7428,7 +15183,17 @@ window.FH_GAMEDATA = {
       "num": "02",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-02-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-02-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-03": {
       "code": "FH-WRE-03",
@@ -7437,7 +15202,17 @@ window.FH_GAMEDATA = {
       "num": "03",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-03-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-03-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-04": {
       "code": "FH-WRE-04",
@@ -7446,7 +15221,17 @@ window.FH_GAMEDATA = {
       "num": "04",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-04-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-04-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-05": {
       "code": "FH-WRE-05",
@@ -7455,7 +15240,17 @@ window.FH_GAMEDATA = {
       "num": "05",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-05-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-05-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-06": {
       "code": "FH-WRE-06",
@@ -7464,7 +15259,17 @@ window.FH_GAMEDATA = {
       "num": "06",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-06-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-06-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-07": {
       "code": "FH-WRE-07",
@@ -7473,7 +15278,17 @@ window.FH_GAMEDATA = {
       "num": "07",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-07-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-07-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-08": {
       "code": "FH-WRE-08",
@@ -7482,7 +15297,17 @@ window.FH_GAMEDATA = {
       "num": "08",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-08-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-08-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-09": {
       "code": "FH-WRE-09",
@@ -7491,7 +15316,17 @@ window.FH_GAMEDATA = {
       "num": "09",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-09-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-09-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-10": {
       "code": "FH-WRE-10",
@@ -7500,7 +15335,17 @@ window.FH_GAMEDATA = {
       "num": "10",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-10-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-10-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-11": {
       "code": "FH-WRE-11",
@@ -7509,7 +15354,17 @@ window.FH_GAMEDATA = {
       "num": "11",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-11-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-11-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-12": {
       "code": "FH-WRE-12",
@@ -7518,7 +15373,17 @@ window.FH_GAMEDATA = {
       "num": "12",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-12-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-12-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-13": {
       "code": "FH-WRE-13",
@@ -7527,7 +15392,17 @@ window.FH_GAMEDATA = {
       "num": "13",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-13-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-13-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-14": {
       "code": "FH-WRE-14",
@@ -7536,7 +15411,17 @@ window.FH_GAMEDATA = {
       "num": "14",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-14-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-14-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-15": {
       "code": "FH-WRE-15",
@@ -7545,7 +15430,17 @@ window.FH_GAMEDATA = {
       "num": "15",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-15-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-15-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-16": {
       "code": "FH-WRE-16",
@@ -7554,7 +15449,17 @@ window.FH_GAMEDATA = {
       "num": "16",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-16-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-16-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-17": {
       "code": "FH-WRE-17",
@@ -7563,7 +15468,17 @@ window.FH_GAMEDATA = {
       "num": "17",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-17-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-17-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-18": {
       "code": "FH-WRE-18",
@@ -7572,7 +15487,17 @@ window.FH_GAMEDATA = {
       "num": "18",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-18-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-18-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-19": {
       "code": "FH-WRE-19",
@@ -7581,7 +15506,17 @@ window.FH_GAMEDATA = {
       "num": "19",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-19-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-19-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-20": {
       "code": "FH-WRE-20",
@@ -7590,7 +15525,17 @@ window.FH_GAMEDATA = {
       "num": "20",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-20-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-20-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-21": {
       "code": "FH-WRE-21",
@@ -7599,7 +15544,17 @@ window.FH_GAMEDATA = {
       "num": "21",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-21-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-21-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-22": {
       "code": "FH-WRE-22",
@@ -7608,7 +15563,17 @@ window.FH_GAMEDATA = {
       "num": "22",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-22-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-22-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-23": {
       "code": "FH-WRE-23",
@@ -7617,7 +15582,17 @@ window.FH_GAMEDATA = {
       "num": "23",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-23-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-23-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-24": {
       "code": "FH-WRE-24",
@@ -7626,7 +15601,17 @@ window.FH_GAMEDATA = {
       "num": "24",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-24-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-24-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-25": {
       "code": "FH-WRE-25",
@@ -7635,7 +15620,17 @@ window.FH_GAMEDATA = {
       "num": "25",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-25-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-25-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-26": {
       "code": "FH-WRE-26",
@@ -7644,7 +15639,17 @@ window.FH_GAMEDATA = {
       "num": "26",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-26-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-26-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-27": {
       "code": "FH-WRE-27",
@@ -7653,7 +15658,17 @@ window.FH_GAMEDATA = {
       "num": "27",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-27-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-27-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-28": {
       "code": "FH-WRE-28",
@@ -7662,7 +15677,17 @@ window.FH_GAMEDATA = {
       "num": "28",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-28-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-28-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-29": {
       "code": "FH-WRE-29",
@@ -7671,7 +15696,17 @@ window.FH_GAMEDATA = {
       "num": "29",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-29-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-29-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-30": {
       "code": "FH-WRE-30",
@@ -7680,7 +15715,17 @@ window.FH_GAMEDATA = {
       "num": "30",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-30-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-30-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-31": {
       "code": "FH-WRE-31",
@@ -7689,7 +15734,17 @@ window.FH_GAMEDATA = {
       "num": "31",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-31-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-31-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-32": {
       "code": "FH-WRE-32",
@@ -7698,7 +15753,17 @@ window.FH_GAMEDATA = {
       "num": "32",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-32-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-32-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-33": {
       "code": "FH-WRE-33",
@@ -7707,7 +15772,17 @@ window.FH_GAMEDATA = {
       "num": "33",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-33-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-33-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-34": {
       "code": "FH-WRE-34",
@@ -7716,7 +15791,17 @@ window.FH_GAMEDATA = {
       "num": "34",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-34-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-34-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-35": {
       "code": "FH-WRE-35",
@@ -7725,7 +15810,17 @@ window.FH_GAMEDATA = {
       "num": "35",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-35-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-35-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-36": {
       "code": "FH-WRE-36",
@@ -7734,7 +15829,17 @@ window.FH_GAMEDATA = {
       "num": "36",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-36-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-36-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-37": {
       "code": "FH-WRE-37",
@@ -7743,7 +15848,17 @@ window.FH_GAMEDATA = {
       "num": "37",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-37-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-37-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-38": {
       "code": "FH-WRE-38",
@@ -7752,7 +15867,17 @@ window.FH_GAMEDATA = {
       "num": "38",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-38-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-38-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-39": {
       "code": "FH-WRE-39",
@@ -7761,7 +15886,17 @@ window.FH_GAMEDATA = {
       "num": "39",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-39-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-39-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-40": {
       "code": "FH-WRE-40",
@@ -7770,7 +15905,17 @@ window.FH_GAMEDATA = {
       "num": "40",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-40-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-40-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-41": {
       "code": "FH-WRE-41",
@@ -7779,7 +15924,17 @@ window.FH_GAMEDATA = {
       "num": "41",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-41-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-41-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-42": {
       "code": "FH-WRE-42",
@@ -7788,7 +15943,17 @@ window.FH_GAMEDATA = {
       "num": "42",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-42-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-42-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-43": {
       "code": "FH-WRE-43",
@@ -7797,7 +15962,17 @@ window.FH_GAMEDATA = {
       "num": "43",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-43-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-43-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-44": {
       "code": "FH-WRE-44",
@@ -7806,7 +15981,17 @@ window.FH_GAMEDATA = {
       "num": "44",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-44-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-44-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-45": {
       "code": "FH-WRE-45",
@@ -7815,7 +16000,17 @@ window.FH_GAMEDATA = {
       "num": "45",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-45-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-45-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-46": {
       "code": "FH-WRE-46",
@@ -7824,7 +16019,17 @@ window.FH_GAMEDATA = {
       "num": "46",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-46-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-46-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-47": {
       "code": "FH-WRE-47",
@@ -7833,7 +16038,17 @@ window.FH_GAMEDATA = {
       "num": "47",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-47-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-47-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-48": {
       "code": "FH-WRE-48",
@@ -7842,7 +16057,17 @@ window.FH_GAMEDATA = {
       "num": "48",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-48-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-48-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     },
     "FH-WRE-49": {
       "code": "FH-WRE-49",
@@ -7851,7 +16076,17 @@ window.FH_GAMEDATA = {
       "num": "49",
       "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-49-f.png",
       "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-49-b.png",
-      "notes": ""
+      "notes": "",
+      "storyEn": "",
+      "storyZh": "",
+      "optAEn": "Option A",
+      "optAZh": "選項 A",
+      "optBEn": "Option B",
+      "optBZh": "選項 B",
+      "resAEn": "",
+      "resAZh": "",
+      "resBEn": "",
+      "resBZh": ""
     }
   },
   "scenarios": [
@@ -9795,10 +18030,11 @@ window.FH_GAMEDATA = {
       "status": "solved",
       "en": "The Puzzle Book Seal & Introduction",
       "zh": "謎題書封印與序言",
-      "clueEn": "Milestone: Open the sealed Puzzle Book when instructed by the campaign.",
-      "clueZh": "里程碑：依戰役指示開啟密封的謎題書。",
-      "answer": "Opened (已開啟)",
-      "reward": "Unlocks Pages 2–5"
+      "clueEn": "Open the sealed Puzzle Book when instructed by the campaign.",
+      "clueZh": "依戰役指示開啟密封的謎題書。",
+      "answer": "Opened",
+      "conclusionEn": "The ancient tome opens, revealing cryptic glyphs and interlocking mechanisms.",
+      "conclusionZh": "古老典籍緩緩開啟，展現出神秘符文與連鎖機關。"
     },
     {
       "id": "puz_2",
@@ -9806,21 +18042,23 @@ window.FH_GAMEDATA = {
       "status": "solved",
       "en": "Ancient Numerals & Counting Symbols",
       "zh": "遠古數字與符號算式",
-      "clueEn": "Milestone: Available upon opening the Puzzle Book. Decode the dot (1) and line (2) numeral system across the three equations.",
-      "clueZh": "里程碑：開啟謎題書即可解謎。破解點（1）與線（2）組成的遠古數字系統並計算三道算式。",
-      "answer": "Section 29.5",
-      "reward": "Unlocks next puzzle clue / campaign progress"
+      "clueEn": "Decode the dot (1) and line (2) numeral system across the three equations.",
+      "clueZh": "破解點（1）與線（2）組成的遠古數字系統並計算三道算式。",
+      "answer": "29.5",
+      "conclusionEn": "Section 29.5 unlocked! You deciphered the basic numeral notation of the ancients.",
+      "conclusionZh": "已解鎖章節 29.5！你們成功破譯了遠古文明的基礎數字記法。"
     },
     {
       "id": "puz_3",
       "page": "Pages 4–5",
       "status": "solved",
-      "en": "The Unfettered Cipher (and Sub-Puzzle)",
-      "zh": "無拘者密碼（含子謎題）",
-      "clueEn": "Milestone: Decode the 1:1 Unfettered glyph substitution ('THERE...'). Sub-puzzle uses rotating Caesar cipher after Algox chain (Scenario 27 or 41).",
-      "clueZh": "里程碑：破解 1:1 無拘者符文替換密碼（首字為 THERE）。子謎題需在阿爾戈克斯線（劇本 27 或 41）後使用輪轉凱撒密碼破解。",
-      "answer": "Section 30.6 (Sub-puzzle: Section 35.1)",
-      "reward": "Advances Unfettered / Ancient Technology arc"
+      "en": "The Unfettered Cipher",
+      "zh": "無拘者密碼",
+      "clueEn": "Decode the 1:1 Unfettered glyph substitution ('THERE...'). Sub-puzzle uses rotating Caesar cipher after Scenario 27/41.",
+      "clueZh": "破解 1:1 無拘者符文替換密碼（首字為 THERE）。子謎題需在劇本 27/41 後使用輪轉凱撒密碼破解。",
+      "answer": "30.6",
+      "conclusionEn": "Section 30.6 (and 35.1) unlocked! The Unfettered communication logs are now readable.",
+      "conclusionZh": "已解鎖章節 30.6（及 35.1）！無拘者的通訊日誌已可閱讀。"
     },
     {
       "id": "puz_4",
@@ -9828,32 +18066,35 @@ window.FH_GAMEDATA = {
       "status": "solved",
       "en": "Prismatic Laser & Mirror Reflection",
       "zh": "稜鏡雷射與鏡面反射",
-      "clueEn": "Milestone: Complete the Spire questline (Scenario 34) to obtain the three color sequence. Trace the colored beams across white/colored/black mirrors to form three digits.",
-      "clueZh": "里程碑：完成尖塔任務線（劇本 34）獲得三色順序。追蹤雷射光束經白/彩/黑鏡反射後的軌跡，讀出三個數字（4、3、5）。",
-      "answer": "Section 43.5",
-      "reward": "Advances Spire & Puzzle Book storyline"
+      "clueEn": "Complete Scenario 34 to obtain the three-color sequence and trace the beams across mirrors.",
+      "clueZh": "完成劇本 34 獲得三色順序，追蹤雷射光束經白/彩/黑鏡反射後的軌跡。",
+      "answer": "43.5",
+      "conclusionEn": "Section 43.5 unlocked! The reflected beams form the digits 4, 3, and 5.",
+      "conclusionZh": "已解鎖章節 43.5！反射光束匯聚成數字 4、3、5。"
     },
     {
       "id": "puz_5",
       "page": "Pages 8–9",
       "status": "solved",
-      "en": "Rotating Gear Wheels (and Sub-Puzzle)",
-      "zh": "旋轉齒輪盤（含子謎題）",
-      "clueEn": "Milestone: Obtain the symbol sequence at the end of Scenario 9 or 20. Align the outer symbols on the rotating gears to read the inner code.",
-      "clueZh": "里程碑：在劇本 9 或 20 結尾獲得符號序列。旋轉齒輪使外圈對齊指定符號，讀取內圈對應密碼。",
-      "answer": "Section 26.5 (Sub-puzzle: Section 52.3)",
-      "reward": "Unlocks Pages 10–11"
+      "en": "Rotating Gear Wheels",
+      "zh": "旋轉齒輪盤",
+      "clueEn": "Obtain the symbol sequence from Scenario 9 or 20 and align the outer symbols on the gears.",
+      "clueZh": "在劇本 9 或 20 結尾獲得符號序列，旋轉齒輪對齊外圈符號。",
+      "answer": "26.5",
+      "conclusionEn": "Section 26.5 (and 52.3) unlocked! The interlocking gears click into place.",
+      "conclusionZh": "已解鎖章節 26.5（及 52.3）！連鎖齒輪準確卡入定位。"
     },
     {
       "id": "puz_6",
       "page": "Pages 10–11",
       "status": "solved",
-      "en": "The Eccentric's Poem: Ice, Junk & Walls (and Sub-Puzzle)",
-      "zh": "怪人的詩篇：冰塊、廢料與牆壁（含子謎題）",
-      "clueEn": "Milestone: Complete Scenario 21 (Realm of Endless Frost). Count the Ice, Junk, and Walls described in the poem's rooms. Sub-puzzle requires Ember Energy Source (Scenario 33).",
-      "clueZh": "里程碑：完成劇本 21（無盡霜域）。根據詩篇中各房間的描述計算冰塊、廢料與牆壁數量。子謎題需取得餘燼能源（劇本 33）。",
-      "answer": "Section 36.8 (Sub-puzzle: Section 46.2)",
-      "reward": "Unlocks Pages 12–13"
+      "en": "The Eccentric's Poem: Ice, Junk & Walls",
+      "zh": "怪人的詩篇：冰塊、廢料與牆壁",
+      "clueEn": "Complete Scenario 21 (Realm of Endless Frost) and count Ice, Junk, and Walls in the poem's rooms.",
+      "clueZh": "完成劇本 21（無盡霜域），根據詩篇描述計算各房間的冰塊、廢料與牆壁數量。",
+      "answer": "36.8",
+      "conclusionEn": "Section 36.8 (and 46.2) unlocked! The eccentric's hidden coordinates are revealed.",
+      "conclusionZh": "已解鎖章節 36.8（及 46.2）！怪人隱藏的座標位置已被揭開。"
     },
     {
       "id": "puz_7",
@@ -9861,10 +18102,11 @@ window.FH_GAMEDATA = {
       "status": "solved",
       "en": "Character Portrait Clues & Coordinates",
       "zh": "角色肖像線索與座標",
-      "clueEn": "Milestone: Inspect specific details on Frosthaven character portraits (e.g., Drifter=3, Boneshaper=6, Deathwalker=5, Blinkblade=9) and count elements at the resulting map coordinates.",
-      "clueZh": "里程碑：檢視冰港角色立繪中的隱藏數量線索（如漂泊者=3、塑骨師=6、行死徒=5、瞬刃者=9），並於對應座標計數。",
-      "answer": "Solved (已解開)",
-      "reward": "Unlocks Pages 14–15"
+      "clueEn": "Inspect hidden details on Frosthaven character portraits and count elements at the resulting map coordinates.",
+      "clueZh": "檢視冰港角色立繪中的隱藏線索，並於對應地圖座標計數。",
+      "answer": "Solved",
+      "conclusionEn": "The portrait clues align with the northern coordinates, advancing the cipher.",
+      "conclusionZh": "角色立繪線索與北方座標成功對應，推進了密碼進度。"
     },
     {
       "id": "puz_8",
@@ -9872,21 +18114,23 @@ window.FH_GAMEDATA = {
       "status": "solved",
       "en": "The Four Ancient Coins & Tavern Lvl 3",
       "zh": "四枚古代硬幣與三級酒館",
-      "clueEn": "Milestone: Collect all four Ancient Coins (Items #245a–d) and upgrade Building 74 (Tavern) to Level 3 to uncover the combined cipher.",
-      "clueZh": "里程碑：集齊全部四枚古代硬幣（道具 #245a–d）並將 74 號建築（酒館）升至 3 級。",
-      "answer": "Section 14.1",
-      "reward": "Unlocks Pages 16–17"
+      "clueEn": "Collect all four Ancient Coins (#245a–d) and upgrade Tavern (#74) to Level 3.",
+      "clueZh": "集齊全部四枚古代硬幣（#245a–d）並將酒館（#74）升至 3 級。",
+      "answer": "14.1",
+      "conclusionEn": "Section 14.1 unlocked! The four coins fit into the tavern's hidden lock.",
+      "conclusionZh": "已解鎖章節 14.1！四枚硬幣完美嵌入酒館的隱藏機關鎖中。"
     },
     {
       "id": "puz_9",
       "page": "Pages 16–17",
       "status": "solved",
-      "en": "High Outpost Sanctums (Enhancer, Temple & Library)",
-      "zh": "哨站三大聖所（強化師、神殿與圖書館）",
-      "clueEn": "Milestone: Complete Scenario 61 (Life and Death) and upgrade Enhancer (#44), Temple of the Great Oak (#42), and Library (#83) to top levels.",
-      "clueZh": "里程碑：完成劇本 61（生與死）並將強化師 (#44)、大橡樹神殿 (#42) 與圖書館 (#83) 升至最高等級。",
-      "answer": "Section 87.4",
-      "reward": "Unlocks Pages 18–19"
+      "en": "High Outpost Sanctums",
+      "zh": "哨站三大聖所",
+      "clueEn": "Complete Scenario 61 and upgrade Enhancer (#44), Temple (#42), and Library (#83).",
+      "clueZh": "完成劇本 61 並將強化師（#44）、神殿（#42）與圖書館（#83）升至最高等級。",
+      "answer": "87.4",
+      "conclusionEn": "Section 87.4 unlocked! Frosthaven's scholars unite the three sanctums' knowledge.",
+      "conclusionZh": "已解鎖章節 87.4！冰港學者們匯集了三大聖所的知識。"
     },
     {
       "id": "puz_10",
@@ -9894,21 +18138,5062 @@ window.FH_GAMEDATA = {
       "status": "solved",
       "en": "The Three Riddles & Lurker Finale",
       "zh": "三道謎語與潛伏者終章",
-      "clueEn": "Milestone: Complete the Lurker questline and map section numbers into the cipher grid to translate and answer the three riddles.",
-      "clueZh": "里程碑：完成潛伏者任務線，將章節編號填入密碼表以破譯並回答三道謎語。",
-      "answer": "Section 39.4",
-      "reward": "Unlocks Pages 20–21 (Final Seal)"
+      "clueEn": "Complete the Lurker questline and map section numbers into the cipher grid to answer the three riddles.",
+      "clueZh": "完成潛伏者任務線，將章節編號填入密碼表以破譯並回答三道謎語。",
+      "answer": "39.4",
+      "conclusionEn": "Section 39.4 unlocked! Pages 20–21 are now open for your party to solve.",
+      "conclusionZh": "已解鎖章節 39.4！第 20–21 頁現已開啟，等待你們解謎。"
     },
     {
       "id": "puz_11",
       "page": "Pages 20–21",
+      "status": "unsolved",
+      "en": "The Stables Menagerie",
+      "zh": "獸欄珍禽異獸",
+      "clueEn": "Milestone: Capture monsters #01 through #10 in the Stables (the two special ones are not required) and examine their card details.",
+      "clueZh": "里程碑：在獸欄捕獲 #01 至 #10 號怪物（不含兩隻特殊怪物），檢視牠們的卡牌細節以找出章節編號。",
+      "answer": "68.5",
+      "conclusionEn": "Section 68.5 unlocked! Your Stables menagerie reveals the hidden harmonic code, unlocking Pages 22–23.",
+      "conclusionZh": "恭喜解鎖章節 68.5！獸欄中的生物揭示了隱藏的和諧密碼，已自動解鎖第 22–23 頁！"
+    },
+    {
+      "id": "puz_12",
+      "page": "Pages 22–23",
       "status": "locked",
-      "en": "The Final Seal (Locked)",
-      "zh": "最終封印（未解鎖）",
-      "clueEn": "Unlocked after solving Pages 18–19.",
-      "clueZh": "解開第 18–19 頁後解鎖。",
-      "answer": "",
-      "reward": ""
+      "en": "Master Craftsman's Riddles",
+      "zh": "大師工匠的謎題",
+      "clueEn": "Milestone: Upgrade Craftsman (#34) to Level 9 and inspect the artwork of top-tier crafted items to answer the riddles.",
+      "clueZh": "里程碑：將工匠坊（#34）升至 9 級，仔細觀察高階打造道具的卡面插畫以回答謎題。",
+      "answer": "59.3",
+      "conclusionEn": "Section 59.3 unlocked! The masterwork engravings point to the next seal, unlocking Pages 24–25.",
+      "conclusionZh": "恭喜解鎖章節 59.3！大師級工藝銘文指引了下一個封印，已自動解鎖第 24–25 頁！"
+    },
+    {
+      "id": "puz_13",
+      "page": "Pages 24–25",
+      "status": "locked",
+      "en": "The Mercenary Roster Cipher",
+      "zh": "傭兵名冊密碼",
+      "clueEn": "Milestone: Unlock all Frosthaven character classes and inspect the hidden numbers on their character boards.",
+      "clueZh": "里程碑：解鎖全部冰港職業，檢視各職業面板上的隱藏數字線索。",
+      "answer": "77.1",
+      "conclusionEn": "Section 77.1 unlocked! All 17 classes' hidden marks align, unlocking the Final Puzzle (Pages 26–27)!",
+      "conclusionZh": "恭喜解鎖章節 77.1！全部職業的隱藏印記已對齊，最終謎題（第 26–27 頁）已解鎖！"
+    },
+    {
+      "id": "puz_14",
+      "page": "Pages 26–27",
+      "status": "locked",
+      "en": "The Final Seal of Frosthaven",
+      "zh": "冰港最終封印",
+      "clueEn": "Milestone: Combine all 16 previous puzzle section numbers into the master cipher grid to decode the final three phrases.",
+      "clueZh": "里程碑：將先前 16 個謎題章節編號填入主密碼表，破譯最後三道密語。",
+      "answer": "64.3",
+      "conclusionEn": "Section 64.3 unlocked! You have solved the entire Frosthaven Puzzle Book and unveiled the ultimate secret of the North!",
+      "conclusionZh": "恭喜解鎖章節 64.3！你們已徹底破解整本《冰港謎題書》，揭開了北方大陸的終極秘密！"
+    }
+  ],
+  "shopItems": [
+    {
+      "num": "001",
+      "en": "Spyglass",
+      "zh": "單筒望遠鏡",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-001-spyglass-back.png",
+      "numInt": 1,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "002",
+      "en": "Crude Helmet",
+      "zh": "粗糙頭盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-002-crude-helmet-back.png",
+      "numInt": 2,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "003",
+      "en": "Traveling Cloak",
+      "zh": "旅行斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-003-traveling-cloak-back.png",
+      "numInt": 3,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "004",
+      "en": "Crude Hide Armor",
+      "zh": "粗糙獸皮甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-004-crude-hide-armor-back.png",
+      "numInt": 4,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "005",
+      "en": "Crude Boots",
+      "zh": "粗糙長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-005-crude-boots-back.png",
+      "numInt": 5,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "006",
+      "en": "Flexible Slippers",
+      "zh": "靈活便鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-006-flexible-slippers-back.png",
+      "numInt": 6,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "007",
+      "en": "Crude Bow",
+      "zh": "粗糙長弓",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-007-crude-bow-back.png",
+      "numInt": 7,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "008",
+      "en": "Crude Spear",
+      "zh": "粗糙長矛",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-008-crude-spear-back.png",
+      "numInt": 8,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "009",
+      "en": "Protective Scepter",
+      "zh": "防護權杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-009-protective-scepter-back.png",
+      "numInt": 9,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "010",
+      "en": "Crude Shield",
+      "zh": "粗糙盾牌",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/001-010/fh-010-crude-shield-back.png",
+      "numInt": 10,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "011",
+      "en": "Simple Charm",
+      "zh": "簡易護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-011-simple-charm-back.png",
+      "numInt": 11,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "012",
+      "en": "Crude Chain Armor",
+      "zh": "粗糙鎖子甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-012-crude-chain-armor-back.png",
+      "numInt": 12,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "013",
+      "en": "Dancing Slippers",
+      "zh": "舞步便鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-013-dancing-slippers-back.png",
+      "numInt": 13,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "014",
+      "en": "Heavy Sword",
+      "zh": "重劍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-014-heavy-sword-back.png",
+      "numInt": 14,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "015",
+      "en": "Reinforced Shield",
+      "zh": "加固盾牌",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/011-015/fh-015-reinforced-shield-back.png",
+      "numInt": 15,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {},
+        "reqItem": "010"
+      }
+    },
+    {
+      "num": "016",
+      "en": "Inspiring Helmet",
+      "zh": "鼓舞頭盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-016-inspiring-helmet-back.png",
+      "numInt": 16,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "002"
+      }
+    },
+    {
+      "num": "017",
+      "en": "Cured Leather Armor",
+      "zh": "熟化皮甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-017-cured-leather-armor-back.png",
+      "numInt": 17,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        },
+        "reqItem": "004"
+      }
+    },
+    {
+      "num": "018",
+      "en": "Rough Boots",
+      "zh": "粗製長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-018-rough-boots-back.png",
+      "numInt": 18,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "019",
+      "en": "Ringing Hammer",
+      "zh": "鳴響戰錘",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-019-ringing-hammer-back.png",
+      "numInt": 19,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "020",
+      "en": "Well-Strung Bow",
+      "zh": "精弦長弓",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/016-020/fh-020-well-strung-bow-back.png",
+      "numInt": 20,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "007"
+      }
+    },
+    {
+      "num": "021",
+      "en": "Chain Hood",
+      "zh": "鎖鏈兜帽",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-021-chain-hood-back.png",
+      "numInt": 21,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "022",
+      "en": "Heavy Chain Armor",
+      "zh": "重型鎖子甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-022-heavy-chain-armor-back.png",
+      "numInt": 22,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3
+        },
+        "herbs": {},
+        "reqItem": "012"
+      }
+    },
+    {
+      "num": "023",
+      "en": "Sturdy Greaves",
+      "zh": "堅固護脛",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-023-sturdy-greaves-back.png",
+      "numInt": 23,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "024",
+      "en": "Corrupted Blade",
+      "zh": "腐化之刃",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-024-corrupted-blade-back.png",
+      "numInt": 24,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "025",
+      "en": "Soothing Scepter",
+      "zh": "撫慰權杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/021-025/fh-025-soothing-scepter-back.png",
+      "numInt": 25,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1
+        },
+        "reqItem": "009"
+      }
+    },
+    {
+      "num": "026",
+      "en": "Truesight Lenses",
+      "zh": "真視鏡片",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-026-truesight-lenses-back.png",
+      "numInt": 26,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Rockroot": 1
+        },
+        "reqItem": "001"
+      }
+    },
+    {
+      "num": "027",
+      "en": "Cloak Of Warding",
+      "zh": "守護斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-027-cloak-of-warding-back.png",
+      "numInt": 27,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "003"
+      }
+    },
+    {
+      "num": "028",
+      "en": "Sturdy Boots",
+      "zh": "堅固長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-028-sturdy-boots-back.png",
+      "numInt": 28,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {},
+        "reqItem": "005"
+      }
+    },
+    {
+      "num": "029",
+      "en": "Cleaving Axe",
+      "zh": "劈裂戰斧",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-029-cleaving-axe-back.png",
+      "numInt": 29,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "030",
+      "en": "Parrying Gauntlet",
+      "zh": "招架護手",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/026-030/fh-030-parrying-gauntlet-back.png",
+      "numInt": 30,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "031",
+      "en": "Deathproof Charm",
+      "zh": "免死護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-031-deathproof-charm-back.png",
+      "numInt": 31,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        },
+        "reqItem": "011"
+      }
+    },
+    {
+      "num": "032",
+      "en": "Shell Armor",
+      "zh": "甲殼護甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-032-shell-armor-back.png",
+      "numInt": 32,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "033",
+      "en": "Volatile Boots",
+      "zh": "爆裂長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-033-volatile-boots-back.png",
+      "numInt": 33,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "034",
+      "en": "Shrapnel Bomb",
+      "zh": "破片炸彈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-034-shrapnel-bomb-back.png",
+      "numInt": 34,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "035",
+      "en": "Kite Shield",
+      "zh": "鳶盾",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/031-035/fh-035-kite-shield-back.png",
+      "numInt": 35,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {},
+        "reqItem": "015"
+      }
+    },
+    {
+      "num": "036",
+      "en": "Plumed Helmet",
+      "zh": "羽飾頭盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-036-plumed-helmet-back.png",
+      "numInt": 36,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        },
+        "reqItem": "016"
+      }
+    },
+    {
+      "num": "037",
+      "en": "Ghost Cloak",
+      "zh": "幽靈斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-037-ghost-cloak-back.png",
+      "numInt": 37,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "038",
+      "en": "Duelist'S Shoes",
+      "zh": "決鬥者之鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-038-duelists-shoes-back.png",
+      "numInt": 38,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "013"
+      }
+    },
+    {
+      "num": "039",
+      "en": "Abyss Axe",
+      "zh": "深淵戰斧",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-039-abyss-axe-back.png",
+      "numInt": 39,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        },
+        "reqItem": "024"
+      }
+    },
+    {
+      "num": "040",
+      "en": "Heartstrike Bow",
+      "zh": "穿心長弓",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/036-040/fh-040-heartstrike-bow-back.png",
+      "numInt": 40,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1
+        },
+        "herbs": {
+          "Arrowvine": 1
+        },
+        "reqItem": "020"
+      }
+    },
+    {
+      "num": "041",
+      "en": "Intricate Charm",
+      "zh": "精巧護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-041-intricate-charm-back.png",
+      "numInt": 41,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Snowthistle": 1
+        },
+        "reqItem": "031"
+      }
+    },
+    {
+      "num": "042",
+      "en": "Ornate Armor",
+      "zh": "華麗護甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-042-ornate-armor-back.png",
+      "numInt": 42,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3,
+          "Hide": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "043",
+      "en": "Kicking Boots",
+      "zh": "踢擊長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-043-kicking-boots-back.png",
+      "numInt": 43,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {},
+        "reqItem": "018"
+      }
+    },
+    {
+      "num": "044",
+      "en": "Sword Of Absolution",
+      "zh": "赦免之劍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-044-sword-of-absolution-back.png",
+      "numInt": 44,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "045",
+      "en": "Master Scepter",
+      "zh": "大師權杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/041-045/fh-045-master-scepter-back.png",
+      "numInt": 45,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        },
+        "reqItem": "025"
+      }
+    },
+    {
+      "num": "046",
+      "en": "Double-Lens Goggles",
+      "zh": "雙鏡片護目鏡",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-046-double-lens-goggles-back.png",
+      "numInt": 46,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Rockroot": 1
+        },
+        "reqItem": "026"
+      }
+    },
+    {
+      "num": "047",
+      "en": "Robes Of Doom",
+      "zh": "厄運長袍",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-047-robes-of-doom-back.png",
+      "numInt": 47,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 2
+        }
+      }
+    },
+    {
+      "num": "048",
+      "en": "Living Shoes",
+      "zh": "活體之鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-048-living-shoes-back.png",
+      "numInt": 48,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "049",
+      "en": "Cruel Dagger",
+      "zh": "殘酷匕首",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-049-cruel-dagger-back.png",
+      "numInt": 49,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Corpsecap": 1,
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "050",
+      "en": "Shield Of Reciprocity",
+      "zh": "互惠之盾",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/046-050/fh-050-shield-of-reciprocity-back.png",
+      "numInt": 50,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "051a",
+      "en": "Spiked Collar",
+      "zh": "尖刺項圈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051a-spiked-collar-back.png",
+      "numInt": 51,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "051b",
+      "en": "Spiked Collar",
+      "zh": "尖刺項圈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-051b-spiked-collar-back.png",
+      "numInt": 51,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "052a",
+      "en": "Laser Lens",
+      "zh": "雷射鏡片",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052a-laser-lens-back.png",
+      "numInt": 52,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "052b",
+      "en": "Laser Lens",
+      "zh": "雷射鏡片",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-052b-laser-lens-back.png",
+      "numInt": 52,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "053a",
+      "en": "Hobnail Boots",
+      "zh": "平頭釘靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053a-hobnail-boots-back.png",
+      "numInt": 53,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "053b",
+      "en": "Hobnail Boots",
+      "zh": "平頭釘靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-053b-hobnail-boots-back.png",
+      "numInt": 53,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "054a",
+      "en": "Restful Slippers",
+      "zh": "安歇便鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054a-restful-slippers-back.png",
+      "numInt": 54,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "054b",
+      "en": "Restful Slippers",
+      "zh": "安歇便鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-054b-restful-slippers-back.png",
+      "numInt": 54,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "055a",
+      "en": "Biting Gauntlet",
+      "zh": "噬咬護手",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055a-biting-gauntlet-back.png",
+      "numInt": 55,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "055b",
+      "en": "Biting Gauntlet",
+      "zh": "噬咬護手",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-055b-biting-gauntlet-back.png",
+      "numInt": 55,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "056a",
+      "en": "Scavenger'S Magnet",
+      "zh": "拾荒者磁鐵",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056a-scavengers-magnet-back.png",
+      "numInt": 56,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "056b",
+      "en": "Scavenger'S Magnet",
+      "zh": "拾荒者磁鐵",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-056b-scavengers-magnet-back.png",
+      "numInt": 56,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "057a",
+      "en": "Shovel",
+      "zh": "鐵鏟",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057a-shovel-back.png",
+      "numInt": 57,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "057b",
+      "en": "Shovel",
+      "zh": "鐵鏟",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-057b-shovel-back.png",
+      "numInt": 57,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "058a",
+      "en": "Slippery Sword",
+      "zh": "滑溜長劍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058a-slippery-sword-back.png",
+      "numInt": 58,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "058b",
+      "en": "Slippery Sword",
+      "zh": "滑溜長劍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-058b-slippery-sword-back.png",
+      "numInt": 58,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "059a",
+      "en": "Charm Of Expertise",
+      "zh": "專精護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059a-charm-of-expertise-back.png",
+      "numInt": 59,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "059b",
+      "en": "Charm Of Expertise",
+      "zh": "專精護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-059b-charm-of-expertise-back.png",
+      "numInt": 59,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "060a",
+      "en": "Cloak Of Many Pockets",
+      "zh": "多袋斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060a-cloak-of-many-pockets-back.png",
+      "numInt": 60,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 3
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "060b",
+      "en": "Cloak Of Many Pockets",
+      "zh": "多袋斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-060b-cloak-of-many-pockets-back.png",
+      "numInt": 60,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 3
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "061a",
+      "en": "Spiked Shell",
+      "zh": "尖刺甲殼",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061a-spiked-shell-back.png",
+      "numInt": 61,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "061b",
+      "en": "Spiked Shell",
+      "zh": "尖刺甲殼",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-061b-spiked-shell-back.png",
+      "numInt": 61,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "062a",
+      "en": "Everlasting Boots",
+      "zh": "永恆長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062a-everlasting-boots-back.png",
+      "numInt": 62,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "062b",
+      "en": "Everlasting Boots",
+      "zh": "永恆長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-062b-everlasting-boots-back.png",
+      "numInt": 62,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "063a",
+      "en": "Shadow Stompers",
+      "zh": "暗影重靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063a-shadow-stompers-back.png",
+      "numInt": 63,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "063b",
+      "en": "Shadow Stompers",
+      "zh": "暗影重靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-063b-shadow-stompers-back.png",
+      "numInt": 63,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "064a",
+      "en": "Detonator",
+      "zh": "引爆器",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064a-detonator-back.png",
+      "numInt": 64,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "064b",
+      "en": "Detonator",
+      "zh": "引爆器",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-064b-detonator-back.png",
+      "numInt": 64,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1,
+          "Lumber": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "065a",
+      "en": "Rust Powder",
+      "zh": "鏽蝕粉末",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065a-rust-powder-back.png",
+      "numInt": 65,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "065b",
+      "en": "Rust Powder",
+      "zh": "鏽蝕粉末",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/051-065/fh-065b-rust-powder-back.png",
+      "numInt": 65,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "066",
+      "en": "Amulet Of Eternal Life",
+      "zh": "永生護身符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-066-amulet-of-eternal-life-back.png",
+      "numInt": 66,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "067",
+      "en": "Converging Lenses",
+      "zh": "聚光鏡片",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-067-converging-lenses-back.png",
+      "numInt": 67,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
+    },
+    {
+      "num": "068",
+      "en": "Scaled Armor",
+      "zh": "鱗甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-068-scaled-armor-back.png",
+      "numInt": 68,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2,
+          "Metal": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "069",
+      "en": "Feathered Cloak",
+      "zh": "羽織斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-069-feathered-cloak-back.png",
+      "numInt": 69,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
+    },
+    {
+      "num": "070",
+      "en": "Aesther Robe",
+      "zh": "艾瑟長袍",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-070-aesther-robe-back.png",
+      "numInt": 70,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "071",
+      "en": "Bone Boots",
+      "zh": "骨製長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-071-bone-boots-back.png",
+      "numInt": 71,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 2
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "072",
+      "en": "Oak Staff",
+      "zh": "橡木法杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-072-oak-staff-back.png",
+      "numInt": 72,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 2
+        },
+        "herbs": {
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "073",
+      "en": "Energizing Baton",
+      "zh": "充能短棍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-073-energizing-baton-back.png",
+      "numInt": 73,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "074",
+      "en": "Shock Grenades",
+      "zh": "震撼手榴彈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-074-shock-grenades-back.png",
+      "numInt": 74,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 1
+        },
+        "herbs": {
+          "Flamefruit": 1,
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "075",
+      "en": "Rose Gauntlet",
+      "zh": "玫瑰護手",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-075-rose-gauntlet-back.png",
+      "numInt": 75,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1,
+          "Metal": 1
+        },
+        "herbs": {
+          "Arrowvine": 1
+        }
+      }
+    },
+    {
+      "num": "076",
+      "en": "Horn Of Command",
+      "zh": "統帥號角",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-076-horn-of-command-back.png",
+      "numInt": 76,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Lumber": 1,
+          "Hide": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "077",
+      "en": "Chaos Cannon",
+      "zh": "混沌加農炮",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-077-chaos-cannon-back.png",
+      "numInt": 77,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 3,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "078",
+      "en": "Balanced Scales",
+      "zh": "平衡天平",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-078-balanced-scales-back.png",
+      "numInt": 78,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "079",
+      "en": "Roasted Fowl",
+      "zh": "烤禽肉",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-079-roasted-fowl-back.png",
+      "numInt": 79,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "080",
+      "en": "Living Stone",
+      "zh": "活體石塊",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-080-living-stone-back.png",
+      "numInt": 80,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Rockroot": 2
+        }
+      }
+    },
+    {
+      "num": "081",
+      "en": "Pain Simulacrum",
+      "zh": "苦痛擬像",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-081-pain-simulacrum-back.png",
+      "numInt": 81,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Hide": 1
+        },
+        "herbs": {
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "082",
+      "en": "Mechanical Cube",
+      "zh": "機械方塊",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/066-082/fh-082-mechanical-cube-back.png",
+      "numInt": 82,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 0,
+        "res": {
+          "Metal": 2,
+          "Lumber": 1
+        },
+        "herbs": {}
+      }
+    },
+    {
+      "num": "083",
+      "en": "Healing Potion",
+      "zh": "治療藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-083-healing-potion-back.png",
+      "numInt": 83,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Axenut": 1
+        }
+      }
+    },
+    {
+      "num": "084",
+      "en": "Stamina Potion",
+      "zh": "耐力藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-084-stamina-potion-back.png",
+      "numInt": 84,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "085",
+      "en": "Power Potion",
+      "zh": "力量藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-085-power-potion-back.png",
+      "numInt": 85,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "086",
+      "en": "Element Potion",
+      "zh": "元素藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-086-element-potion-back.png",
+      "numInt": 86,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "087",
+      "en": "Cure Potion",
+      "zh": "解毒藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-087-cure-potion-back.png",
+      "numInt": 87,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "088",
+      "en": "Fireshield Potion",
+      "zh": "火盾藥水",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-088-fireshield-potion-back.png",
+      "numInt": 88,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "089",
+      "en": "Stoneskin Potion",
+      "zh": "石膚藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-089-stoneskin-potion-back.png",
+      "numInt": 89,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "090",
+      "en": "Muscle Potion",
+      "zh": "肌力藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-090-muscle-potion-back.png",
+      "numInt": 90,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "091",
+      "en": "Holy Water",
+      "zh": "聖水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-091-holy-water-back.png",
+      "numInt": 91,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Snowthistle": 1,
+          "Arrowvine": 1
+        }
+      }
+    },
+    {
+      "num": "092",
+      "en": "Renewing Potion",
+      "zh": "再生藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-092-renewing-potion-back.png",
+      "numInt": 92,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "093",
+      "en": "Glancing Potion",
+      "zh": "偏斜藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-093-glancing-potion-back.png",
+      "numInt": 93,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Arrowvine": 1,
+          "Flamefruit": 1
+        }
+      }
+    },
+    {
+      "num": "094",
+      "en": "Frenzy Potion",
+      "zh": "狂暴藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-094-frenzy-potion-back.png",
+      "numInt": 94,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "095",
+      "en": "Poison Vial",
+      "zh": "毒藥瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-095-poison-vial-back.png",
+      "numInt": 95,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 1,
+          "Rockroot": 1
+        }
+      }
+    },
+    {
+      "num": "096",
+      "en": "Flame Vial",
+      "zh": "烈焰瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-096-flame-vial-back.png",
+      "numInt": 96,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Corpsecap": 1
+        }
+      }
+    },
+    {
+      "num": "097",
+      "en": "Explosive Vial",
+      "zh": "爆裂瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-097-explosive-vial-back.png",
+      "numInt": 97,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Axenut": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "098",
+      "en": "Unhealthy Mixture",
+      "zh": "不健康合劑",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-098-unhealthy-mixture-back.png",
+      "numInt": 98,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 0,
+        "res": {},
+        "herbs": {
+          "Corpsecap": 2
+        }
+      }
+    },
+    {
+      "num": "099",
+      "en": "Major Healing Potion",
+      "zh": "強效治療藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-099-major-healing-potion-back.png",
+      "numInt": 99,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "100",
+      "en": "Major Stamina Potion",
+      "zh": "強效耐力藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-100-major-stamina-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-100-major-stamina-potion-back.png",
+      "numInt": 100,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "101",
+      "en": "Major Power Potion",
+      "zh": "強效力量藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-101-major-power-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-101-major-power-potion-back.png",
+      "numInt": 101,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "102",
+      "en": "Major Element Potion",
+      "zh": "強效元素藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-102-major-element-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-102-major-element-potion-back.png",
+      "numInt": 102,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "103",
+      "en": "Major Cure Potion",
+      "zh": "強效解毒藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-103-major-cure-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-103-major-cure-potion-back.png",
+      "numInt": 103,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "104",
+      "en": "Swiftness Potion",
+      "zh": "迅捷藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-104-swiftness-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-104-swiftness-potion-back.png",
+      "numInt": 104,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "105",
+      "en": "Major Fireshield Potion",
+      "zh": "強效火盾藥水",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-105-major-fireshield-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-105-major-fireshield-potion-back.png",
+      "numInt": 105,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "106",
+      "en": "Stonewall Potion",
+      "zh": "石牆藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-106-stonewall-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-106-stonewall-potion-back.png",
+      "numInt": 106,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "107",
+      "en": "Vigor Potion",
+      "zh": "活力藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-107-vigor-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-107-vigor-potion-back.png",
+      "numInt": 107,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "108",
+      "en": "Holy Rain",
+      "zh": "聖雨",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-108-holy-rain.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-108-holy-rain-back.png",
+      "numInt": 108,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "109",
+      "en": "Major Renewing Potion",
+      "zh": "強效再生藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-109-major-renewing-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-109-major-renewing-potion-back.png",
+      "numInt": 109,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "110",
+      "en": "Precision Potion",
+      "zh": "精準藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-110-precision-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-110-precision-potion-back.png",
+      "numInt": 110,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "111",
+      "en": "Major Frenzy Potion",
+      "zh": "強效狂暴藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-111-major-frenzy-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-111-major-frenzy-potion-back.png",
+      "numInt": 111,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "112",
+      "en": "Hammer Potion",
+      "zh": "重錘藥水",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-112-hammer-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-112-hammer-potion-back.png",
+      "numInt": 112,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "113",
+      "en": "Expertise Potion",
+      "zh": "專精藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-113-expertise-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-113-expertise-potion-back.png",
+      "numInt": 113,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "114",
+      "en": "Foresight Potion",
+      "zh": "預見藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-114-foresight-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-114-foresight-potion-back.png",
+      "numInt": 114,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "115",
+      "en": "Infusion Potion",
+      "zh": "灌注藥水",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-115-infusion-potion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-115-infusion-potion-back.png",
+      "numInt": 115,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "116",
+      "en": "Plague Flask",
+      "zh": "瘟疫燒瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-116-plague-flask.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-116-plague-flask-back.png",
+      "numInt": 116,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "117",
+      "en": "Inferno Flask",
+      "zh": "煉獄燒瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-117-inferno-flask.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-117-inferno-flask-back.png",
+      "numInt": 117,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "118",
+      "en": "Fulminant Flask",
+      "zh": "雷鳴燒瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-118-fulminant-flask.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-118-fulminant-flask-back.png",
+      "numInt": 118,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "119",
+      "en": "Deadly Mixture",
+      "zh": "致命合劑",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-119-deadly-mixture.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/083-119/fh-119-deadly-mixture-back.png",
+      "numInt": 119,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 10,
+        "res": {},
+        "herbs": {
+          "Flamefruit": 1,
+          "Rockroot": 1,
+          "Snowthistle": 1
+        }
+      }
+    },
+    {
+      "num": "120",
+      "en": "Amulet Of Life",
+      "zh": "生命護身符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-120-amulet-of-life.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-120-amulet-of-life-back.png",
+      "numInt": 120,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "121",
+      "en": "Circlet Of Elements",
+      "zh": "元素頭環",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-121-circlet-of-elements.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-121-circlet-of-elements-back.png",
+      "numInt": 121,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "122",
+      "en": "Warden'S Robes",
+      "zh": "守望者長袍",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-122-wardens-robes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-122-wardens-robes-back.png",
+      "numInt": 122,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "123",
+      "en": "Leather Armor",
+      "zh": "皮甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-123-leather-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-123-leather-armor-back.png",
+      "numInt": 123,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "124",
+      "en": "Winged Shoes",
+      "zh": "飛翼之鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-124-winged-shoes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-124-winged-shoes-back.png",
+      "numInt": 124,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "125",
+      "en": "Boots Of Speed",
+      "zh": "速度之靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-125-boots-of-speed.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-125-boots-of-speed-back.png",
+      "numInt": 125,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "126",
+      "en": "Weighted Net",
+      "zh": "加重漁網",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-126-weighted-net.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-126-weighted-net-back.png",
+      "numInt": 126,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "127",
+      "en": "Poison Dagger",
+      "zh": "淬毒匕首",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-127-poison-dagger.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-127-poison-dagger-back.png",
+      "numInt": 127,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "128",
+      "en": "Heater Shield",
+      "zh": "熨斗盾",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-128-heater-shield.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/120-128/fh-128-heater-shield-back.png",
+      "numInt": 128,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 15,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "129",
+      "en": "Eagle-Eye Goggles",
+      "zh": "鷹眼護目鏡",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-129-eagle-eye-goggles.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-129-eagle-eye-goggles-back.png",
+      "numInt": 129,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "130",
+      "en": "Iron Helmet",
+      "zh": "鐵頭盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-130-iron-helmet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-130-iron-helmet-back.png",
+      "numInt": 130,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "131",
+      "en": "Chainmail",
+      "zh": "鎖子甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-131-chainmail.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-131-chainmail-back.png",
+      "numInt": 131,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "132",
+      "en": "Cloak Of Pockets",
+      "zh": "口袋斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-132-cloak-of-pockets.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-132-cloak-of-pockets-back.png",
+      "numInt": 132,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "133",
+      "en": "Nimble Legguards",
+      "zh": "靈巧護腿",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-133-nimble-legguards.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-133-nimble-legguards-back.png",
+      "numInt": 133,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "134",
+      "en": "Comfortable Shoes",
+      "zh": "舒適便鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-134-comfortable-shoes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-134-comfortable-shoes-back.png",
+      "numInt": 134,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "135",
+      "en": "Armorbane Bow",
+      "zh": "破甲長弓",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-135-armorbane-bow.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-135-armorbane-bow-back.png",
+      "numInt": 135,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "136",
+      "en": "Battle Axe",
+      "zh": "戰斧",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-136-battle-axe.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-136-battle-axe-back.png",
+      "numInt": 136,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "137",
+      "en": "Tower Shield",
+      "zh": "塔盾",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-137-tower-shield.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/129-137/fh-137-tower-shield-back.png",
+      "numInt": 137,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "138",
+      "en": "Heavy Basinet",
+      "zh": "重型無簷頭盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-138-heavy-basinet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-138-heavy-basinet-back.png",
+      "numInt": 138,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "139",
+      "en": "Horned Helm",
+      "zh": "角盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-139-horned-helm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-139-horned-helm-back.png",
+      "numInt": 139,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "140",
+      "en": "Mantle Of Summoning",
+      "zh": "召喚披風",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-140-mantle-of-summoning.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-140-mantle-of-summoning-back.png",
+      "numInt": 140,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "141",
+      "en": "Studded Leather",
+      "zh": "鑲釘皮甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-141-studded-leather.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-141-studded-leather-back.png",
+      "numInt": 141,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "142",
+      "en": "Boots Of Quickness",
+      "zh": "迅捷之靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-142-boots-of-quickness.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-142-boots-of-quickness-back.png",
+      "numInt": 142,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "143",
+      "en": "Endurance Footwraps",
+      "zh": "耐力裹腳布",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-143-endurance-footwraps.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-143-endurance-footwraps-back.png",
+      "numInt": 143,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "144",
+      "en": "Staff Of Eminence",
+      "zh": "卓越法杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-144-staff-of-eminence.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-144-staff-of-eminence-back.png",
+      "numInt": 144,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "145",
+      "en": "Versatile Dagger",
+      "zh": "多用途匕首",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-145-versatile-dagger.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-145-versatile-dagger-back.png",
+      "numInt": 145,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "146",
+      "en": "Hooked Chain",
+      "zh": "鉤鏈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-146-hooked-chain.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/138-146/fh-146-hooked-chain-back.png",
+      "numInt": 146,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "147",
+      "en": "Mask Of Terror",
+      "zh": "恐懼面具",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-147-mask-of-terror.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-147-mask-of-terror-back.png",
+      "numInt": 147,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "148",
+      "en": "Circlet Of Sanctity",
+      "zh": "神聖頭環",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-148-circlet-of-sanctity.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-148-circlet-of-sanctity-back.png",
+      "numInt": 148,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "149",
+      "en": "Platemail",
+      "zh": "板甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-149-platemail.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-149-platemail-back.png",
+      "numInt": 149,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "150",
+      "en": "Robes Of The Oak",
+      "zh": "橡樹長袍",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-150-robes-of-the-oak.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-150-robes-of-the-oak-back.png",
+      "numInt": 150,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "151",
+      "en": "Serene Sandals",
+      "zh": "寧靜涼鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-151-serene-sandals.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-151-serene-sandals-back.png",
+      "numInt": 151,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "152",
+      "en": "Steel Sabatons",
+      "zh": "鋼製鐵靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-152-steel-sabatons.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-152-steel-sabatons-back.png",
+      "numInt": 152,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "153",
+      "en": "Long Spear",
+      "zh": "長矛",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-153-long-spear.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-153-long-spear-back.png",
+      "numInt": 153,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "154",
+      "en": "Volatile Bomb",
+      "zh": "不穩定炸彈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-154-volatile-bomb.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-154-volatile-bomb-back.png",
+      "numInt": 154,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "155",
+      "en": "Wall Shield",
+      "zh": "壁盾",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-155-wall-shield.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/147-155/fh-155-wall-shield-back.png",
+      "numInt": 155,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "156",
+      "en": "Moon Earring",
+      "zh": "月光耳環",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-156-moon-earring.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-156-moon-earring-back.png",
+      "numInt": 156,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "157",
+      "en": "Steel Ring",
+      "zh": "鋼戒",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-157-steel-ring.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-157-steel-ring-back.png",
+      "numInt": 157,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 20,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "158",
+      "en": "Deep Earth Brooch",
+      "zh": "深地胸針",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-158-deep-earth-brooch.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-158-deep-earth-brooch-back.png",
+      "numInt": 158,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "159",
+      "en": "Glorious Bracelet",
+      "zh": "榮耀手鐲",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-159-glorious-bracelet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/156-159/fh-159-glorious-bracelet-back.png",
+      "numInt": 159,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "160",
+      "en": "Sun Earring",
+      "zh": "太陽耳環",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-160-sun-earring.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-160-sun-earring-back.png",
+      "numInt": 160,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "161",
+      "en": "Strategist'S Ring",
+      "zh": "戰略家之戒",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-161-strategists-ring.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-161-strategists-ring-back.png",
+      "numInt": 161,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "162",
+      "en": "Howling Ice Brooch",
+      "zh": "嚎冰胸針",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-162-howling-ice-brooch.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-162-howling-ice-brooch-back.png",
+      "numInt": 162,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "163",
+      "en": "Stunning Bracelet",
+      "zh": "震懾手鐲",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-163-stunning-bracelet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/160-163/fh-163-stunning-bracelet-back.png",
+      "numInt": 163,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "164",
+      "en": "Star Earring",
+      "zh": "星辰耳環",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-164-star-earring.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-164-star-earring-back.png",
+      "numInt": 164,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "165",
+      "en": "Ring Of Haste",
+      "zh": "急速之戒",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-165-ring-of-haste.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-165-ring-of-haste-back.png",
+      "numInt": 165,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "166",
+      "en": "Blazing Sun Brooch",
+      "zh": "烈日胸針",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-166-blazing-sun-brooch.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-166-blazing-sun-brooch-back.png",
+      "numInt": 166,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "167",
+      "en": "Attractive Bracelet",
+      "zh": "魅力手鐲",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-167-attractive-bracelet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/164-167/fh-167-attractive-bracelet-back.png",
+      "numInt": 167,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "168",
+      "en": "Circlet Of Eyes",
+      "zh": "眾眼頭環",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-168-circlet-of-eyes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-168-circlet-of-eyes-back.png",
+      "numInt": 168,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 50,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "169",
+      "en": "Fateful Charm",
+      "zh": "宿命護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-169-fateful-charm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-169-fateful-charm-back.png",
+      "numInt": 169,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "170",
+      "en": "Eye Of Truth",
+      "zh": "真實之眼",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-170-eye-of-truth.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-170-eye-of-truth-back.png",
+      "numInt": 170,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "171",
+      "en": "Rejuvenating Charm",
+      "zh": "回春護符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-171-rejuvenating-charm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-171-rejuvenating-charm-back.png",
+      "numInt": 171,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "172",
+      "en": "Cap Of Premonition",
+      "zh": "預感之帽",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-172-cap-of-premonition.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-172-cap-of-premonition-back.png",
+      "numInt": 172,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "173",
+      "en": "Multi-Colored Cloak",
+      "zh": "彩織斗篷",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-173-multi-colored-cloak.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-173-multi-colored-cloak-back.png",
+      "numInt": 173,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "174",
+      "en": "Magnetic Cape",
+      "zh": "磁力披風",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-174-magnetic-cape.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-174-magnetic-cape-back.png",
+      "numInt": 174,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "175",
+      "en": "Mirrored Armor",
+      "zh": "鏡面護甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-175-mirrored-armor.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-175-mirrored-armor-back.png",
+      "numInt": 175,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "176",
+      "en": "Blinking Cape",
+      "zh": "閃現披風",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-176-blinking-cape.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-176-blinking-cape-back.png",
+      "numInt": 176,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "177",
+      "en": "Boots Of Transference",
+      "zh": "轉移之靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-177-boots-of-transference.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-177-boots-of-transference-back.png",
+      "numInt": 177,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "178",
+      "en": "Tranquil Shoes",
+      "zh": "靜謐之鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-178-tranquil-shoes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-178-tranquil-shoes-back.png",
+      "numInt": 178,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "179",
+      "en": "Burst Boots",
+      "zh": "爆發之靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-179-burst-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-179-burst-boots-back.png",
+      "numInt": 179,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "180",
+      "en": "Boots Of Greed",
+      "zh": "貪婪之靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-180-boots-of-greed.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-180-boots-of-greed-back.png",
+      "numInt": 180,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "181",
+      "en": "Translocation Rod",
+      "zh": "傳送權杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-181-translocation-rod.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-181-translocation-rod-back.png",
+      "numInt": 181,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 45,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "182",
+      "en": "Wing Clippers",
+      "zh": "剪翼器",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-182-wing-clippers.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-182-wing-clippers-back.png",
+      "numInt": 182,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "183",
+      "en": "Decanter Of Mists",
+      "zh": "迷霧醒酒器",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-183-decanter-of-mists.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-183-decanter-of-mists-back.png",
+      "numInt": 183,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "184",
+      "en": "Flashing Axe",
+      "zh": "閃光戰斧",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-184-flashing-axe.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-184-flashing-axe-back.png",
+      "numInt": 184,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "185",
+      "en": "Mirrored Knife",
+      "zh": "鏡面小刀",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-185-mirrored-knife.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-185-mirrored-knife-back.png",
+      "numInt": 185,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "186",
+      "en": "Wild Growth Seeds",
+      "zh": "狂野生長種子",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-186-wild-growth-seeds.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-186-wild-growth-seeds-back.png",
+      "numInt": 186,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 25,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "187",
+      "en": "Dangerous Gear",
+      "zh": "危險齒輪",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-187-dangerous-gear.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-187-dangerous-gear-back.png",
+      "numInt": 187,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "188",
+      "en": "Freezing Crystal",
+      "zh": "冰凍水晶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-188-freezing-crystal.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-188-freezing-crystal-back.png",
+      "numInt": 188,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "189",
+      "en": "Ring Of The Night",
+      "zh": "暗夜之戒",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-189-ring-of-the-night.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-189-ring-of-the-night-back.png",
+      "numInt": 189,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 40,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "190",
+      "en": "White Card",
+      "zh": "白卡",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-190-white-card.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-190-white-card-back.png",
+      "numInt": 190,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "191",
+      "en": "Corrupted Scroll",
+      "zh": "腐化卷軸",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-191-corrupted-scroll.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-191-corrupted-scroll-back.png",
+      "numInt": 191,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 35,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "192",
+      "en": "Enticing Bell",
+      "zh": "誘惑之鈴",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-192-enticing-bell.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/168-192/fh-192-enticing-bell-back.png",
+      "numInt": 192,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "193",
+      "en": "Mind-Thieving Helmet",
+      "zh": "竊心頭盔",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-193-mind-thieving-helmet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-193-mind-thieving-helmet-back.png",
+      "numInt": 193,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "194",
+      "en": "Temporal Amulet",
+      "zh": "時間護身符",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-194-temporal-amulet.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-194-temporal-amulet-back.png",
+      "numInt": 194,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "195",
+      "en": "Tri-Corner Hat",
+      "zh": "三角帽",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-195-tri-corner-hat.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-195-tri-corner-hat-back.png",
+      "numInt": 195,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "196",
+      "en": "Choker Of Sacrifice",
+      "zh": "獻祭項圈",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-196-choker-of-sacrifice.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-196-choker-of-sacrifice-back.png",
+      "numInt": 196,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "197",
+      "en": "Aesther Diadem",
+      "zh": "艾瑟王冠",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-197-aesther-diadem.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-197-aesther-diadem-back.png",
+      "numInt": 197,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "198",
+      "en": "Hunter'S Necklace",
+      "zh": "獵人項鍊",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-198-hunters-necklace.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-198-hunters-necklace-back.png",
+      "numInt": 198,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "199",
+      "en": "Opulent Shoes",
+      "zh": "華貴之鞋",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-199-opulent-shoes.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-199-opulent-shoes-back.png",
+      "numInt": 199,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "200",
+      "en": "Eventide Scepter",
+      "zh": "暮光權杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-200-eventide-scepter.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-200-eventide-scepter-back.png",
+      "numInt": 200,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "201",
+      "en": "Wave Blade",
+      "zh": "波浪之刃",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-201-wave-blade.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-201-wave-blade-back.png",
+      "numInt": 201,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "202",
+      "en": "Giant Piranha Pig Spine",
+      "zh": "巨型食人魚豬脊刺",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-202-giant-piranha-pig-spine.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-202-giant-piranha-pig-spine-back.png",
+      "numInt": 202,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "203",
+      "en": "Scepter Of Control",
+      "zh": "掌控權杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-203-scepter-of-control.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-203-scepter-of-control-back.png",
+      "numInt": 203,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "204",
+      "en": "Severed Claw",
+      "zh": "斷爪",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-204-severed-claw.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-204-severed-claw-back.png",
+      "numInt": 204,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "205",
+      "en": "Harpoon",
+      "zh": "魚叉",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-205-harpoon.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-205-harpoon-back.png",
+      "numInt": 205,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "206",
+      "en": "Giant Sword",
+      "zh": "巨劍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-206-giant-sword.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-206-giant-sword-back.png",
+      "numInt": 206,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "207",
+      "en": "Fishhook",
+      "zh": "魚鉤",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-207-fishhook.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-207-fishhook-back.png",
+      "numInt": 207,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "208",
+      "en": "Titan Nail",
+      "zh": "泰坦巨釘",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-208-titan-nail.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-208-titan-nail-back.png",
+      "numInt": 208,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "209",
+      "en": "Sword Of Mastery",
+      "zh": "精通之劍",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-209-sword-of-mastery.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-209-sword-of-mastery-back.png",
+      "numInt": 209,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "210",
+      "en": "Tanjo",
+      "zh": "短杖",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-210-tanjo.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-210-tanjo-back.png",
+      "numInt": 210,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "211",
+      "en": "Boom Barrel",
+      "zh": "爆破木桶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-211-boom-barrel.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-211-boom-barrel-back.png",
+      "numInt": 211,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "212",
+      "en": "Elemental Stone",
+      "zh": "元素之石",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-212-elemental-stone.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-212-elemental-stone-back.png",
+      "numInt": 212,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "213",
+      "en": "Key Of Seasons",
+      "zh": "四季之鑰",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-213-key-of-seasons.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-213-key-of-seasons-back.png",
+      "numInt": 213,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "214",
+      "en": "Cup Of Ventillion",
+      "zh": "文提利昂之杯",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-214-cup-of-ventillion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-214-cup-of-ventillion-back.png",
+      "numInt": 214,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "215",
+      "en": "Befuddling Mug",
+      "zh": "迷糊酒杯",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-215-befuddling-mug.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-215-befuddling-mug-back.png",
+      "numInt": 215,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "216",
+      "en": "Tome Of Elements",
+      "zh": "元素典籍",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-216-tome-of-elements.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-216-tome-of-elements-back.png",
+      "numInt": 216,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "217",
+      "en": "Tome Of Time",
+      "zh": "時間典籍",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-217-tome-of-time.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-217-tome-of-time-back.png",
+      "numInt": 217,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "218",
+      "en": "Tome Of Life",
+      "zh": "生命典籍",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-218-tome-of-life.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-218-tome-of-life-back.png",
+      "numInt": 218,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "219",
+      "en": "Tome Of Conflict",
+      "zh": "衝突典籍",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-219-tome-of-conflict.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-219-tome-of-conflict-back.png",
+      "numInt": 219,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "220",
+      "en": "Belara'S Quill",
+      "zh": "貝拉拉的羽毛筆",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-220-belaras-quill.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-220-belaras-quill-back.png",
+      "numInt": 220,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "221",
+      "en": "Ice Shiv",
+      "zh": "冰錐短刃",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-221-ice-shiv.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-221-ice-shiv-back.png",
+      "numInt": 221,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "222",
+      "en": "Black Box",
+      "zh": "黑盒子",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-222-black-box.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-222-black-box-back.png",
+      "numInt": 222,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "223",
+      "en": "Lightning Rod",
+      "zh": "避雷針",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-223-lightning-rod.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-223-lightning-rod-back.png",
+      "numInt": 223,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "224",
+      "en": "Armor Of Empathy",
+      "zh": "共情護甲",
+      "slot": "body",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-224-armor-of-empathy.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-224-armor-of-empathy-back.png",
+      "numInt": 224,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "225",
+      "en": "Algox Carving",
+      "zh": "阿爾戈克斯木雕",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-225-algox-carving.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-225-algox-carving-back.png",
+      "numInt": 225,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "226",
+      "en": "Unfettered Arm",
+      "zh": "無拘者機械臂",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-226-unfettered-arm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-226-unfettered-arm-back.png",
+      "numInt": 226,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "227",
+      "en": "Data Drive",
+      "zh": "數據磁碟",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-227-data-drive.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-227-data-drive-back.png",
+      "numInt": 227,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "228",
+      "en": "Extendable Pole",
+      "zh": "伸縮長桿",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-228-extendable-pole.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-228-extendable-pole-back.png",
+      "numInt": 228,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "229",
+      "en": "Exquisite Map",
+      "zh": "精緻地圖",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-229-exquisite-map.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-229-exquisite-map-back.png",
+      "numInt": 229,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "230",
+      "en": "Examination Glass",
+      "zh": "檢視放大鏡",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-230-examination-glass.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-230-examination-glass-back.png",
+      "numInt": 230,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "231",
+      "en": "Skinning Knife",
+      "zh": "剝皮刀",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-231-skinning-knife.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-231-skinning-knife-back.png",
+      "numInt": 231,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "232",
+      "en": "Orchid Wand",
+      "zh": "蘭花魔杖",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-232-orchid-wand.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-232-orchid-wand-back.png",
+      "numInt": 232,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "233",
+      "en": "Dead Raven",
+      "zh": "死烏鴉",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-233-dead-raven.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-233-dead-raven-back.png",
+      "numInt": 233,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "234",
+      "en": "Ooze Vial",
+      "zh": "軟泥瓶",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-234-ooze-vial.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-234-ooze-vial-back.png",
+      "numInt": 234,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "235",
+      "en": "Small Rat",
+      "zh": "小鼠",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-235-small-rat.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-235-small-rat-back.png",
+      "numInt": 235,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "236",
+      "en": "Cracked Mirror",
+      "zh": "破裂鏡子",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-236-cracked-mirror.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-236-cracked-mirror-back.png",
+      "numInt": 236,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "237",
+      "en": "Mesmerizing Seashell",
+      "zh": "迷人海螺",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-237-mesmerizing-seashell.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-237-mesmerizing-seashell-back.png",
+      "numInt": 237,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "238",
+      "en": "Cracked Idol",
+      "zh": "破裂神像",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-238-cracked-idol.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-238-cracked-idol-back.png",
+      "numInt": 238,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "239",
+      "en": "Eye Of The Storm",
+      "zh": "風暴之眼",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-239-eye-of-the-storm.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-239-eye-of-the-storm-back.png",
+      "numInt": 239,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "240",
+      "en": "Demon'S Gem",
+      "zh": "惡魔寶石",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-240-demons-gem.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-240-demons-gem-back.png",
+      "numInt": 240,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "241",
+      "en": "Shimmering Powder",
+      "zh": "微光粉末",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-241-shimmering-powder.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-241-shimmering-powder-back.png",
+      "numInt": 241,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "242",
+      "en": "Lucky Dice",
+      "zh": "幸運骰子",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-242-lucky-dice.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-242-lucky-dice-back.png",
+      "numInt": 242,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "243",
+      "en": "Cursed Rock",
+      "zh": "詛咒岩石",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-243-cursed-rock.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-243-cursed-rock-back.png",
+      "numInt": 243,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "244",
+      "en": "Ember Energy Source",
+      "zh": "餘燼能源",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-244-ember-energy-source.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-244-ember-energy-source-back.png",
+      "numInt": 244,
+      "unlockedDefault": true,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "245a",
+      "en": "Ancient Coin",
+      "zh": "古代硬幣",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245a-ancient-coin.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245a-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "245b",
+      "en": "Ancient Coin",
+      "zh": "古代硬幣",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245b-ancient-coin.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245b-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "245c",
+      "en": "Ancient Coin",
+      "zh": "古代硬幣",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245c-ancient-coin.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245c-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "245d",
+      "en": "Ancient Coin",
+      "zh": "古代硬幣",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245d-ancient-coin.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-245d-ancient-coin-back.png",
+      "numInt": 245,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "246",
+      "en": "Key Card",
+      "zh": "門禁卡",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-246-key-card.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-246-key-card-back.png",
+      "numInt": 246,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "247",
+      "en": "Trainer'S Net",
+      "zh": "馴獸師之網",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-247-trainers-net.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/193-247/fh-247-trainers-net-back.png",
+      "numInt": 247,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "248",
+      "en": "Wanderer'S Club",
+      "zh": "漫遊者木棒",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-248-wanderers-club.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-248-wanderers-club-back.png",
+      "numInt": 248,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "249",
+      "en": "Recalibration Trigger",
+      "zh": "校準扳機",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-249-recalibration-trigger.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-249-recalibration-trigger-back.png",
+      "numInt": 249,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "250",
+      "en": "Spear Of Justice",
+      "zh": "正義之矛",
+      "slot": "twohand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-250-spear-of-justice.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-250-spear-of-justice-back.png",
+      "numInt": 250,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "251",
+      "en": "Soul Urn",
+      "zh": "靈魂骨灰甕",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-251-soul-urn.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-251-soul-urn-back.png",
+      "numInt": 251,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "252",
+      "en": "Black Earth Codex",
+      "zh": "黑土法典",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-252-black-earth-codex.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-252-black-earth-codex-back.png",
+      "numInt": 252,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "253",
+      "en": "Mask Of Duality",
+      "zh": "二元面具",
+      "slot": "head",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-253-mask-of-duality.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-253-mask-of-duality-back.png",
+      "numInt": 253,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "254",
+      "en": "Ancestral Blade",
+      "zh": "祖傳之刃",
+      "slot": "onehand",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-254-ancestral-blade.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-254-ancestral-blade-back.png",
+      "numInt": 254,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "255",
+      "en": "Mountain'S Heart",
+      "zh": "山岳之心",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-255-mountains-heart.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-255-mountains-heart-back.png",
+      "numInt": 255,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "256",
+      "en": "Sonorous Shard",
+      "zh": "洪亮碎片",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-256-sonorous-shard.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-256-sonorous-shard-back.png",
+      "numInt": 256,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "257",
+      "en": "Sly Camouflage",
+      "zh": "狡詐偽裝",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-257-sly-camouflage.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-257-sly-camouflage-back.png",
+      "numInt": 257,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "258",
+      "en": "Skull Of Agony",
+      "zh": "劇痛頭骨",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-258-skull-of-agony.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-258-skull-of-agony-back.png",
+      "numInt": 258,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "259",
+      "en": "Storm Carving",
+      "zh": "風暴雕刻",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-259-storm-carving.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-259-storm-carving-back.png",
+      "numInt": 259,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "260",
+      "en": "Freezing Orb",
+      "zh": "冰凍寶珠",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-260-freezing-orb.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-260-freezing-orb-back.png",
+      "numInt": 260,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "261",
+      "en": "Energized Module",
+      "zh": "充能模組",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-261-energized-module.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-261-energized-module-back.png",
+      "numInt": 261,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "262",
+      "en": "Exhaust Boots",
+      "zh": "排氣長靴",
+      "slot": "legs",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-262-exhaust-boots.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-262-exhaust-boots-back.png",
+      "numInt": 262,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "263",
+      "en": "Warlord'S Skull",
+      "zh": "軍閥頭骨",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-263-warlords-skull.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-263-warlords-skull-back.png",
+      "numInt": 263,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
+    },
+    {
+      "num": "264",
+      "en": "Spiraled Medallion",
+      "zh": "螺旋徽章",
+      "slot": "small",
+      "effect": "",
+      "front": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-264-spiraled-medallion.png",
+      "back": "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/items/frosthaven/248-264/fh-264-spiraled-medallion-back.png",
+      "numInt": 264,
+      "unlockedDefault": false,
+      "cost": {
+        "gold": 30,
+        "res": {},
+        "herbs": {}
+      }
     }
   ]
 };
