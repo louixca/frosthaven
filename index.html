@@ -1,143 +1,267 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
-<head>
+<html lang="zh-Hant" class="dark">
+<head><script type='text/javascript' nonce='Vn2p/kmwb972gFrgQv7hfQ==' src='https://contribution.usercontent.google.com/OjPGIvarEAADNIGXAiCOoD1NUq2SlTWKjH5BV3jK5in34r7qrUDdOk3yj9739a2BAJKQKP97jWqmFX2567XuKRLA1eBWa2sN9Sk6TStsg4k90gW0HCPQlnrdKzYhNQH_1b3YU8R8BTIY4EUqBRnZLWQCbepvNxWi_s8yL-11VdpnB_XeeHEJQPesYqAmf8xrxpQRgya_V2-ep2cidXoIsZgwsgH1RJjWP-Rpi-iheeVeqgYM9J0IIihfSYBVGLNlTU3_R2feXaiV5KADzrwpyeu1_bMYRv4-sSZrd0WzJKXrhRLKKgfus6D6Kv5WpEtKJwHptIi3-pLGuLxYErYjlr7T0UvjpBs-f8_im69rfGa8upHvRu-GhsRWAEQsCRM0d72SpQAIWa5jn8EnWJo9tXYs5iGR14I_kq5zQ3iJ3xnNGDsG39bGaZGnZBC08rR-V_Wq0ORw_mOClNKC3l4OJ4-WT9VwiJ5FRcImQyUfZZ_cAVPNnQ64vGTKRv6XYhUUD2qjNhU4iOWE8WSk6hxE8OjjbkIp4rLgVlQ2WA-2sB8IR9vf2huukczioFjCVTfT71qBNy6eByErNMBYelT4xQi5BSHVKa3QbR3jbRoBIeB2L0ku6EQnhg1elw4dlcg1K7B22PsCvdNZWNyFZqoJCs942QdV0Wghh9ud6MqrQbLuy95_75ekDFg7VMx060eKfqpr-1yiZ_qmNeLXzQ'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Frosthaven Campaign Tracker</title>
+  <title>Frosthaven 冰港迷城戰役追蹤器</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./gamedata.js"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+    :root {
+      --ice-bg: #04101e;
+      --ice-panel: rgba(10, 30, 54, 0.84);
+      --ice-border: rgba(125, 211, 252, 0.28);
+      --ice-glow: rgba(56, 189, 248, 0.18);
+    }
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #0b1120;
-      color: #e2e8f0;
-      background-image: radial-gradient(circle at 50% 0%, #172554 0%, #0b1120 65%);
+      font-family: 'Noto Sans TC', 'Inter', sans-serif;
+      background-color: var(--ice-bg);
+      color: #f0f9ff;
+      background-image:
+        radial-gradient(ellipse at 20% 0%, rgba(56, 189, 248, 0.22) 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 15%, rgba(186, 230, 253, 0.14) 0%, transparent 45%),
+        linear-gradient(180deg, #07192e 0%, #04101e 60%, #030b16 100%);
       min-height: 100vh;
     }
     .font-fantasy {
-      font-family: 'Cinzel', serif;
+      font-family: 'Cinzel', 'Noto Sans TC', serif;
     }
-    .glass-card {
-      background: rgba(15, 23, 42, 0.82);
-      border: 1px solid rgba(56, 189, 248, 0.2);
-      backdrop-filter: blur(10px);
+    .ice-card {
+      background: var(--ice-panel);
+      border: 1px solid var(--ice-border);
+      box-shadow: 0 8px 32px rgba(2, 12, 27, 0.55), inset 0 1px 0 rgba(224, 242, 254, 0.12);
+      backdrop-filter: blur(12px);
     }
-    .map-canvas {
-      background:
-        radial-gradient(circle at 25% 30%, rgba(56, 189, 248, 0.12) 0%, transparent 45%),
-        radial-gradient(circle at 75% 70%, rgba(245, 158, 11, 0.10) 0%, transparent 45%),
-        linear-gradient(180deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
-      background-size: 100% 100%;
+    .ice-subcard {
+      background: rgba(6, 20, 38, 0.78);
+      border: 1px solid rgba(125, 211, 252, 0.18);
     }
-    ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: #0f172a; }
-    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+    .ice-btn-primary {
+      background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);
+      color: #f0f9ff;
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
+    }
+    .ice-btn-primary:hover {
+      background: linear-gradient(135deg, #0369a1 0%, #38bdf8 100%);
+    }
+    .ice-input {
+      background: rgba(4, 15, 29, 0.9);
+      border: 1px solid rgba(125, 211, 252, 0.28);
+      color: #f0f9ff;
+    }
+    .ice-input:focus {
+      outline: none;
+      border-color: #7dd3fc;
+      box-shadow: 0 0 0 2px rgba(125, 211, 252, 0.2);
+    }
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #04101e; }
+    ::-webkit-scrollbar-thumb { background: #1e4976; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
   </style>
 </head>
-<body class="pb-16">
+<body class="pb-16 selection:bg-sky-400 selection:text-slate-950">
 
   <!-- Top Navigation & Status Bar -->
-  <header class="border-b border-sky-500/20 bg-slate-950/80 sticky top-0 z-30 backdrop-blur-md">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+  <header class="border-b border-sky-300/20 bg-[#051426]/90 sticky top-0 z-30 backdrop-blur-md shadow-lg shadow-sky-950/50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand & Party Info -->
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-400/40 flex items-center justify-center text-sky-300 font-fantasy text-xl font-bold shadow-lg shadow-sky-500/10">
-          FH
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-300/25 to-cyan-500/10 border border-sky-300/50 flex items-center justify-center text-sky-200 font-fantasy text-xl font-bold shadow-lg shadow-sky-400/15">
+          ❄
         </div>
         <div>
           <div class="flex items-center gap-2">
-            <h1 id="partyNameDisplay" class="font-fantasy text-lg sm:text-xl font-bold text-sky-100 tracking-wide">Frosthaven Outpost</h1>
-            <button onclick="openPartyModal()" title="Edit Party Info" class="text-xs text-slate-400 hover:text-sky-300 px-1.5 py-0.5 rounded border border-slate-700 hover:border-sky-500/50">Edit</button>
+            <h1 id="partyNameDisplay" class="font-fantasy text-lg sm:text-xl font-bold text-sky-50 tracking-wide">Frosthaven 冰港哨站</h1>
+            <button onclick="openPartyModal()" data-i18n="edit" class="text-xs text-sky-200 hover:text-white px-2 py-0.5 rounded-md bg-sky-900/50 border border-sky-400/30 hover:border-sky-300 transition">編輯</button>
           </div>
-          <div class="flex items-center gap-3 text-xs text-slate-400 mt-0.5">
-            <span id="seasonBadge" class="px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-medium">Week 1 • Summer</span>
-            <span id="syncStatus" class="flex items-center gap-1.5 text-emerald-400">
-              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Connecting...
+          <div class="flex items-center gap-3 text-xs text-sky-200/80 mt-0.5">
+            <span id="seasonBadge" class="px-2.5 py-0.5 rounded-full bg-sky-400/20 border border-sky-300/30 text-sky-100 font-medium">第 1 週 • 夏季</span>
+            <span id="syncStatus" class="flex items-center gap-1.5 text-cyan-300">
+              <span class="w-2 h-2 rounded-full bg-cyan-300 animate-pulse"></span> 連線中...
             </span>
           </div>
         </div>
       </div>
 
-      <!-- Navigation Tabs -->
-      <nav class="flex flex-wrap gap-1.5 bg-slate-900/90 p-1 rounded-xl border border-slate-800">
-        <button onclick="switchTab('overview')" id="tab-overview" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-sky-600 text-white transition">Overview</button>
-        <button onclick="switchTab('characters')" id="tab-characters" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">Characters</button>
-        <button onclick="switchTab('map')" id="tab-map" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">Scenario Map</button>
-        <button onclick="switchTab('outpost')" id="tab-outpost" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">City & Resources</button>
-        <button onclick="switchTab('puzzles')" id="tab-puzzles" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">Puzzle Book</button>
-      </nav>
+      <!-- Navigation Tabs + Language Switcher -->
+      <div class="flex flex-wrap items-center gap-2">
+        <nav class="flex flex-wrap gap-1 bg-[#04101e]/90 p-1 rounded-xl border border-sky-300/20">
+          <button onclick="switchTab('overview')" id="tab-overview" data-i18n="nav_overview" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-sky-500 text-slate-950 font-semibold transition">總覽</button>
+          <button onclick="switchTab('characters')" id="tab-characters" data-i18n="nav_characters" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition">角色名冊</button>
+          <button onclick="switchTab('map')" id="tab-map" data-i18n="nav_map" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition">劇本與地圖</button>
+          <button onclick="switchTab('outpost')" id="tab-outpost" data-i18n="nav_outpost" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition">城市與資源</button>
+          <button onclick="switchTab('stables')" id="tab-stables" data-i18n="nav_stables" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition">獸欄</button>
+          <button onclick="switchTab('puzzles')" id="tab-puzzles" data-i18n="nav_puzzles" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition">謎題書</button>
+        </nav>
+
+        <!-- EN / ZH Toggle Button -->
+        <button onclick="toggleLanguage()" id="langToggleBtn" class="px-3 py-1.5 rounded-xl bg-sky-300/15 hover:bg-sky-300/25 border border-sky-300/40 text-sky-100 text-xs sm:text-sm font-bold tracking-wide transition flex items-center gap-1.5 shadow">
+          <span>🌐</span>
+          <span id="langToggleLabel">EN / 繁中</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 pt-6 space-y-6">
+  <main class="max-w-7xl mx-auto px-4 pt-6 space-y-6">
 
     <!-- ==================== TAB 1: OVERVIEW ==================== -->
     <section id="view-overview" class="space-y-6">
-      <!-- Current Party Objective & Last Scenario Grid -->
+
+      <!-- Row 1: Current Party Objective & Last Scenario Played -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Current Party Objective -->
-        <div class="glass-card rounded-2xl p-5 shadow-xl flex flex-col justify-between">
+        <div class="ice-card rounded-2xl p-5 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
-                Current Party Objective
-              </span>
-              <button onclick="openObjectiveModal()" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700">Edit Objective</button>
+              <span data-i18n="current_obj_label" class="text-xs font-bold uppercase tracking-wider text-cyan-300">當前隊伍目標</span>
+              <button onclick="openObjectiveModal()" data-i18n="edit_obj_btn" class="text-xs px-2.5 py-1 rounded-lg bg-sky-900/60 hover:bg-sky-800 text-sky-200 border border-sky-400/30">編輯目標</button>
             </div>
-            <h2 id="objectiveTitle" class="font-fantasy text-xl font-bold text-white mb-2">Defend the Northern Frontier</h2>
-            <p id="objectiveDesc" class="text-sm text-slate-300 whitespace-pre-line leading-relaxed">Establish Frosthaven's defenses, gather resources to construct key outpost buildings, and investigate the Algox sightings near the foothills.</p>
+            <h2 id="objectiveTitle" class="font-fantasy text-xl font-bold text-white mb-2">守護北方邊境</h2>
+            <p id="objectiveDesc" class="text-sm text-sky-100/90 whitespace-pre-line leading-relaxed">收集資源建設冰港防禦工事，並推進主線劇本。</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-800 flex flex-wrap gap-2 text-xs text-slate-400">
-            <span class="bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">Next Unlocked Scenarios: <strong id="nextScenariosDisplay" class="text-sky-300">#1, #2</strong></span>
+          <div class="mt-4 pt-3 border-t border-sky-300/15 flex flex-wrap gap-2 text-xs text-sky-200/80">
+            <span class="ice-subcard px-3 py-1.5 rounded-lg">
+              <span data-i18n="next_unlocked_lbl">已解鎖可進行劇本：</span>
+              <strong id="nextScenariosDisplay" class="text-cyan-300">自動同步自地圖</strong>
+            </span>
           </div>
         </div>
 
         <!-- Summary of Last Scenario Played -->
-        <div class="glass-card rounded-2xl p-5 shadow-xl flex flex-col justify-between">
+        <div class="ice-card rounded-2xl p-5 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-sky-400">
-                Last Scenario Played
-              </span>
-              <button onclick="openLastScenarioModal()" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700">Edit Summary</button>
+              <span data-i18n="last_scen_label" class="text-xs font-bold uppercase tracking-wider text-sky-300">上次遊玩劇本摘要</span>
+              <button onclick="openLastScenarioModal()" data-i18n="edit_summary_btn" class="text-xs px-2.5 py-1 rounded-lg bg-sky-900/60 hover:bg-sky-800 text-sky-200 border border-sky-400/30">編輯摘要</button>
             </div>
             <div class="flex items-center gap-2 mb-2">
-              <span id="lastScenarioNum" class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold text-xs">#0</span>
-              <h2 id="lastScenarioTitle" class="font-fantasy text-xl font-bold text-white">Howling in the Snow</h2>
-              <span id="lastScenarioResult" class="ml-auto px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-semibold">Victory</span>
+              <span id="lastScenarioNum" class="px-2.5 py-0.5 rounded bg-sky-400/20 border border-sky-300/30 text-sky-200 font-bold text-xs">#0</span>
+              <h2 id="lastScenarioTitle" class="font-fantasy text-xl font-bold text-white">雪中嚎叫</h2>
+              <span id="lastScenarioResult" class="ml-auto px-2.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-semibold">勝利</span>
             </div>
-            <p id="lastScenarioSummary" class="text-sm text-slate-300 whitespace-pre-line leading-relaxed">Our party arrived at Frosthaven just in time to help repel an initial Algox assault outside the gates. After securing the perimeter, Commander Satha welcomed us to the outpost.</p>
+            <p id="lastScenarioSummary" class="text-sm text-sky-100/90 whitespace-pre-line leading-relaxed">隊伍抵達冰港城門，成功擊退阿爾戈克斯先遣部隊。</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-            <span>Session Date: <strong id="lastScenarioDate" class="text-slate-200">Session 1</strong></span>
-            <button onclick="switchTab('map')" class="text-sky-400 hover:underline">View on Scenario Map →</button>
+          <div class="mt-4 pt-3 border-t border-sky-300/15 flex items-center justify-between text-xs text-sky-200/80">
+            <span><span data-i18n="session_date_lbl">場次 / 日期：</span><strong id="lastScenarioDate" class="text-white">Session 1</strong></span>
+            <button onclick="switchTab('map')" data-i18n="view_on_map_btn" class="text-cyan-300 hover:underline font-medium">前往劇本地圖 →</button>
           </div>
         </div>
       </div>
 
-      <!-- Quick Snapshot: Resources & Active Party -->
-      <div class="glass-card rounded-2xl p-5">
+      <!-- Row 2: Live Event Story & Anonymous Party Voting -->
+      <div class="ice-card rounded-2xl p-5 space-y-4 border-cyan-300/35">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-sky-300/15 pb-3">
+          <div>
+            <span data-i18n="event_vote_badge" class="text-xs font-bold uppercase tracking-wider text-cyan-300">即時事件與匿名投票</span>
+            <h3 data-i18n="event_vote_title" class="font-fantasy text-lg sm:text-xl font-bold text-white">道路 / 哨站 / 船隻事件決策</h3>
+          </div>
+          <!-- Event Loader Controls -->
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="eventTypeSelect" class="ice-input rounded-lg px-2.5 py-1.5 text-xs sm:text-sm">
+              <option value="FH-SRE">夏季道路 (Summer Road)</option>
+              <option value="FH-WRE">冬季道路 (Winter Road)</option>
+              <option value="FH-SOE">夏季哨站 (Summer Outpost)</option>
+              <option value="FH-WOE">冬季哨站 (Winter Outpost)</option>
+              <option value="FH-BE">船隻事件 (Boat Event)</option>
+            </select>
+            <input id="eventNumInput" type="text" placeholder="編號 e.g. 01" class="ice-input rounded-lg px-3 py-1.5 text-xs sm:text-sm w-28" />
+            <button onclick="loadEventForVoting()" data-i18n="load_event_btn" class="ice-btn-primary px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition">載入事件</button>
+          </div>
+        </div>
+
+        <div id="eventVotingArea" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <!-- Left: Event Card Front (Story & Options) -->
+          <div class="lg:col-span-5 ice-subcard rounded-xl p-3 flex flex-col items-center">
+            <div class="text-xs font-semibold text-sky-300 mb-2 w-full flex justify-between items-center">
+              <span id="activeEventHeader">未載入事件 (請輸入事件編號)</span>
+              <button id="zoomFrontEventBtn" onclick="openImageLightbox(state.activeEvent?.frontUrl)" class="hidden text-cyan-300 hover:underline text-xs">放大檢視 🔍</button>
+            </div>
+            <div id="eventFrontContainer" class="w-full min-h-[220px] flex items-center justify-center rounded-lg bg-slate-950/60 border border-sky-400/15 overflow-hidden">
+              <p data-i18n="event_placeholder" class="text-xs text-sky-300/60 text-center px-4">請在上方選擇事件類型並輸入編號（例如 01），系統將自動顯示事件卡面供所有玩家閱讀與投票。</p>
+            </div>
+          </div>
+
+          <!-- Middle: Anonymous Voting Box -->
+          <div class="lg:col-span-4 ice-subcard rounded-xl p-4 space-y-3">
+            <h4 data-i18n="cast_vote_heading" class="font-bold text-sm text-sky-100">匿名投票箱</h4>
+            <p data-i18n="cast_vote_hint" class="text-xs text-sky-200/75">在點擊「公開結果」前，所有玩家的選擇皆為保密狀態。</p>
+
+            <div>
+              <label data-i18n="voter_name_lbl" class="block text-xs text-sky-300 mb-1">你的玩家名稱</label>
+              <input id="voterNameInput" type="text" placeholder="輸入名字..." class="ice-input w-full rounded-lg px-3 py-1.5 text-sm" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-2.5 pt-1">
+              <button onclick="submitAnonymousVote('A')" class="py-2.5 px-3 rounded-xl bg-sky-600/30 hover:bg-sky-500/40 border border-sky-400/50 text-sky-100 font-bold text-sm transition">
+                選項 A (Option A)
+              </button>
+              <button onclick="submitAnonymousVote('B')" class="py-2.5 px-3 rounded-xl bg-cyan-600/30 hover:bg-cyan-500/40 border border-cyan-400/50 text-cyan-100 font-bold text-sm transition">
+                選項 B (Option B)
+              </button>
+            </div>
+
+            <!-- Live Vote Tally -->
+            <div class="pt-2 border-t border-sky-300/15 space-y-2">
+              <div class="flex items-center justify-between text-xs">
+                <span data-i18n="votes_cast_lbl" class="text-sky-200">目前已投票人數：</span>
+                <strong id="voteCountBadge" class="px-2 py-0.5 rounded bg-sky-400/20 text-cyan-200">0 票</strong>
+              </div>
+              <div id="voteSummaryBox" class="text-xs text-sky-100/90 space-y-1"></div>
+            </div>
+
+            <div class="flex gap-2 pt-2">
+              <button onclick="revealEventOutcome()" data-i18n="reveal_vote_btn" class="flex-1 py-2 px-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow transition">
+                公開投票與結果
+              </button>
+              <button onclick="resetEventVotes()" data-i18n="reset_vote_btn" class="py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-200 text-xs">
+                重置
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Event Card Back (Outcome - Hidden until Revealed) -->
+          <div class="lg:col-span-3 ice-subcard rounded-xl p-3 flex flex-col items-center">
+            <div class="text-xs font-semibold text-emerald-300 mb-2 w-full flex justify-between items-center">
+              <span data-i18n="event_outcome_lbl">選項結果 (卡背)</span>
+              <button id="zoomBackEventBtn" onclick="openImageLightbox(state.activeEvent?.backUrl)" class="hidden text-emerald-300 hover:underline text-xs">放大 🔍</button>
+            </div>
+            <div id="eventBackContainer" class="w-full min-h-[220px] flex items-center justify-center rounded-lg bg-slate-950/60 border border-sky-400/15 overflow-hidden">
+              <div class="text-center p-4 space-y-1">
+                <div class="text-2xl">🔒</div>
+                <p data-i18n="outcome_locked_hint" class="text-xs text-sky-300/70">投票結束並點擊「公開投票與結果」後顯示卡背效果。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3: Quick Snapshot: Outpost Resources & Active Party -->
+      <div class="ice-card rounded-2xl p-5">
         <div class="flex items-center justify-between mb-4">
-          <h3 class="font-fantasy text-lg font-bold text-sky-100">Outpost Quick Snapshot</h3>
-          <button onclick="switchTab('outpost')" class="text-xs text-sky-400 hover:underline">Manage All Resources →</button>
+          <h3 data-i18n="outpost_snapshot_title" class="font-fantasy text-lg font-bold text-sky-100">冰港資源速覽</h3>
+          <button onclick="switchTab('outpost')" data-i18n="manage_res_btn" class="text-xs text-cyan-300 hover:underline">管理全部資源與建築 →</button>
         </div>
         <div id="overviewResourcesGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3"></div>
       </div>
 
-      <div class="glass-card rounded-2xl p-5">
+      <div class="ice-card rounded-2xl p-5">
         <div class="flex items-center justify-between mb-4">
-          <h3 class="font-fantasy text-lg font-bold text-sky-100">Active Mercenaries</h3>
-          <button onclick="switchTab('characters')" class="text-xs text-sky-400 hover:underline">Full Character Sheets →</button>
+          <h3 data-i18n="active_party_title" class="font-fantasy text-lg font-bold text-sky-100">現役傭兵小隊</h3>
+          <button onclick="switchTab('characters')" data-i18n="full_roster_btn" class="text-xs text-cyan-300 hover:underline">查看完整角色卡 →</button>
         </div>
         <div id="overviewCharsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
       </div>
 
-      <!-- Campaign Notes / Etc. -->
-      <div class="glass-card rounded-2xl p-5">
+      <!-- Party Scratchpad -->
+      <div class="ice-card rounded-2xl p-5">
         <div class="flex items-center justify-between mb-3">
-          <h3 class="font-fantasy text-lg font-bold text-sky-100">Party Scratchpad & Event Log</h3>
-          <button onclick="saveNotes()" class="text-xs px-3 py-1 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-medium">Save Notes</button>
+          <h3 data-i18n="scratchpad_title" class="font-fantasy text-lg font-bold text-sky-100">冒險日誌與備忘錄</h3>
+          <button onclick="saveNotes()" data-i18n="save_notes_btn" class="ice-btn-primary text-xs px-3.5 py-1.5 rounded-lg font-semibold">儲存筆記</button>
         </div>
-        <textarea id="campaignNotesInput" rows="4" placeholder="Record road/outpost event outcomes, active scenario rules, alchemy reminders, or house rules..." class="w-full bg-slate-950/70 border border-slate-700 rounded-xl p-3 text-sm text-slate-200 focus:outline-none focus:border-sky-500"></textarea>
+        <textarea id="campaignNotesInput" rows="3" placeholder="記錄事件後續效果、特殊規則提醒、煉金進度或下次集合時間..." class="ice-input w-full rounded-xl p-3 text-sm"></textarea>
       </div>
     </section>
 
@@ -145,10 +269,10 @@
     <section id="view-characters" class="hidden space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="font-fantasy text-2xl font-bold text-white">Party Roster</h2>
-          <p class="text-xs text-slate-400">Track character levels, gold, equipped items, perks, and personal quests.</p>
+          <h2 data-i18n="roster_heading" class="font-fantasy text-2xl font-bold text-white">傭兵角色名冊</h2>
+          <p data-i18n="roster_sub" class="text-xs text-sky-200/80">支援輸入道具編號與個人任務編號自動帶入名稱與卡圖，並內建全系列職業圖示。</p>
         </div>
-        <button onclick="openCharModal()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold shadow-lg shadow-sky-600/20">+ Add Character</button>
+        <button onclick="openCharModal()" data-i18n="add_char_btn" class="ice-btn-primary px-4 py-2 rounded-xl text-sm font-semibold">+ 新增角色</button>
       </div>
       <div id="charactersList" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
     </section>
@@ -157,80 +281,101 @@
     <section id="view-map" class="hidden space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="font-fantasy text-2xl font-bold text-white">Scenario Map & Chronicles</h2>
-          <p class="text-xs text-slate-400">Click any scenario node on the map (or list below) to read its story and rewards.</p>
+          <h2 data-i18n="map_heading" class="font-fantasy text-2xl font-bold text-white">冰港世界地圖與劇本編年史</h2>
+          <p data-i18n="map_sub" class="text-xs text-sky-200/80">已載入全部 138 個劇本 (#0–#137) 與您的最新通關進度。點擊地圖標記可閱讀/編輯故事或更新狀態。</p>
         </div>
-        <button onclick="openScenarioEditModal()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold shadow-lg shadow-sky-600/20">+ Add Scenario</button>
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="mapFilterSelect" onchange="renderScenarios()" class="ice-input rounded-xl px-3 py-2 text-xs font-medium">
+            <option value="all">顯示全部 (138)</option>
+            <option value="active">僅顯示已通關 & 已解鎖</option>
+            <option value="cleared">僅顯示已通關 (Cleared)</option>
+            <option value="unlocked">僅顯示可進行 (Unlocked)</option>
+          </select>
+          <button onclick="openScenarioEditModal()" data-i18n="add_scen_btn" class="ice-btn-primary px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold">+ 新增 / 編輯劇本</button>
+        </div>
       </div>
 
-      <!-- Interactive Visual Map -->
-      <div class="glass-card rounded-2xl p-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
-          <div class="flex items-center gap-4">
-            <span class="flex items-center gap-1.5 text-emerald-300"><span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span> Cleared</span>
-            <span class="flex items-center gap-1.5 text-amber-300"><span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span> Unlocked / Available</span>
-            <span class="flex items-center gap-1.5 text-rose-300"><span class="w-3 h-3 rounded-full bg-rose-500/60 inline-block"></span> Locked Out</span>
+      <!-- Real Frosthaven Map Container -->
+      <div class="ice-card rounded-2xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex flex-wrap items-center gap-4">
+            <span class="flex items-center gap-1.5 text-emerald-300 font-medium"><span class="w-3 h-3 rounded-full bg-emerald-500 border border-white inline-block"></span> <span data-i18n="status_cleared">已通關 (Cleared)</span></span>
+            <span class="flex items-center gap-1.5 text-amber-300 font-medium"><span class="w-3 h-3 rounded-full bg-amber-400 border border-slate-900 inline-block"></span> <span data-i18n="status_unlocked">已解鎖 (Unlocked)</span></span>
+            <span class="flex items-center gap-1.5 text-rose-300 font-medium"><span class="w-3 h-3 rounded-full bg-rose-600/80 border border-rose-300 inline-block"></span> <span data-i18n="status_blocked">路線鎖定 (Blocked)</span></span>
+            <span class="flex items-center gap-1.5 text-sky-300/60"><span class="w-2.5 h-2.5 rounded-full bg-slate-700 border border-sky-400/40 inline-block"></span> <span data-i18n="status_locked">未解鎖 (Locked)</span></span>
           </div>
-          <span class="text-slate-400">Tip: Click a node to open its Scenario Story</span>
+          <span id="mapStatsSummary" class="text-cyan-200 font-semibold"></span>
         </div>
 
-        <div id="scenarioMapContainer" class="relative w-full h-[460px] rounded-xl border border-slate-700/80 map-canvas overflow-hidden select-none">
-          <!-- Landmark Labels -->
-          <div class="absolute top-3 left-4 text-[11px] uppercase tracking-widest text-sky-400/40 font-fantasy pointer-events-none">Northern Wastes</div>
-          <div class="absolute bottom-3 left-4 text-[11px] uppercase tracking-widest text-amber-400/40 font-fantasy pointer-events-none">Frosthaven Outpost</div>
-          <div class="absolute top-3 right-4 text-[11px] uppercase tracking-widest text-sky-400/40 font-fantasy pointer-events-none">Copperneck Mountains</div>
-          <div class="absolute bottom-3 right-4 text-[11px] uppercase tracking-widest text-sky-400/40 font-fantasy pointer-events-none">Radiant Forest</div>
-          <!-- SVG Lines Layer -->
-          <svg id="scenarioLinesSvg" class="absolute inset-0 w-full h-full pointer-events-none"></svg>
-          <!-- Nodes Layer -->
-          <div id="scenarioNodesLayer" class="absolute inset-0 w-full h-full"></div>
+        <div class="relative w-full overflow-x-auto rounded-xl border border-sky-300/30 bg-[#030d1a]">
+          <div id="scenarioMapWrapper" class="relative min-w-[820px] w-full aspect-[16/10] select-none">
+            <img id="frosthavenWorldMapImg" src="" alt="Frosthaven World Map" class="w-full h-full object-cover opacity-90" />
+            <div id="scenarioNodesLayer" class="absolute inset-0 w-full h-full"></div>
+          </div>
         </div>
       </div>
 
-      <!-- Scenario Directory Cards -->
-      <div class="glass-card rounded-2xl p-5">
-        <h3 class="font-fantasy text-lg font-bold text-sky-100 mb-3">All Recorded Scenarios</h3>
-        <div id="scenarioCardsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      <!-- Searchable Scenario Directory -->
+      <div class="ice-card rounded-2xl p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 data-i18n="scen_dir_title" class="font-fantasy text-lg font-bold text-sky-100">劇本總覽目錄 (#0 – #137)</h3>
+          <input id="scenarioSearchInput" type="text" oninput="renderScenarios()" placeholder="搜尋劇本編號或名稱..." class="ice-input rounded-lg px-3 py-1.5 text-xs sm:text-sm w-64" />
+        </div>
+        <div id="scenarioCardsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 max-h-[520px] overflow-y-auto pr-1"></div>
       </div>
     </section>
 
     <!-- ==================== TAB 4: CITY & RESOURCES ==================== -->
     <section id="view-outpost" class="hidden space-y-6">
       <div>
-        <h2 class="font-fantasy text-2xl font-bold text-white">Frosthaven Outpost & Supply</h2>
-        <p class="text-xs text-slate-400">Use + and - buttons to update shared city resources in real time.</p>
+        <h2 data-i18n="outpost_heading" class="font-fantasy text-2xl font-bold text-white">冰港哨站與資源庫存</h2>
+        <p data-i18n="outpost_sub" class="text-xs text-sky-200/80">點擊 + / - 即時同步所有隊友畫面上的城市資源與草藥。</p>
       </div>
 
-      <!-- Core Outpost Stats & Materials -->
-      <div class="glass-card rounded-2xl p-5">
-        <h3 class="font-fantasy text-lg font-bold text-amber-300 mb-4">Outpost Materials & Metrics</h3>
+      <div class="ice-card rounded-2xl p-5">
+        <h3 data-i18n="core_res_title" class="font-fantasy text-lg font-bold text-cyan-300 mb-4">基礎建材與哨站指標</h3>
         <div id="fullResourcesGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
       </div>
 
-      <!-- Herbs Supply -->
-      <div class="glass-card rounded-2xl p-5">
-        <h3 class="font-fantasy text-lg font-bold text-emerald-300 mb-4">Herb Supply (Alchemy)</h3>
+      <div class="ice-card rounded-2xl p-5">
+        <h3 data-i18n="herbs_title" class="font-fantasy text-lg font-bold text-emerald-300 mb-4">煉金草藥庫存</h3>
         <div id="herbsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
       </div>
 
-      <!-- Buildings -->
-      <div class="glass-card rounded-2xl p-5">
+      <div class="ice-card rounded-2xl p-5">
         <div class="flex items-center justify-between mb-4">
-          <h3 class="font-fantasy text-lg font-bold text-sky-200">Built & Upgraded Structures</h3>
-          <button onclick="openBuildingModal()" class="px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">+ Add Building</button>
+          <h3 data-i18n="buildings_title" class="font-fantasy text-lg font-bold text-sky-100">已建造與升級建築</h3>
+          <button onclick="openBuildingModal()" data-i18n="add_bldg_btn" class="ice-btn-primary px-3.5 py-1.5 rounded-lg text-xs font-semibold">+ 新增建築</button>
         </div>
         <div id="buildingsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
       </div>
     </section>
 
-    <!-- ==================== TAB 5: PUZZLE BOOK ==================== -->
+    <!-- ==================== TAB 5: STABLES ==================== -->
+    <section id="view-stables" class="hidden space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 data-i18n="stables_heading" class="font-fantasy text-2xl font-bold text-white">獸欄 (Stables) — 已捕獲怪物與能力</h2>
+          <p data-i18n="stables_sub" class="text-xs text-sky-200/80">每場劇本可消耗已捕獲寵物發動一次全隊增益效果。點擊「切換捕獲狀態」可隨時更新。</p>
+        </div>
+        <span id="capturedCountBadge" class="px-3 py-1.5 rounded-xl bg-sky-400/20 border border-sky-300/30 text-cyan-200 text-xs font-bold">已捕獲：6 / 12</span>
+      </div>
+      <div id="stablesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- ==================== TAB 6: PUZZLE BOOK ==================== -->
     <section id="view-puzzles" class="hidden space-y-5">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h2 class="font-fantasy text-2xl font-bold text-white">Puzzle Book & Envelopes</h2>
-          <p class="text-xs text-slate-400">Log discovered puzzle pages, clues, solved answers, and opened envelopes.</p>
+          <h2 data-i18n="puzzle_heading" class="font-fantasy text-2xl font-bold text-white">謎題書進度與解答 (Puzzle Book)</h2>
+          <p data-i18n="puzzle_sub" class="text-xs text-sky-200/80">已載入第 1–19 頁進度與解答；後續頁面可隨進度一鍵解鎖並記錄答案。</p>
         </div>
-        <button onclick="openPuzzleModal()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold">+ Add Puzzle Entry</button>
+        <div class="flex items-center gap-2">
+          <button onclick="toggleSpoilerMode()" id="spoilerToggleBtn" class="px-3.5 py-2 rounded-xl bg-sky-900/70 hover:bg-sky-800 border border-sky-400/30 text-sky-100 text-xs font-semibold">
+            👁️ 隱藏/顯示謎底
+          </button>
+          <button onclick="openPuzzleModal()" data-i18n="add_puzzle_btn" class="ice-btn-primary px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold">+ 新增謎題頁</button>
+        </div>
       </div>
       <div id="puzzlesList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
@@ -239,170 +384,199 @@
 
   <!-- ==================== MODALS ==================== -->
 
-  <!-- Scenario Story Reader Modal -->
+  <!-- Card / Image Lightbox Modal -->
+  <div id="lightboxModal" onclick="closeModal('lightboxModal')" class="fixed inset-0 bg-black/85 hidden items-center justify-center p-4 z-50 backdrop-blur-sm cursor-zoom-out">
+    <div class="max-w-lg w-full flex flex-col items-center gap-3" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="Card Preview" class="max-h-[82vh] w-auto rounded-2xl border-2 border-sky-300/50 shadow-2xl" />
+      <button onclick="closeModal('lightboxModal')" class="px-5 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold">關閉預覽 (Close)</button>
+    </div>
+  </div>
+
+  <!-- Scenario Story Reader & Quick Status Modal -->
   <div id="storyModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col border border-sky-400/40 shadow-2xl">
-      <div class="p-5 border-b border-slate-800 flex items-start justify-between gap-3">
+    <div class="ice-card rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col border border-sky-300/40 shadow-2xl">
+      <div class="p-5 border-b border-sky-300/15 flex items-start justify-between gap-3">
         <div>
-          <div class="flex items-center gap-2 mb-1">
-            <span id="storyModalNum" class="px-2.5 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold text-xs">#0</span>
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span id="storyModalNum" class="px-2.5 py-0.5 rounded bg-sky-400/20 text-sky-200 font-bold text-xs">#0</span>
             <span id="storyModalStatus" class="px-2.5 py-0.5 rounded text-xs font-semibold">Cleared</span>
+            <span id="storyModalRegion" class="text-xs text-cyan-300/80"></span>
           </div>
           <h3 id="storyModalTitle" class="font-fantasy text-2xl font-bold text-white">Scenario Title</h3>
         </div>
-        <button onclick="closeModal('storyModal')" class="text-slate-400 hover:text-white text-xl px-2">✕</button>
+        <button onclick="closeModal('storyModal')" class="text-sky-200 hover:text-white text-xl px-2">✕</button>
       </div>
       <div class="p-5 overflow-y-auto space-y-4">
-        <div>
-          <h4 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Scenario Story & Chronicle</h4>
-          <div id="storyModalBody" class="text-sm text-slate-200 whitespace-pre-line leading-relaxed bg-slate-950/60 p-4 rounded-xl border border-slate-800"></div>
+        <!-- Quick Status Switcher right inside modal -->
+        <div class="ice-subcard p-3 rounded-xl flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-semibold text-sky-200">快速切換劇本狀態：</span>
+          <div class="flex flex-wrap gap-1.5">
+            <button onclick="quickSetScenarioStatus('cleared')" class="px-2.5 py-1 rounded bg-emerald-600/30 hover:bg-emerald-600/50 border border-emerald-400/40 text-emerald-200 text-xs font-semibold">✓ 已通關</button>
+            <button onclick="quickSetScenarioStatus('unlocked')" class="px-2.5 py-1 rounded bg-amber-500/30 hover:bg-amber-500/50 border border-amber-400/40 text-amber-200 text-xs font-semibold">★ 已解鎖</button>
+            <button onclick="quickSetScenarioStatus('blocked')" class="px-2.5 py-1 rounded bg-rose-600/30 hover:bg-rose-600/50 border border-rose-400/40 text-rose-200 text-xs font-semibold">✕ 路線鎖定</button>
+            <button onclick="quickSetScenarioStatus('locked')" class="px-2.5 py-1 rounded bg-slate-700/60 hover:bg-slate-700 border border-slate-500/40 text-slate-300 text-xs">🔒 未解鎖</button>
+          </div>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-          <div class="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
-            <span class="text-slate-400 block mb-1">Rewards / Unlocks</span>
-            <strong id="storyModalRewards" class="text-emerald-300">None recorded</strong>
-          </div>
-          <div class="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
-            <span class="text-slate-400 block mb-1">Connected From Scenario(s)</span>
-            <strong id="storyModalLinks" class="text-sky-300">None</strong>
-          </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-cyan-300 mb-2">劇本故事與冒險紀錄 (Scenario Story)</h4>
+          <div id="storyModalBody" class="text-sm text-sky-50 whitespace-pre-line leading-relaxed bg-[#04101e]/80 p-4 rounded-xl border border-sky-300/15"></div>
+        </div>
+
+        <div class="bg-[#04101e]/80 p-3 rounded-xl border border-sky-300/15 text-xs">
+          <span class="text-sky-300/70 block mb-1">通關獎勵與解鎖 (Rewards / Unlocks)</span>
+          <strong id="storyModalRewards" class="text-emerald-300">尚未記錄</strong>
         </div>
       </div>
-      <div class="p-4 border-t border-slate-800 flex justify-between items-center bg-slate-950/50 rounded-b-2xl">
-        <button id="storyModalEditBtn" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs font-semibold">Edit Scenario Details</button>
-        <button onclick="closeModal('storyModal')" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">Close</button>
+      <div class="p-4 border-t border-sky-300/15 flex justify-between items-center bg-[#04101e]/70 rounded-b-2xl">
+        <button id="storyModalEditBtn" class="px-4 py-2 rounded-xl bg-sky-900/70 hover:bg-sky-800 text-sky-200 border border-sky-400/30 text-xs font-semibold">編輯故事 / 座標 / 獎勵</button>
+        <button onclick="closeModal('storyModal')" class="ice-btn-primary px-4 py-2 rounded-xl text-xs font-semibold">關閉</button>
       </div>
     </div>
   </div>
 
-  <!-- Add/Edit Scenario Modal -->
+  <!-- Add/Edit Scenario Modal (With Number Auto-Fill!) -->
   <div id="scenarioEditModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-xl w-full max-h-[90vh] flex flex-col border border-sky-400/40">
-      <div class="p-5 border-b border-slate-800 flex justify-between items-center">
-        <h3 id="scenarioFormHeading" class="font-fantasy text-xl font-bold text-white">Add / Edit Scenario</h3>
-        <button onclick="closeModal('scenarioEditModal')" class="text-slate-400 hover:text-white text-xl">✕</button>
+    <div class="ice-card rounded-2xl max-w-xl w-full max-h-[92vh] flex flex-col border border-sky-300/40">
+      <div class="p-5 border-b border-sky-300/15 flex justify-between items-center">
+        <h3 class="font-fantasy text-xl font-bold text-white">新增 / 編輯劇本 (輸入編號自動帶入)</h3>
+        <button onclick="closeModal('scenarioEditModal')" class="text-sky-200 hover:text-white text-xl">✕</button>
       </div>
-      <form id="scenarioForm" onsubmit="saveScenarioForm(event)" class="p-5 overflow-y-auto space-y-4 text-sm">
+      <form id="scenarioForm" onsubmit="saveScenarioForm(event)" class="p-5 overflow-y-auto space-y-3 text-sm">
         <input type="hidden" id="scenEditId" />
         <div class="grid grid-cols-3 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Scenario #</label>
-            <input id="scenNum" type="text" required placeholder="e.g. 1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">劇本編號 (#0–137)</label>
+            <input id="scenNum" type="text" required oninput="autoFillScenarioByNumber(this.value)" placeholder="輸入 e.g. 14" class="ice-input w-full rounded-lg px-3 py-2 font-bold" />
           </div>
           <div class="col-span-2">
-            <label class="block text-xs text-slate-400 mb-1">Scenario Title</label>
-            <input id="scenTitle" type="text" required placeholder="e.g. A Town in Flames" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">進度狀態 (Status)</label>
+            <select id="scenStatus" class="ice-input w-full rounded-lg px-3 py-2">
+              <option value="cleared">Cleared (已通關)</option>
+              <option value="unlocked">Unlocked (已解鎖 / 可進行)</option>
+              <option value="blocked">Blocked (路線鎖定)</option>
+              <option value="locked">Locked (未解鎖)</option>
+            </select>
           </div>
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Status</label>
-            <select id="scenStatus" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
-              <option value="cleared">Cleared</option>
-              <option value="unlocked">Unlocked / Available</option>
-              <option value="locked">Locked Out</option>
-            </select>
+            <label class="block text-xs text-sky-300 mb-1">劇本標題 (English)</label>
+            <input id="scenTitleEn" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Linked From Scenario #s (comma separated)</label>
-            <input id="scenLinks" type="text" placeholder="e.g. 0, 1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">劇本標題 (繁體中文)</label>
+            <input id="scenTitleZh" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
         </div>
-        <div class="grid grid-cols-2 gap-3 bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+        <div class="grid grid-cols-2 gap-3 ice-subcard p-3 rounded-xl">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Map Position Left-Right (<span id="scenXVal">50</span>%)</label>
-            <input id="scenX" type="range" min="6" max="94" value="50" oninput="document.getElementById('scenXVal').textContent=this.value" class="w-full accent-sky-400" />
+            <label class="block text-xs text-sky-300 mb-1">地圖左右座標 X (<span id="scenXVal">50</span>%)</label>
+            <input id="scenX" type="range" min="3" max="97" step="0.5" value="50" oninput="document.getElementById('scenXVal').textContent=this.value" class="w-full accent-sky-400" />
           </div>
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Map Position Top-Bottom (<span id="scenYVal">50</span>%)</label>
-            <input id="scenY" type="range" min="10" max="90" value="50" oninput="document.getElementById('scenYVal').textContent=this.value" class="w-full accent-sky-400" />
+            <label class="block text-xs text-sky-300 mb-1">地圖上下座標 Y (<span id="scenYVal">50</span>%)</label>
+            <input id="scenY" type="range" min="3" max="97" step="0.5" value="50" oninput="document.getElementById('scenYVal').textContent=this.value" class="w-full accent-sky-400" />
           </div>
         </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Rewards / Unlocks</label>
-          <input id="scenRewards" type="text" placeholder="e.g. 2 Prosperity, Unlock Scenario #2 & #3" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          <label class="block text-xs text-sky-300 mb-1">通關獎勵 / 解鎖內容 (Rewards & Unlocks)</label>
+          <input id="scenRewards" type="text" placeholder="例如：+2 繁榮度、解鎖劇本 #15、獲得道具設計圖..." class="ice-input w-full rounded-lg px-3 py-2" />
         </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Scenario Story / Narrative (English or 中文)</label>
-          <textarea id="scenStory" rows="5" placeholder="Paste or summarize the intro, special rules narrative, and conclusion text..." class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+          <label class="block text-xs text-sky-300 mb-1">劇本故事 (繁體中文 Story ZH)</label>
+          <textarea id="scenStoryZh" rows="3" placeholder="貼上或輸入劇本開場與結局故事..." class="ice-input w-full rounded-lg p-2.5"></textarea>
         </div>
-        <div class="flex justify-between pt-2">
-          <button type="button" id="scenDeleteBtn" onclick="deleteCurrentScenario()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 hover:bg-rose-900 text-rose-300 text-xs font-semibold">Delete</button>
-          <div class="flex gap-2 ml-auto">
-            <button type="button" onclick="closeModal('scenarioEditModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-            <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">Save Scenario</button>
-          </div>
+        <div>
+          <label class="block text-xs text-sky-300 mb-1">Scenario Story (English Story EN)</label>
+          <textarea id="scenStoryEn" rows="3" placeholder="Optional English story text..." class="ice-input w-full rounded-lg p-2.5"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeModal('scenarioEditModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+          <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存劇本</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Add/Edit Character Modal -->
+  <!-- Add/Edit Character Modal (With Class Dropdown, Item # Lookup & PQ # Lookup!) -->
   <div id="charModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-xl w-full max-h-[90vh] flex flex-col border border-sky-400/40">
-      <div class="p-5 border-b border-slate-800 flex justify-between items-center">
-        <h3 class="font-fantasy text-xl font-bold text-white">Mercenary Character Sheet</h3>
-        <button onclick="closeModal('charModal')" class="text-slate-400 hover:text-white text-xl">✕</button>
+    <div class="ice-card rounded-2xl max-w-2xl w-full max-h-[92vh] flex flex-col border border-sky-300/40">
+      <div class="p-5 border-b border-sky-300/15 flex justify-between items-center">
+        <h3 class="font-fantasy text-xl font-bold text-white">傭兵角色資料卡</h3>
+        <button onclick="closeModal('charModal')" class="text-sky-200 hover:text-white text-xl">✕</button>
       </div>
-      <form id="charForm" onsubmit="saveCharForm(event)" class="p-5 overflow-y-auto space-y-3 text-sm">
+      <form id="charForm" onsubmit="saveCharForm(event)" class="p-5 overflow-y-auto space-y-4 text-sm">
         <input type="hidden" id="charEditId" />
-        <div class="grid grid-cols-2 gap-3">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Character Name</label>
-            <input id="charName" type="text" required placeholder="e.g. Bjorn" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">角色名稱 (Character Name)</label>
+            <input id="charName" type="text" required placeholder="例如：Bjorn" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Player Name</label>
-            <input id="charPlayer" type="text" required placeholder="e.g. Alex" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">玩家名稱 (Player)</label>
+            <input id="charPlayer" type="text" required placeholder="例如：Jorge" class="ice-input w-full rounded-lg px-3 py-2" />
+          </div>
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">職業選擇 (FH / GH / JotL)</label>
+            <select id="charClassSelect" class="ice-input w-full rounded-lg px-2.5 py-2"></select>
           </div>
         </div>
-        <div class="grid grid-cols-3 gap-3">
-          <div class="col-span-2">
-            <label class="block text-xs text-slate-400 mb-1">Class</label>
-            <input id="charClass" type="text" required placeholder="e.g. Drifter, Banner Spear, Blinkblade..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+
+        <div class="grid grid-cols-4 gap-3">
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">等級 (Level)</label>
+            <input id="charLevel" type="number" min="1" max="9" value="1" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Level</label>
-            <input id="charLevel" type="number" min="1" max="9" value="1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">經驗值 (XP)</label>
+            <input id="charXp" type="number" min="0" value="0" class="ice-input w-full rounded-lg px-3 py-2" />
+          </div>
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">金幣 (Gold)</label>
+            <input id="charGold" type="number" min="0" value="30" class="ice-input w-full rounded-lg px-3 py-2" />
+          </div>
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">專精 / 勾選 (Perks)</label>
+            <input id="charPerks" type="text" placeholder="e.g. 2 perks, 2/3✓" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
         </div>
-        <div class="grid grid-cols-3 gap-3">
-          <div>
-            <label class="block text-xs text-slate-400 mb-1">XP</label>
-            <input id="charXp" type="number" min="0" value="0" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+
+        <!-- Personal Quest Auto-Lookup by Number -->
+        <div class="ice-subcard p-3.5 rounded-xl space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="text-xs font-bold text-cyan-300">個人任務 (輸入任務編號 01–23 自動帶入)</label>
+            <div class="flex items-center gap-2">
+              <input id="charPqNumLookup" type="text" oninput="lookupPersonalQuest(this.value)" placeholder="輸入 e.g. 01" class="ice-input rounded-lg px-2.5 py-1 text-xs w-28" />
+              <input id="charPqProgress" type="text" placeholder="進度 e.g. 3 / 5" class="ice-input rounded-lg px-2.5 py-1 text-xs w-28" />
+            </div>
           </div>
-          <div>
-            <label class="block text-xs text-slate-400 mb-1">Gold</label>
-            <input id="charGold" type="number" min="0" value="30" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
-          </div>
-          <div>
-            <label class="block text-xs text-slate-400 mb-1">Perks / Checkmarks</label>
-            <input id="charPerks" type="text" placeholder="e.g. 2 perks, 1/3 ✓" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
-          </div>
+          <input id="charPqTitle" type="text" placeholder="任務名稱將自動帶入..." class="ice-input w-full rounded-lg px-3 py-1.5 text-xs" />
+          <p id="charPqPreviewHint" class="text-[11px] text-sky-200/80"></p>
         </div>
-        <div>
-          <label class="block text-xs text-slate-400 mb-1">Equipped & Bag Items</label>
-          <textarea id="charItems" rows="2" placeholder="e.g. Crude Helmet (#01), Leather Armor (#04), Minor Healing Potion" class="w-full bg-slate-950 border border-slate-700 rounded-lg p-2.5 text-white"></textarea>
-        </div>
-        <div class="grid grid-cols-3 gap-3">
-          <div class="col-span-2">
-            <label class="block text-xs text-slate-400 mb-1">Personal Quest</label>
-            <input id="charPqTitle" type="text" placeholder="e.g. The Study of Plants (#03)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+
+        <!-- Item Auto-Lookup by Number -->
+        <div class="ice-subcard p-3.5 rounded-xl space-y-2.5">
+          <label class="block text-xs font-bold text-cyan-300">裝備與背包道具 (輸入道具編號 e.g. 001, 15, 051a 自動查找)</label>
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="itemLookupInput" type="text" oninput="previewItemLookup(this.value)" placeholder="輸入道具編號..." class="ice-input rounded-lg px-3 py-1.5 text-xs w-36" />
+            <button type="button" onclick="addLookedUpItemToChar()" class="ice-btn-primary px-3 py-1.5 rounded-lg text-xs font-semibold">+ 加入角色裝備</button>
+            <span id="itemLookupPreview" class="text-xs text-sky-100 flex items-center gap-2"></span>
           </div>
-          <div>
-            <label class="block text-xs text-slate-400 mb-1">PQ Progress</label>
-            <input id="charPqProgress" type="text" placeholder="e.g. 2 / 5" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
-          </div>
+          <!-- Chip list of equipped items -->
+          <div id="charModalItemsChips" class="flex flex-wrap gap-2 pt-1"></div>
         </div>
+
         <div class="flex items-center gap-2 pt-1">
-          <input id="charRetired" type="checkbox" class="rounded bg-slate-950 border-slate-700 text-sky-500" />
-          <label for="charRetired" class="text-xs text-slate-300">Character has Retired</label>
+          <input id="charRetired" type="checkbox" class="rounded bg-slate-950 border-sky-400 text-sky-500" />
+          <label for="charRetired" class="text-xs text-sky-100">此角色已退休 (Retired)</label>
         </div>
-        <div class="flex justify-between pt-3">
-          <button type="button" id="charDeleteBtn" onclick="deleteCurrentChar()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 hover:bg-rose-900 text-rose-300 text-xs font-semibold">Delete</button>
+
+        <div class="flex justify-between pt-3 border-t border-sky-300/15">
+          <button type="button" id="charDeleteBtn" onclick="deleteCurrentChar()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 hover:bg-rose-900 text-rose-200 text-xs font-semibold">刪除角色</button>
           <div class="flex gap-2 ml-auto">
-            <button type="button" onclick="closeModal('charModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-            <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">Save Character</button>
+            <button type="button" onclick="closeModal('charModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+            <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存角色</button>
           </div>
         </div>
       </form>
@@ -411,29 +585,29 @@
 
   <!-- Party Info Modal -->
   <div id="partyModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
-      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Party & Calendar Settings</h3>
+    <div class="ice-card rounded-2xl max-w-md w-full border border-sky-300/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">小隊與曆法設定</h3>
       <form onsubmit="savePartyForm(event)" class="space-y-3 text-sm">
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Party / Campaign Name</label>
-          <input id="partyNameInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          <label class="block text-xs text-sky-300 mb-1">小隊 / 戰役名稱</label>
+          <input id="partyNameInput" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Campaign Week</label>
-            <input id="partyWeekInput" type="number" min="1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">目前週數 (Week)</label>
+            <input id="partyWeekInput" type="number" min="1" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Current Season</label>
-            <select id="partySeasonInput" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
-              <option value="Summer">Summer</option>
-              <option value="Winter">Winter</option>
+            <label class="block text-xs text-sky-300 mb-1">當前季節 (Season)</label>
+            <select id="partySeasonInput" class="ice-input w-full rounded-lg px-3 py-2">
+              <option value="Summer">Summer (夏季)</option>
+              <option value="Winter">Winter (冬季)</option>
             </select>
           </div>
         </div>
         <div class="flex justify-end gap-2 pt-3">
-          <button type="button" onclick="closeModal('partyModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save</button>
+          <button type="button" onclick="closeModal('partyModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+          <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存</button>
         </div>
       </form>
     </div>
@@ -441,24 +615,20 @@
 
   <!-- Objective Modal -->
   <div id="objectiveModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
-      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Edit Current Party Objective</h3>
+    <div class="ice-card rounded-2xl max-w-md w-full border border-sky-300/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">編輯當前隊伍目標</h3>
       <form onsubmit="saveObjectiveForm(event)" class="space-y-3 text-sm">
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Objective Headline</label>
-          <input id="objTitleInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          <label class="block text-xs text-sky-300 mb-1">目標標題</label>
+          <input id="objTitleInput" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
         </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Details & Next Steps</label>
-          <textarea id="objDescInput" rows="4" class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
-        </div>
-        <div>
-          <label class="block text-xs text-slate-400 mb-1">Next Unlocked Scenario #s</label>
-          <input id="objNextScenInput" type="text" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          <label class="block text-xs text-sky-300 mb-1">詳細計畫與行動方向</label>
+          <textarea id="objDescInput" rows="4" class="ice-input w-full rounded-lg p-3"></textarea>
         </div>
         <div class="flex justify-end gap-2 pt-3">
-          <button type="button" onclick="closeModal('objectiveModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save</button>
+          <button type="button" onclick="closeModal('objectiveModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+          <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存</button>
         </div>
       </form>
     </div>
@@ -466,67 +636,57 @@
 
   <!-- Last Scenario Modal -->
   <div id="lastScenarioModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
-      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Edit Last Scenario Played</h3>
+    <div class="ice-card rounded-2xl max-w-md w-full border border-sky-300/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">編輯上次遊玩劇本摘要</h3>
       <form onsubmit="saveLastScenarioForm(event)" class="space-y-3 text-sm">
         <div class="grid grid-cols-3 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Scenario #</label>
-            <input id="lastNumInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">劇本編號 #</label>
+            <input id="lastNumInput" type="text" required oninput="autoFillLastScenarioTitle(this.value)" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
           <div class="col-span-2">
-            <label class="block text-xs text-slate-400 mb-1">Title</label>
-            <input id="lastTitleInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">劇本名稱</label>
+            <input id="lastTitleInput" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
         </div>
         <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Outcome</label>
-            <select id="lastResultInput" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
-              <option value="Victory">Victory</option>
-              <option value="Defeat">Defeat</option>
-              <option value="In Progress">In Progress</option>
+            <label class="block text-xs text-sky-300 mb-1">結果</label>
+            <select id="lastResultInput" class="ice-input w-full rounded-lg px-3 py-2">
+              <option value="Victory">Victory (勝利)</option>
+              <option value="Defeat">Defeat (撤退/失敗)</option>
+              <option value="In Progress">In Progress (進行中)</option>
             </select>
           </div>
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Session / Date</label>
-            <input id="lastDateInput" type="text" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">場次 / 日期</label>
+            <input id="lastDateInput" type="text" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
         </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Session Recap / Summary</label>
-          <textarea id="lastSummaryInput" rows="4" class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+          <label class="block text-xs text-sky-300 mb-1">劇情與戰況摘要</label>
+          <textarea id="lastSummaryInput" rows="4" class="ice-input w-full rounded-lg p-3"></textarea>
         </div>
         <div class="flex justify-end gap-2 pt-3">
-          <button type="button" onclick="closeModal('lastScenarioModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save</button>
+          <button type="button" onclick="closeModal('lastScenarioModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+          <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Add Building Modal -->
+  <!-- Add Building Modal (Dropdown from Official 73 Building Cards!) -->
   <div id="buildingModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
-      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Add Outpost Building</h3>
+    <div class="ice-card rounded-2xl max-w-md w-full border border-sky-300/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">新增哨站建築</h3>
       <form onsubmit="saveBuildingForm(event)" class="space-y-3 text-sm">
-        <div class="grid grid-cols-3 gap-3">
-          <div class="col-span-2">
-            <label class="block text-xs text-slate-400 mb-1">Building Name</label>
-            <input id="bldgName" type="text" required placeholder="e.g. Craftsman" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
-          </div>
-          <div>
-            <label class="block text-xs text-slate-400 mb-1">Level</label>
-            <input id="bldgLevel" type="number" min="1" max="9" value="1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
-          </div>
-        </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Building # & Effect</label>
-          <input id="bldgNotes" type="text" placeholder="e.g. #44 • Craft items 1–10" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          <label class="block text-xs text-sky-300 mb-1">選擇建築與等級 (自動帶入效果與卡圖)</label>
+          <select id="bldgSelectDropdown" class="ice-input w-full rounded-lg px-3 py-2"></select>
         </div>
         <div class="flex justify-end gap-2 pt-3">
-          <button type="button" onclick="closeModal('buildingModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Add</button>
+          <button type="button" onclick="closeModal('buildingModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+          <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">新增建築</button>
         </div>
       </form>
     </div>
@@ -534,46 +694,69 @@
 
   <!-- Add/Edit Puzzle Modal -->
   <div id="puzzleModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
-    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
-      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Puzzle Book Entry</h3>
+    <div class="ice-card rounded-2xl max-w-lg w-full border border-sky-300/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">謎題書條目 (Puzzle Book)</h3>
       <form onsubmit="savePuzzleForm(event)" class="space-y-3 text-sm">
         <input type="hidden" id="puzEditId" />
         <div class="grid grid-cols-3 gap-3">
           <div>
-            <label class="block text-xs text-slate-400 mb-1">Page / Code</label>
-            <input id="puzPage" type="text" required placeholder="e.g. Page 2" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">頁碼 (Page #)</label>
+            <input id="puzPage" type="text" required placeholder="e.g. Pages 20–21" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
           <div class="col-span-2">
-            <label class="block text-xs text-slate-400 mb-1">Puzzle Title / Clue</label>
-            <input id="puzTitle" type="text" required placeholder="e.g. Encrypted Runes" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+            <label class="block text-xs text-sky-300 mb-1">狀態 (Status)</label>
+            <select id="puzStatus" class="ice-input w-full rounded-lg px-3 py-2">
+              <option value="Solved">Solved (已解開)</option>
+              <option value="Unsolved">Unsolved (已解鎖待解謎)</option>
+              <option value="Locked">Locked (未解鎖)</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">謎題標題 (繁體中文)</label>
+            <input id="puzTitleZh" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
+          </div>
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">Puzzle Title (EN)</label>
+            <input id="puzTitleEn" type="text" required class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
         </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Status</label>
-          <select id="puzStatus" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
-            <option value="Unsolved">Unsolved (Clues Gathered)</option>
-            <option value="Solved">Solved</option>
-          </select>
+          <label class="block text-xs text-sky-300 mb-1">線索與解鎖條件 (繁體中文)</label>
+          <textarea id="puzClueZh" rows="2" class="ice-input w-full rounded-lg p-2.5"></textarea>
         </div>
         <div>
-          <label class="block text-xs text-slate-400 mb-1">Notes, Clues & Solution</label>
-          <textarea id="puzNotes" rows="3" placeholder="Record symbols, requirements, or reward unlocked..." class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+          <label class="block text-xs text-sky-300 mb-1">Clues & Milestone (EN)</label>
+          <textarea id="puzClueEn" rows="2" class="ice-input w-full rounded-lg p-2.5"></textarea>
         </div>
-        <div class="flex justify-between pt-3">
-          <button type="button" id="puzDeleteBtn" onclick="deleteCurrentPuzzle()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 text-rose-300 text-xs font-semibold">Delete</button>
-          <div class="flex gap-2 ml-auto">
-            <button type="button" onclick="closeModal('puzzleModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
-            <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save Entry</button>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-emerald-300 mb-1">謎底答案 (Solved Answer)</label>
+            <input id="puzAnswer" type="text" placeholder="e.g. Section 42.1" class="ice-input w-full rounded-lg px-3 py-2" />
           </div>
+          <div>
+            <label class="block text-xs text-sky-300 mb-1">獎勵 / 解鎖內容</label>
+            <input id="puzReward" type="text" class="ice-input w-full rounded-lg px-3 py-2" />
+          </div>
+        </div>
+        <div class="flex justify-end gap-2 pt-3">
+          <button type="button" onclick="closeModal('puzzleModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-sky-200 text-xs">取消</button>
+          <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存謎題</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Firebase & Application Logic -->
+  <!-- ==================== FIREBASE & APPLICATION SCRIPT ==================== -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
     import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+
+    const GD = window.FH_GAMEDATA || {
+      mapImage: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/world-map/frosthaven/fh-frosthaven-map.png",
+      classes: [], items: {}, personalQuests: {}, pets: [], buildings: [], events: {}, scenarios: [], puzzles: []
+    };
 
     const firebaseConfig = {
       apiKey: "AIzaSyB_1WpQBwBDeDXxpVBZPW9HRvAfPPrHYI8",
@@ -587,96 +770,240 @@
 
     const app = initializeApp(firebaseConfig);
     const db = getFirestore(app);
-    const campaignRef = doc(db, "frosthaven_campaigns", "main_party");
+    const campaignRef = doc(db, "frosthaven_campaigns", "main_party_v2");
 
-    // Default starter state (used only if database is brand new)
+    // Language state ('zh' or 'en', saved per device)
+    let lang = localStorage.getItem("fh_lang") || "zh";
+    let hideSpoilers = false;
+    let activeStoryScenarioNum = null;
+    let modalTempItems = [];
+
+    const I18N = {
+      zh: {
+        edit: "編輯",
+        nav_overview: "總覽",
+        nav_characters: "角色名冊",
+        nav_map: "劇本與地圖",
+        nav_outpost: "城市與資源",
+        nav_stables: "獸欄",
+        nav_puzzles: "謎題書",
+        current_obj_label: "當前隊伍目標",
+        edit_obj_btn: "編輯目標",
+        next_unlocked_lbl: "已解鎖可進行劇本：",
+        last_scen_label: "上次遊玩劇本摘要",
+        edit_summary_btn: "編輯摘要",
+        session_date_lbl: "場次 / 日期：",
+        view_on_map_btn: "前往劇本地圖 →",
+        event_vote_badge: "即時事件與匿名投票",
+        event_vote_title: "道路 / 哨站 / 船隻事件決策",
+        load_event_btn: "載入事件",
+        event_placeholder: "請在上方選擇事件類型並輸入編號（例如 01），系統將自動顯示事件卡面供所有玩家閱讀與投票。",
+        cast_vote_heading: "匿名投票箱",
+        cast_vote_hint: "在點擊「公開投票與結果」前，所有玩家的選擇皆為保密狀態。",
+        voter_name_lbl: "你的玩家名稱",
+        votes_cast_lbl: "目前已投票人數：",
+        reveal_vote_btn: "公開投票與結果",
+        reset_vote_btn: "重置",
+        event_outcome_lbl: "選項結果 (卡背)",
+        outcome_locked_hint: "投票結束並點擊「公開投票與結果」後顯示卡背效果。",
+        outpost_snapshot_title: "冰港資源速覽",
+        manage_res_btn: "管理全部資源與建築 →",
+        active_party_title: "現役傭兵小隊",
+        full_roster_btn: "查看完整角色卡 →",
+        scratchpad_title: "冒險日誌與備忘錄",
+        save_notes_btn: "儲存筆記",
+        roster_heading: "傭兵角色名冊",
+        roster_sub: "支援輸入道具編號與個人任務編號自動帶入名稱與卡圖，並內建全系列職業圖示。",
+        add_char_btn: "+ 新增角色",
+        map_heading: "冰港世界地圖與劇本編年史",
+        map_sub: "已載入全部 138 個劇本 (#0–#137) 與您的最新通關進度。點擊地圖標記可閱讀/編輯故事或更新狀態。",
+        add_scen_btn: "+ 新增 / 編輯劇本",
+        status_cleared: "已通關 (Cleared)",
+        status_unlocked: "已解鎖 (Unlocked)",
+        status_blocked: "路線鎖定 (Blocked)",
+        status_locked: "未解鎖 (Locked)",
+        scen_dir_title: "劇本總覽目錄 (#0 – #137)",
+        outpost_heading: "冰港哨站與資源庫存",
+        outpost_sub: "點擊 + / - 即時同步所有隊友畫面上的城市資源與草藥。",
+        core_res_title: "基礎建材與哨站指標",
+        herbs_title: "煉金草藥庫存",
+        buildings_title: "已建造與升級建築",
+        add_bldg_btn: "+ 新增建築",
+        stables_heading: "獸欄 (Stables) — 已捕獲怪物與能力",
+        stables_sub: "每場劇本可消耗已捕獲寵物發動一次全隊增益效果。點擊按鈕可隨時切換捕獲狀態。",
+        puzzle_heading: "謎題書進度與解答 (Puzzle Book)",
+        puzzle_sub: "已載入第 1–19 頁進度與解答；後續頁面可隨進度一鍵解鎖並記錄答案。",
+        add_puzzle_btn: "+ 新增謎題頁"
+      },
+      en: {
+        edit: "Edit",
+        nav_overview: "Overview",
+        nav_characters: "Characters",
+        nav_map: "Scenario Map",
+        nav_outpost: "City & Resources",
+        nav_stables: "Stables",
+        nav_puzzles: "Puzzle Book",
+        current_obj_label: "Current Party Objective",
+        edit_obj_btn: "Edit Objective",
+        next_unlocked_lbl: "Available Unlocked Scenarios: ",
+        last_scen_label: "Last Scenario Played",
+        edit_summary_btn: "Edit Summary",
+        session_date_lbl: "Session / Date: ",
+        view_on_map_btn: "View on Map →",
+        event_vote_badge: "Live Event & Secret Ballot",
+        event_vote_title: "Road / Outpost / Boat Event Voting",
+        load_event_btn: "Load Event",
+        event_placeholder: "Select an event deck and enter its number (e.g. 01) above to display the card for everyone to read and vote.",
+        cast_vote_heading: "Anonymous Ballot Box",
+        cast_vote_hint: "Choices remain hidden until 'Reveal Votes & Outcome' is clicked.",
+        voter_name_lbl: "Your Player Name",
+        votes_cast_lbl: "Ballots Cast: ",
+        reveal_vote_btn: "Reveal Votes & Outcome",
+        reset_vote_btn: "Reset",
+        event_outcome_lbl: "Option Outcome (Card Back)",
+        outcome_locked_hint: "Hidden until voting finishes and 'Reveal Votes & Outcome' is clicked.",
+        outpost_snapshot_title: "Outpost Resource Snapshot",
+        manage_res_btn: "Manage All Resources & Buildings →",
+        active_party_title: "Active Mercenaries",
+        full_roster_btn: "Full Character Sheets →",
+        scratchpad_title: "Campaign Scratchpad & Log",
+        save_notes_btn: "Save Notes",
+        roster_heading: "Mercenary Roster",
+        roster_sub: "Type item numbers or personal quest numbers to auto-fill details, card images, and slot icons.",
+        add_char_btn: "+ Add Character",
+        map_heading: "Frosthaven World Map & Scenario Chronicles",
+        map_sub: "All 138 scenarios (#0–#137) synced with your progress. Click any pin to read/add story or update status.",
+        add_scen_btn: "+ Add / Edit Scenario",
+        status_cleared: "Cleared",
+        status_unlocked: "Unlocked",
+        status_blocked: "Blocked",
+        status_locked: "Locked",
+        scen_dir_title: "Scenario Directory (#0 – #137)",
+        outpost_heading: "Frosthaven Outpost & Supply",
+        outpost_sub: "Use + and - buttons to update shared city resources and herbs in real time.",
+        core_res_title: "Outpost Materials & Metrics",
+        herbs_title: "Alchemy Herb Supply",
+        buildings_title: "Built & Upgraded Structures",
+        add_bldg_btn: "+ Add Building",
+        stables_heading: "Stables — Captured Monsters & Abilities",
+        stables_sub: "Consume a captured pet once per scenario for a party-wide buff. Click to toggle capture status.",
+        puzzle_heading: "Puzzle Book Progress & Solutions",
+        puzzle_sub: "Pages 1–19 pre-loaded as Solved; unlock and record later pages as your party progresses.",
+        add_puzzle_btn: "+ Add Puzzle Page"
+      }
+    };
+
+    const RES_LABELS = {
+      Lumber: { zh: "木材 (Lumber)", en: "Lumber" },
+      Metal: { zh: "金屬 (Metal)", en: "Metal" },
+      Hide: { zh: "獸皮 (Hide)", en: "Hide" },
+      Morale: { zh: "士氣 (Morale)", en: "Morale" },
+      Defense: { zh: "防禦 (Defense)", en: "Defense" },
+      Inspiration: { zh: "靈感 (Inspiration)", en: "Inspiration" },
+      Prosperity: { zh: "繁榮度 (Prosperity)", en: "Prosperity" }
+    };
+
+    const HERB_LABELS = {
+      Arrowvine: { zh: "箭藤 (Arrowvine)", en: "Arrowvine" },
+      Axenut: { zh: "斧堅果 (Axenut)", en: "Axenut" },
+      Corpsecap: { zh: "屍帽菇 (Corpsecap)", en: "Corpsecap" },
+      Flamefruit: { zh: "焰果 (Flamefruit)", en: "Flamefruit" },
+      Rockroot: { zh: "岩根 (Rockroot)", en: "Rockroot" },
+      Snowthistle: { zh: "雪薊 (Snowthistle)", en: "Snowthistle" }
+    };
+
+    // Custom Crisp SVG Icons for Character Classes & Equipment Slots
+    function getClassSvg(classId) {
+      const icons = {
+        bannerspear: `<path d="M6 3v18M6 4l11 3-11 4" stroke="currentColor" stroke-width="2" fill="none"/>`,
+        blinkblade: `<path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" fill="none"/>`,
+        boneshaper: `<circle cx="12" cy="9" r="5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M9 14v4h6v-4M10 9h.01M14 9h.01" stroke="currentColor" stroke-width="2"/>`,
+        deathwalker: `<path d="M12 3c-4 4-6 7-6 11a6 6 0 0012 0c0-4-2-7-6-11z" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="12" cy="14" r="2" fill="currentColor"/>`,
+        drifter: `<circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="1.5"/>`,
+        geminate: `<path d="M8 4a4 4 0 100 8 4 4 0 000-8zm8 8a4 4 0 100 8 4 4 0 000-8z" stroke="currentColor" stroke-width="1.8" fill="none"/>`,
+        frozenfist: `<path d="M7 11V7a2 2 0 014 0v3m0-2a2 2 0 014 0v3m0-1a2 2 0 013 2v4a5 5 0 01-5 5H9a4 4 0 01-4-4v-3a2 2 0 012-2z" stroke="currentColor" stroke-width="1.7" fill="none"/>`,
+        snowdancer: `<path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="1.7"/>`,
+        pyroclast: `<path d="M12 2c2 4 6 6 6 11a6 6 0 01-12 0c0-3 2-5 3-7 0 2 1 3 3 3-1-3 0-5 0-7z" stroke="currentColor" stroke-width="1.8" fill="none"/>`,
+        trapper: `<path d="M4 15l4-6 4 6 4-6 4 6M3 18h18" stroke="currentColor" stroke-width="1.8" fill="none"/>`
+      };
+      const inner = icons[classId] || `<polygon points="12,2 21,8 18,20 6,20 3,8" stroke="currentColor" stroke-width="1.8" fill="none"/><circle cx="12" cy="12" r="3" fill="currentColor"/>`;
+      return `<svg viewBox="0 0 24 24" class="w-5 h-5 text-cyan-300 shrink-0">${inner}</svg>`;
+    }
+
+    function getSlotSvg(slot) {
+      const s = (slot || "").toLowerCase();
+      if (s === "head") return `<svg viewBox="0 0 24 24" class="w-4 h-4 text-sky-300 shrink-0"><path d="M5 13a7 7 0 0114 0v4H5v-4zm7-7v4" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`;
+      if (s === "body") return `<svg viewBox="0 0 24 24" class="w-4 h-4 text-indigo-300 shrink-0"><path d="M6 4l4 2h4l4-2 2 5-3 2v9H7v-9L4 9l2-5z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`;
+      if (s === "legs") return `<svg viewBox="0 0 24 24" class="w-4 h-4 text-teal-300 shrink-0"><path d="M7 4h4v11l3 3v2H7V4zm6 0h4v9l2 2v3h-4" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`;
+      if (s === "onehand" || s === "twohand") return `<svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-300 shrink-0"><path d="M18 3l3 3-11 11-4 1 1-4L18 3zM5 19l2 2" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`;
+      return `<svg viewBox="0 0 24 24" class="w-4 h-4 text-emerald-300 shrink-0"><path d="M9 3h6v3l3 4v9a2 2 0 01-2 2H8a2 2 0 01-2-2v-9l3-4V3z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`;
+    }
+
+    // Default initial state populated directly from gamedata.js
     const defaultState = {
-      partyName: "Frosthaven Vanguard",
-      week: 1,
-      season: "Summer",
-      objectiveTitle: "Fortify Frosthaven & Investigate the Algox",
-      objectiveDesc: "Gather Lumber, Metal, and Hide to repair the outpost walls and explore the northern foothills.",
-      nextScenarios: "#1",
+      partyName: "Frosthaven 冰港先鋒隊",
+      week: 28,
+      season: "Winter",
+      objectiveTitle: "推進主線封印與冰港防禦建設",
+      objectiveDesc: "完成已解鎖劇本並解開謎題書最後篇章，強化哨站建築等級。",
       lastScenario: {
-        num: "0",
-        title: "Howling in the Snow",
+        num: "130",
+        title: "And Then, a Stream / 隨後，一道溪流",
         result: "Victory",
-        date: "Session 1",
-        summary: "Arrived at Frosthaven amidst an Algox ambush. Defended the outer gate and met Commander Satha."
+        date: "Latest Session",
+        summary: "順利完成劇本並獲得戰利品與哨站資源。"
       },
       notes: "",
+      activeEvent: {
+        code: "FH-WRE-01",
+        frontUrl: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-01-f.png",
+        backUrl: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/events/frosthaven/road/fh-wre-01-b.png",
+        revealed: false,
+        votes: {} // { playerName: "A" | "B" }
+      },
       resources: {
-        Lumber: 4,
-        Metal: 4,
-        Hide: 4,
-        Morale: 0,
-        Defense: 0,
-        Inspiration: 0,
-        Prosperity: 1
+        Lumber: 6,
+        Metal: 6,
+        Hide: 6,
+        Morale: 4,
+        Defense: 4,
+        Inspiration: 2,
+        Prosperity: 4
       },
       herbs: {
-        Arrowvine: 0,
-        Axenut: 0,
-        Corpsecap: 0,
-        Flamefruit: 0,
-        Rockroot: 0,
-        Snowthistle: 0
+        Arrowvine: 2,
+        Axenut: 2,
+        Corpsecap: 2,
+        Flamefruit: 2,
+        Rockroot: 2,
+        Snowthistle: 2
       },
       buildings: [
-        { id: "b1", name: "Barracks", level: 1, notes: "#98 • Recruit soldiers" },
-        { id: "b2", name: "Craftsman", level: 1, notes: "#44 • Craft basic gear" },
-        { id: "b3", name: "Alchemist", level: 1, notes: "#37 • Brew potions" },
-        { id: "b4", name: "Workshop", level: 1, notes: "#74 • Build sled, boat, climbing gear" }
+        { num: "34", level: 3, en: "Craftsman", zh: "工匠坊", effEn: "Craft items from the Craftsman item supply.", effZh: "打造工匠坊裝備。", front: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/outpost-building-cards/frosthaven/fh-34-craftsman-level-3.png" },
+        { num: "35", level: 2, en: "Alchemist", zh: "煉金術士", effEn: "Brew 2-herb and 3-herb potions.", effZh: "調配 2 草藥與 3 草藥藥水。", front: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/outpost-building-cards/frosthaven/fh-35-alchemist-level-2.png" },
+        { num: "88", level: 2, en: "Stables", zh: "獸欄", effEn: "House captured pets and bring pets into scenarios.", effZh: "飼養捕獲的寵物並攜帶進入劇本。", front: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/outpost-building-cards/frosthaven/fh-88-stables-level-2.png" },
+        { num: "98", level: 2, en: "Barracks", zh: "兵營", effEn: "Recruit Town Guard soldiers to defend Frosthaven.", effZh: "招募城鎮衛兵以抵禦哨站襲擊。", front: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/outpost-building-cards/frosthaven/fh-98-barracks-level-2.png" }
       ],
       characters: [
         {
           id: "c1",
           name: "Mercenary 1",
-          player: "Player 1",
-          charClass: "Drifter",
-          level: 1,
-          xp: 0,
-          gold: 30,
-          perks: "0 perks • 0/3 ✓",
-          items: "Starting gear",
-          pqTitle: "Click Edit to enter Personal Quest",
-          pqProgress: "0 / 1",
+          player: "Jorge",
+          classId: "blinkblade",
+          level: 4,
+          xp: 165,
+          gold: 45,
+          perks: "4 perks • 2/3 ✓",
+          itemNums: ["001", "005", "083"],
+          pqNum: "01",
+          pqTitle: "PQ-01: 植物研究 / The Study Of Plants",
+          pqProgress: "4 / 5",
           retired: false
         }
       ],
-      scenarios: [
-        {
-          id: "s0",
-          num: "0",
-          title: "Howling in the Snow",
-          status: "cleared",
-          x: 24,
-          y: 76,
-          linksFrom: [],
-          rewards: "Unlock Scenario #1",
-          story: "The bitter northern wind howls across the snowfields as Frosthaven comes into view. Before your party can even catch its breath, horns blare from the wooden palisade—Algox raiders are attacking the gates!\n\nAfter driving back the raiders, Commander Satha thanks your mercenary company and asks you to help rebuild the struggling outpost."
-        },
-        {
-          id: "s1",
-          num: "1",
-          title: "A Town in Flames",
-          status: "unlocked",
-          x: 42,
-          y: 56,
-          linksFrom: ["0"],
-          rewards: "2 Prosperity, Unlock #2 & #3",
-          story: "Smoke rises from the nearby settlement as another wave of Algox approaches. Click 'Edit Scenario Details' once cleared to record your party's story!"
-        }
-      ],
-      puzzles: [
-        {
-          id: "p1",
-          page: "Page 1",
-          title: "The Frosthaven Cipher",
-          status: "Unsolved",
-          notes: "Unlocked when instructed by scenario rewards or outpost events."
-        }
-      ]
+      scenarios: structuredClone(GD.scenarios),
+      pets: structuredClone(GD.pets),
+      puzzles: structuredClone(GD.puzzles)
     };
 
     let state = structuredClone(defaultState);
@@ -696,50 +1023,80 @@
     }
 
     async function persistState() {
-      setSyncBadge("Saving...", "text-amber-400");
+      setSyncBadge(lang === "zh" ? "同步儲存中..." : "Saving...", "text-amber-300");
       try {
         await setDoc(campaignRef, state);
-        setSyncBadge("Live Synced", "text-emerald-400");
+        setSyncBadge(lang === "zh" ? "雲端已即時同步" : "Live Synced", "text-emerald-300");
       } catch (err) {
         console.error(err);
-        setSyncBadge("Sync Error (Check Rules)", "text-rose-400");
+        setSyncBadge(lang === "zh" ? "同步失敗 (請檢查 Firebase 規則)" : "Sync Error", "text-rose-400");
       }
     }
 
-    // Listen to live Firestore updates
     onSnapshot(campaignRef, (snap) => {
       if (snap.exists()) {
-        state = { ...structuredClone(defaultState), ...snap.data() };
+        const remote = snap.data();
+        state = {
+          ...structuredClone(defaultState),
+          ...remote,
+          scenarios: (remote.scenarios && remote.scenarios.length) ? remote.scenarios : structuredClone(GD.scenarios),
+          pets: (remote.pets && remote.pets.length) ? remote.pets : structuredClone(GD.pets),
+          puzzles: (remote.puzzles && remote.puzzles.length) ? remote.puzzles : structuredClone(GD.puzzles)
+        };
         renderAll();
-        setSyncBadge("Live Synced", "text-emerald-400");
+        setSyncBadge(lang === "zh" ? "雲端已即時同步" : "Live Synced", "text-emerald-300");
       } else {
         persistState();
         renderAll();
       }
     }, (error) => {
       console.error(error);
-      setSyncBadge("Connection Error", "text-rose-400");
+      setSyncBadge("Offline / Local Preview", "text-amber-300");
       renderAll();
     });
 
+    // ==================== LANGUAGE SWITCHER ====================
+    function applyUiLanguage() {
+      document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
+      document.getElementById("langToggleLabel").textContent = lang === "zh" ? "繁中 → EN" : "EN → 繁中";
+      const dict = I18N[lang] || I18N.zh;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    window.toggleLanguage = () => {
+      lang = lang === "zh" ? "en" : "zh";
+      localStorage.setItem("fh_lang", lang);
+      renderAll();
+    };
+
     // ==================== RENDER FUNCTIONS ====================
     function renderAll() {
+      applyUiLanguage();
+
       // Header
       document.getElementById("partyNameDisplay").textContent = state.partyName;
       const badge = document.getElementById("seasonBadge");
-      badge.textContent = `Week ${state.week} • ${state.season}`;
+      const seasonText = lang === "zh"
+        ? `第 ${state.week} 週 • ${state.season === "Winter" ? "冬季 (Winter)" : "夏季 (Summer)"}`
+        : `Week ${state.week} • ${state.season}`;
+      badge.textContent = seasonText;
       badge.className = state.season === "Winter"
-        ? "px-2 py-0.5 rounded-full bg-indigo-500/25 text-indigo-300 font-medium"
-        : "px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-medium";
+        ? "px-2.5 py-0.5 rounded-full bg-sky-400/20 border border-sky-300/40 text-sky-100 font-medium"
+        : "px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-100 font-medium";
 
-      // Overview Objective & Last Scenario
+      // Overview Objective & Unlocked Scenarios auto-list
       document.getElementById("objectiveTitle").textContent = state.objectiveTitle;
       document.getElementById("objectiveDesc").textContent = state.objectiveDesc;
-      document.getElementById("nextScenariosDisplay").textContent = state.nextScenarios || "None";
+      const unlockedNums = (state.scenarios || []).filter(s => s.status === "unlocked").map(s => `#${s.num}`);
+      document.getElementById("nextScenariosDisplay").textContent = unlockedNums.length ? unlockedNums.join(", ") : (lang === "zh" ? "無" : "None");
 
+      // Last Scenario
       const ls = state.lastScenario || {};
       document.getElementById("lastScenarioNum").textContent = `#${ls.num || "?"}`;
-      document.getElementById("lastScenarioTitle").textContent = ls.title || "Untitled";
+      document.getElementById("lastScenarioTitle").textContent = ls.title || "";
       document.getElementById("lastScenarioResult").textContent = ls.result || "Victory";
       document.getElementById("lastScenarioSummary").textContent = ls.summary || "";
       document.getElementById("lastScenarioDate").textContent = ls.date || "";
@@ -748,41 +1105,104 @@
         document.getElementById("campaignNotesInput").value = state.notes || "";
       }
 
+      renderEventVoting();
       renderResources();
       renderCharacters();
       renderScenarios();
+      renderStables();
       renderPuzzles();
+    }
+
+    function renderEventVoting() {
+      const ev = state.activeEvent || {};
+      const headerEl = document.getElementById("activeEventHeader");
+      const frontBox = document.getElementById("eventFrontContainer");
+      const backBox = document.getElementById("eventBackContainer");
+      const zoomF = document.getElementById("zoomFrontEventBtn");
+      const zoomB = document.getElementById("zoomBackEventBtn");
+
+      if (ev.code && ev.frontUrl) {
+        const meta = GD.events[ev.code] || {};
+        const typeLabel = lang === "zh" ? (meta.typeZh || ev.code) : (meta.typeEn || ev.code);
+        headerEl.textContent = `${ev.code} • ${typeLabel}`;
+        frontBox.innerHTML = `<img src="${esc(ev.frontUrl)}" onclick="openImageLightbox('${esc(ev.frontUrl)}')" alt="${esc(ev.code)}" class="w-full h-auto object-contain cursor-zoom-in hover:opacity-95 transition" />`;
+        zoomF.classList.remove("hidden");
+      } else {
+        headerEl.textContent = lang === "zh" ? "未載入事件" : "No Event Loaded";
+        zoomF.classList.add("hidden");
+      }
+
+      const votes = ev.votes || {};
+      const voters = Object.keys(votes);
+      document.getElementById("voteCountBadge").textContent = lang === "zh" ? `${voters.length} 票` : `${voters.length} votes`;
+
+      const summaryBox = document.getElementById("voteSummaryBox");
+      if (!voters.length) {
+        summaryBox.innerHTML = `<p class="text-sky-300/60 italic">${lang === "zh" ? "尚未有人投票" : "No votes cast yet"}</p>`;
+      } else if (!ev.revealed) {
+        summaryBox.innerHTML = voters.map(v => `
+          <div class="flex items-center justify-between bg-slate-900/80 px-2.5 py-1 rounded border border-sky-400/15">
+            <span>${esc(v)}</span>
+            <span class="text-cyan-300 font-semibold">${lang === "zh" ? "✓ 已投票 (保密)" : "✓ Voted (Hidden)"}</span>
+          </div>
+        `).join("");
+      } else {
+        const countA = voters.filter(v => votes[v] === "A").length;
+        const countB = voters.filter(v => votes[v] === "B").length;
+        summaryBox.innerHTML = `
+          <div class="grid grid-cols-2 gap-2 mb-2 text-center font-bold">
+            <div class="p-1.5 rounded bg-sky-500/25 border border-sky-400/40 text-sky-100">Option A: ${countA}</div>
+            <div class="p-1.5 rounded bg-cyan-500/25 border border-cyan-400/40 text-cyan-100">Option B: ${countB}</div>
+          </div>
+          ${voters.map(v => `
+            <div class="flex items-center justify-between bg-slate-900/80 px-2.5 py-1 rounded border border-sky-400/15">
+              <span>${esc(v)}</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold">Option ${esc(votes[v])}</span>
+            </div>
+          `).join("")}
+        `;
+      }
+
+      if (ev.revealed && ev.backUrl) {
+        backBox.innerHTML = `<img src="${esc(ev.backUrl)}" onclick="openImageLightbox('${esc(ev.backUrl)}')" alt="Outcome" class="w-full h-auto object-contain cursor-zoom-in hover:opacity-95 transition" />`;
+        zoomB.classList.remove("hidden");
+      } else {
+        zoomB.classList.add("hidden");
+        backBox.innerHTML = `
+          <div class="text-center p-4 space-y-1">
+            <div class="text-2xl">🔒</div>
+            <p class="text-xs text-sky-300/70">${I18N[lang].outcome_locked_hint}</p>
+          </div>
+        `;
+      }
     }
 
     function renderResources() {
       const resKeys = Object.keys(state.resources || {});
-      const overviewGrid = document.getElementById("overviewResourcesGrid");
-      const fullGrid = document.getElementById("fullResourcesGrid");
-
-      overviewGrid.innerHTML = resKeys.map(k => `
-        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 text-center">
-          <div class="text-[11px] uppercase tracking-wider text-slate-400">${esc(k)}</div>
-          <div class="text-xl font-bold text-sky-200 mt-0.5">${state.resources[k]}</div>
+      document.getElementById("overviewResourcesGrid").innerHTML = resKeys.map(k => `
+        <div class="ice-subcard rounded-xl p-3 text-center">
+          <div class="text-[11px] font-medium text-sky-300">${esc(RES_LABELS[k]?.[lang] || k)}</div>
+          <div class="text-2xl font-bold text-white mt-0.5">${state.resources[k]}</div>
         </div>
       `).join("");
 
-      fullGrid.innerHTML = resKeys.map(k => `
-        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex items-center justify-between">
+      document.getElementById("fullResourcesGrid").innerHTML = resKeys.map(k => `
+        <div class="ice-subcard rounded-xl p-4 flex items-center justify-between">
           <div>
-            <div class="text-xs uppercase tracking-wider text-slate-400">${esc(k)}</div>
+            <div class="text-xs font-medium text-sky-300">${esc(RES_LABELS[k]?.[lang] || k)}</div>
             <div class="text-2xl font-bold text-white mt-0.5">${state.resources[k]}</div>
           </div>
           <div class="flex items-center gap-1.5">
-            <button onclick="adjustResource('resources', '${esc(k)}', -1)" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold">-</button>
-            <button onclick="adjustResource('resources', '${esc(k)}', 1)" class="w-8 h-8 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-bold">+</button>
+            <button onclick="adjustResource('resources', '${esc(k)}', -1)" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-100 font-bold">-</button>
+            <button onclick="adjustResource('resources', '${esc(k)}', 1)" class="w-8 h-8 rounded-lg ice-btn-primary font-bold">+</button>
           </div>
         </div>
       `).join("");
 
       const herbKeys = Object.keys(state.herbs || {});
       document.getElementById("herbsGrid").innerHTML = herbKeys.map(h => `
-        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 text-center">
-          <div class="text-xs text-emerald-300 font-medium">${esc(h)}</div>
+        <div class="ice-subcard rounded-xl p-3 text-center">
+          <div class="text-xs text-emerald-300 font-medium">${esc(HERB_LABELS[h]?.[lang] || h)}</div>
           <div class="text-xl font-bold text-white my-1">${state.herbs[h]}</div>
           <div class="flex justify-center gap-1.5">
             <button onclick="adjustResource('herbs', '${esc(h)}', -1)" class="w-7 h-7 rounded bg-slate-800 hover:bg-slate-700 text-xs font-bold">-</button>
@@ -792,135 +1212,222 @@
       `).join("");
 
       const bldgs = state.buildings || [];
-      document.getElementById("buildingsList").innerHTML = bldgs.map((b, idx) => `
-        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5 flex items-center justify-between gap-2">
-          <div>
-            <div class="flex items-center gap-2">
-              <span class="font-semibold text-white text-sm">${esc(b.name)}</span>
-              <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 text-xs font-bold">Lvl ${b.level}</span>
+      document.getElementById("buildingsList").innerHTML = bldgs.map((b, idx) => {
+        const bTitle = lang === "zh" ? `${b.zh} (${b.en})` : `${b.en} (${b.zh})`;
+        const bEff = lang === "zh" ? (b.effZh || b.effEn || "") : (b.effEn || "");
+        return `
+          <div class="ice-subcard rounded-xl p-3.5 flex flex-col justify-between gap-2">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-sky-400/20 text-sky-200 text-xs font-bold">#${esc(b.num)}</span>
+                  <span class="font-semibold text-white text-sm">${esc(bTitle)}</span>
+                </div>
+                <div class="mt-1 flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-200 text-xs font-bold">Lvl ${b.level}</span>
+                  ${b.front ? `<button onclick="openImageLightbox('${esc(b.front)}')" class="text-xs text-cyan-300 hover:underline">查看建築卡 🃏</button>` : ""}
+                </div>
+              </div>
+              <button onclick="removeBuilding(${idx})" class="px-2 py-1 rounded bg-slate-800 hover:bg-rose-900/70 text-slate-400 hover:text-rose-200 text-xs">✕</button>
             </div>
-            <div class="text-xs text-slate-400 mt-1">${esc(b.notes)}</div>
+            <p class="text-xs text-sky-200/80">${esc(bEff)}</p>
           </div>
-          <div class="flex items-center gap-1">
-            <button onclick="upgradeBuilding(${idx}, 1)" title="Upgrade Level" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs">+Lvl</button>
-            <button onclick="removeBuilding(${idx})" title="Remove" class="px-2 py-1 rounded bg-slate-800 hover:bg-rose-900/70 text-slate-400 hover:text-rose-200 text-xs">✕</button>
-          </div>
-        </div>
-      `).join("");
+        `;
+      }).join("");
     }
 
     function renderCharacters() {
       const chars = state.characters || [];
       const active = chars.filter(c => !c.retired);
 
-      document.getElementById("overviewCharsGrid").innerHTML = active.length ? active.map(c => `
-        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between gap-2">
-          <div class="flex items-center justify-between">
-            <div>
-              <span class="font-bold text-white text-base">${esc(c.name)}</span>
-              <span class="text-xs text-sky-300 ml-2">${esc(c.charClass)} • Lvl ${c.level}</span>
-            </div>
-            <span class="text-xs text-slate-400">Player: ${esc(c.player)}</span>
-          </div>
-          <div class="text-xs text-slate-300">
-            <span class="text-amber-300">PQ:</span> ${esc(c.pqTitle)} <span class="text-slate-400">(${esc(c.pqProgress)})</span>
-          </div>
-        </div>
-      `).join("") : `<p class="text-xs text-slate-400">No active characters yet.</p>`;
-
-      document.getElementById("charactersList").innerHTML = chars.map(c => `
-        <div class="glass-card rounded-2xl p-5 space-y-3 ${c.retired ? 'opacity-60' : ''}">
-          <div class="flex items-start justify-between gap-2">
-            <div>
+      document.getElementById("overviewCharsGrid").innerHTML = active.length ? active.map(c => {
+        const clsObj = GD.classes.find(x => x.id === c.classId) || { en: c.classId, zh: c.classId };
+        const clsName = lang === "zh" ? `${clsObj.zh} (${clsObj.en})` : `${clsObj.en} (${clsObj.zh})`;
+        return `
+          <div class="ice-subcard rounded-xl p-4 flex flex-col justify-between gap-2">
+            <div class="flex items-center justify-between">
               <div class="flex items-center gap-2">
-                <h3 class="font-fantasy text-xl font-bold text-white">${esc(c.name)}</h3>
-                <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 text-xs font-semibold">Lvl ${c.level} ${esc(c.charClass)}</span>
-                ${c.retired ? '<span class="px-2 py-0.5 rounded bg-slate-700 text-slate-300 text-xs">Retired</span>' : ''}
+                ${getClassSvg(c.classId)}
+                <span class="font-bold text-white text-base">${esc(c.name)}</span>
+                <span class="text-xs text-cyan-300">${esc(clsName)} • Lvl ${c.level}</span>
               </div>
-              <p class="text-xs text-slate-400 mt-0.5">Controlled by <strong class="text-slate-200">${esc(c.player)}</strong></p>
+              <span class="text-xs text-sky-300/80">${esc(c.player)}</span>
             </div>
-            <button onclick="openCharModal('${esc(c.id)}')" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs font-medium">Edit</button>
-          </div>
-
-          <div class="grid grid-cols-3 gap-2 text-center bg-slate-950/60 p-2.5 rounded-xl border border-slate-800/80 text-xs">
-            <div><span class="text-slate-400 block">XP</span><strong class="text-white text-sm">${c.xp}</strong></div>
-            <div><span class="text-slate-400 block">Gold</span><strong class="text-amber-300 text-sm">${c.gold}</strong></div>
-            <div><span class="text-slate-400 block">Perks</span><strong class="text-sky-200 text-sm">${esc(c.perks)}</strong></div>
-          </div>
-
-          <div class="text-xs space-y-2">
-            <div class="bg-slate-900/70 p-3 rounded-xl border border-slate-800">
-              <span class="text-slate-400 font-semibold uppercase tracking-wider text-[10px] block mb-1">Equipped & Bag Items</span>
-              <p class="text-slate-200 whitespace-pre-line">${esc(c.items || "None")}</p>
+            <div class="text-xs text-sky-100/90">
+              <span class="text-amber-300 font-semibold">PQ:</span> ${esc(c.pqTitle)} <span class="text-sky-300">(${esc(c.pqProgress)})</span>
             </div>
-            <div class="bg-slate-900/70 p-3 rounded-xl border border-slate-800 flex items-center justify-between gap-2">
-              <div>
-                <span class="text-amber-400 font-semibold uppercase tracking-wider text-[10px] block">Personal Quest</span>
-                <span class="text-slate-200 font-medium">${esc(c.pqTitle || "None")}</span>
+          </div>
+        `;
+      }).join("") : `<p class="text-xs text-sky-300/70">No active characters yet.</p>`;
+
+      document.getElementById("charactersList").innerHTML = chars.map(c => {
+        const clsObj = GD.classes.find(x => x.id === c.classId) || { en: c.classId, zh: c.classId, mat: "", perks: "" };
+        const clsName = lang === "zh" ? `${clsObj.zh} (${clsObj.en})` : `${clsObj.en} (${clsObj.zh})`;
+        const itemNums = c.itemNums || [];
+        const itemsHtml = itemNums.length ? itemNums.map(num => {
+          const it = GD.items[String(num).toLowerCase()];
+          if (!it) return `<span class="px-2 py-1 rounded bg-slate-800 text-xs text-sky-200">#${esc(num)}</span>`;
+          const itLabel = lang === "zh" ? `#${it.num} ${it.zh}` : `#${it.num} ${it.en}`;
+          return `
+            <button type="button" onclick="openImageLightbox('${esc(it.front)}')" title="點擊預覽道具卡圖" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-900/60 hover:bg-sky-800 border border-sky-400/30 text-xs text-sky-100 transition">
+              ${getSlotSvg(it.slot)}
+              <span>${esc(itLabel)}</span>
+            </button>
+          `;
+        }).join("") : `<span class="text-sky-300/60">${lang === "zh" ? "尚未裝備道具" : "No items equipped"}</span>`;
+
+        return `
+          <div class="ice-card rounded-2xl p-5 space-y-3.5 ${c.retired ? 'opacity-65' : ''}">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-sky-400/15 border border-sky-300/35 flex items-center justify-center mt-0.5">
+                  ${getClassSvg(c.classId)}
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="font-fantasy text-xl font-bold text-white">${esc(c.name)}</h3>
+                    <span class="px-2.5 py-0.5 rounded bg-sky-400/20 text-cyan-200 text-xs font-semibold">Lvl ${c.level} ${esc(clsName)}</span>
+                    ${c.retired ? '<span class="px-2 py-0.5 rounded bg-slate-700 text-slate-300 text-xs">Retired</span>' : ''}
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3 text-xs text-sky-200/80 mt-1">
+                    <span>Player: <strong class="text-white">${esc(c.player)}</strong></span>
+                    ${clsObj.mat ? `<button onclick="openImageLightbox('${esc(clsObj.mat)}')" class="text-cyan-300 hover:underline">角色面板 🪪</button>` : ""}
+                    ${clsObj.perks ? `<button onclick="openImageLightbox('${esc(clsObj.perks)}')" class="text-cyan-300 hover:underline">專精表 ✓</button>` : ""}
+                  </div>
+                </div>
               </div>
-              <span class="px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-300 font-bold shrink-0">${esc(c.pqProgress || "0%")}</span>
+              <button onclick="openCharModal('${esc(c.id)}')" class="px-3 py-1 rounded-lg bg-sky-900/70 hover:bg-sky-800 border border-sky-400/30 text-sky-200 text-xs font-medium">${I18N[lang].edit}</button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 text-center ice-subcard p-2.5 rounded-xl text-xs">
+              <div><span class="text-sky-300/70 block">XP</span><strong class="text-white text-sm">${c.xp}</strong></div>
+              <div><span class="text-sky-300/70 block">Gold</span><strong class="text-amber-300 text-sm">${c.gold}</strong></div>
+              <div><span class="text-sky-300/70 block">Perks</span><strong class="text-cyan-200 text-sm">${esc(c.perks)}</strong></div>
+            </div>
+
+            <div class="space-y-2 text-xs">
+              <div class="ice-subcard p-3 rounded-xl">
+                <span class="text-sky-300 font-semibold uppercase tracking-wider text-[10px] block mb-2">${lang === "zh" ? "裝備與背包道具 (點擊小圖示預覽卡牌)" : "Equipped & Bag Items (Click icon for card)"}</span>
+                <div class="flex flex-wrap gap-1.5">${itemsHtml}</div>
+              </div>
+              <div class="ice-subcard p-3 rounded-xl flex items-center justify-between gap-2">
+                <div>
+                  <span class="text-amber-300 font-semibold uppercase tracking-wider text-[10px] block">${lang === "zh" ? "個人任務 (Personal Quest)" : "Personal Quest"}</span>
+                  <span class="text-white font-medium">${esc(c.pqTitle || "None")}</span>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  ${c.pqNum && GD.personalQuests[String(c.pqNum).toLowerCase()] ? `<button onclick="openImageLightbox('${esc(GD.personalQuests[String(c.pqNum).toLowerCase()].img)}')" class="text-cyan-300 hover:underline">🃏</button>` : ""}
+                  <span class="px-2.5 py-1 rounded-lg bg-amber-400/20 text-amber-200 font-bold">${esc(c.pqProgress || "0 / 1")}</span>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      `).join("");
+        `;
+      }).join("");
     }
 
     function renderScenarios() {
-      const scenarios = state.scenarios || [];
-      const nodesLayer = document.getElementById("scenarioNodesLayer");
-      const svgLayer = document.getElementById("scenarioLinesSvg");
-      const cardsList = document.getElementById("scenarioCardsList");
+      const mapImg = document.getElementById("frosthavenWorldMapImg");
+      if (!mapImg.src) mapImg.src = GD.mapImage;
 
-      // Draw connecting lines
-      let linesHtml = "";
-      scenarios.forEach(sc => {
-        (sc.linksFrom || []).forEach(parentNum => {
-          const parent = scenarios.find(p => String(p.num).trim() === String(parentNum).trim());
-          if (parent) {
-            linesHtml += `<line x1="${parent.x}%" y1="${parent.y}%" x2="${sc.x}%" y2="${sc.y}%" stroke="rgba(56, 189, 248, 0.35)" stroke-width="2" stroke-dasharray="5,5" />`;
-          }
-        });
+      const allScenarios = state.scenarios || [];
+      const filterMode = document.getElementById("mapFilterSelect")?.value || "all";
+      const searchQ = (document.getElementById("scenarioSearchInput")?.value || "").trim().toLowerCase();
+
+      const clearedCnt = allScenarios.filter(s => s.status === "cleared").length;
+      const unlockedCnt = allScenarios.filter(s => s.status === "unlocked").length;
+      const blockedCnt = allScenarios.filter(s => s.status === "blocked").length;
+      document.getElementById("mapStatsSummary").textContent = lang === "zh"
+        ? `已通關: ${clearedCnt} | 已解鎖: ${unlockedCnt} | 鎖定: ${blockedCnt} / 總計 ${allScenarios.length}`
+        : `Cleared: ${clearedCnt} | Unlocked: ${unlockedCnt} | Blocked: ${blockedCnt} / ${allScenarios.length}`;
+
+      const visibleScenarios = allScenarios.filter(sc => {
+        if (filterMode === "active" && sc.status !== "cleared" && sc.status !== "unlocked") return false;
+        if (filterMode === "cleared" && sc.status !== "cleared") return false;
+        if (filterMode === "unlocked" && sc.status !== "unlocked") return false;
+        if (searchQ) {
+          const hay = `${sc.num} ${sc.en} ${sc.zh} ${sc.regionEn} ${sc.regionZh}`.toLowerCase();
+          if (!hay.includes(searchQ)) return false;
+        }
+        return true;
       });
-      svgLayer.innerHTML = linesHtml;
 
-      // Draw clickable nodes
-      nodesLayer.innerHTML = scenarios.map(sc => {
-        let colorClasses = "bg-emerald-600 border-emerald-300 text-white shadow-emerald-500/30";
-        if (sc.status === "unlocked") colorClasses = "bg-amber-500 border-amber-200 text-slate-950 shadow-amber-500/30";
-        if (sc.status === "locked") colorClasses = "bg-rose-900/90 border-rose-400/60 text-rose-200 opacity-75";
+      // Render Pins on Real Frosthaven World Map
+      const nodesLayer = document.getElementById("scenarioNodesLayer");
+      nodesLayer.innerHTML = visibleScenarios.map(sc => {
+        let pinClass = "w-5 h-5 text-[9px] bg-slate-900/75 border border-sky-400/40 text-sky-300/70 opacity-65 hover:opacity-100";
+        if (sc.status === "cleared") {
+          pinClass = "w-6 h-6 text-[10px] bg-emerald-500 border-2 border-white text-slate-950 font-extrabold shadow-md shadow-emerald-500/50 z-20";
+        } else if (sc.status === "unlocked") {
+          pinClass = "w-7 h-7 text-[11px] bg-amber-400 border-2 border-slate-950 text-slate-950 font-extrabold shadow-lg shadow-amber-400/60 animate-pulse z-30";
+        } else if (sc.status === "blocked") {
+          pinClass = "w-5 h-5 text-[9px] bg-rose-900/85 border border-rose-400/70 text-rose-200 opacity-80 z-10";
+        }
+        const titleTip = lang === "zh" ? `#${sc.num} ${sc.zh} (${sc.en})` : `#${sc.num} ${sc.en} (${sc.zh})`;
 
         return `
           <button
-            onclick="openStoryModal('${esc(sc.id)}')"
+            onclick="openStoryModal('${esc(sc.num)}')"
+            title="${esc(titleTip)}"
             style="left: ${sc.x}%; top: ${sc.y}%;"
-            class="absolute -translate-x-1/2 -translate-y-1/2 group flex flex-col items-center focus:outline-none z-10"
+            class="absolute -translate-x-1/2 -translate-y-1/2 rounded-full flex items-center justify-center transition transform hover:scale-125 focus:outline-none ${pinClass}"
           >
-            <span class="w-10 h-10 rounded-full border-2 ${colorClasses} shadow-lg flex items-center justify-center font-bold text-xs group-hover:scale-110 transition">
-              #${esc(sc.num)}
-            </span>
-            <span class="mt-1 px-2 py-0.5 rounded bg-slate-950/90 border border-slate-700 text-[11px] font-medium text-slate-100 whitespace-nowrap shadow group-hover:border-sky-400">
-              ${esc(sc.title)}
-            </span>
+            ${esc(sc.num)}
           </button>
         `;
       }).join("");
 
-      // Directory cards
-      cardsList.innerHTML = scenarios.map(sc => {
+      // Directory Cards
+      document.getElementById("scenarioCardsList").innerHTML = visibleScenarios.map(sc => {
+        const title = lang === "zh" ? `${sc.zh} (${sc.en})` : `${sc.en} (${sc.zh})`;
         const badge = sc.status === "cleared"
-          ? `<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[11px] font-semibold">Cleared</span>`
+          ? `<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">Cleared</span>`
           : sc.status === "unlocked"
-          ? `<span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[11px] font-semibold">Available</span>`
-          : `<span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 text-[11px] font-semibold">Locked</span>`;
+          ? `<span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-200 text-[10px] font-bold">Unlocked</span>`
+          : sc.status === "blocked"
+          ? `<span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 text-[10px] font-semibold">Blocked</span>`
+          : `<span class="px-2 py-0.5 rounded bg-slate-800 text-slate-400 text-[10px]">Locked</span>`;
 
         return `
-          <div onclick="openStoryModal('${esc(sc.id)}')" class="cursor-pointer bg-slate-900/90 hover:bg-slate-800/90 border border-slate-800 hover:border-sky-500/50 rounded-xl p-3.5 transition">
-            <div class="flex items-center justify-between mb-1">
-              <span class="font-bold text-sky-300 text-xs">Scenario #${esc(sc.num)}</span>
-              ${badge}
+          <div onclick="openStoryModal('${esc(sc.num)}')" class="cursor-pointer ice-subcard hover:border-cyan-300/60 rounded-xl p-3 transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <span class="font-bold text-cyan-300 text-xs">#${esc(sc.num)}</span>
+                ${badge}
+              </div>
+              <div class="font-semibold text-white text-xs sm:text-sm line-clamp-1">${esc(title)}</div>
             </div>
-            <div class="font-semibold text-white text-sm">${esc(sc.title)}</div>
-            <div class="text-xs text-slate-400 truncate mt-1">${esc(sc.rewards || "Click to read story")}</div>
+            <div class="text-[11px] text-sky-300/70 truncate mt-1.5">${esc(lang === "zh" ? sc.regionZh : sc.regionEn)}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderStables() {
+      const pets = state.pets || [];
+      const capturedCount = pets.filter(p => p.captured).length;
+      document.getElementById("capturedCountBadge").textContent = lang === "zh"
+        ? `已捕獲：${capturedCount} / ${pets.length}`
+        : `Captured: ${capturedCount} / ${pets.length}`;
+
+      document.getElementById("stablesGrid").innerHTML = pets.map((p, idx) => {
+        const title = lang === "zh" ? `#${p.num} ${p.zh} (${p.en})` : `#${p.num} ${p.en} (${p.zh})`;
+        const ability = lang === "zh" ? p.abZh : p.abEn;
+        return `
+          <div class="ice-card rounded-2xl p-4 flex flex-col justify-between gap-3 ${p.captured ? 'border-cyan-300/50' : 'opacity-60'}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="font-fantasy font-bold text-base text-white">${esc(title)}</h3>
+                <button onclick="togglePetCaptured(${idx})" class="px-2.5 py-1 rounded-lg text-xs font-bold transition ${p.captured ? 'bg-emerald-500/25 border border-emerald-400/50 text-emerald-200' : 'bg-slate-800 border border-slate-600 text-slate-300'}">
+                  ${p.captured ? (lang === "zh" ? "✓ 已捕獲" : "✓ Captured") : (lang === "zh" ? "未捕獲" : "Not Captured")}
+                </button>
+              </div>
+              <p class="text-xs text-sky-100/90 leading-relaxed ice-subcard p-3 rounded-xl">${esc(ability)}</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-sky-300/15 text-xs">
+              <button onclick="openImageLightbox('${esc(p.front)}')" class="text-sky-300 hover:underline">正面立繪 🖼️</button>
+              <button onclick="openImageLightbox('${esc(p.back)}')" class="text-cyan-300 hover:underline">背面能力卡 🃏</button>
+            </div>
           </div>
         `;
       }).join("");
@@ -928,32 +1435,56 @@
 
     function renderPuzzles() {
       const puzzles = state.puzzles || [];
-      document.getElementById("puzzlesList").innerHTML = puzzles.map(p => `
-        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-3">
-          <div>
-            <div class="flex items-center justify-between mb-2">
-              <span class="px-2.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-bold text-xs">${esc(p.page)}</span>
-              <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded text-xs font-semibold ${p.status === 'Solved' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-amber-500/20 text-amber-300'}">${esc(p.status)}</span>
-                <button onclick="openPuzzleModal('${esc(p.id)}')" class="text-xs text-sky-400 hover:underline">Edit</button>
+      document.getElementById("puzzlesList").innerHTML = puzzles.map((p, idx) => {
+        const title = lang === "zh" ? `${p.zh} (${p.en})` : `${p.en} (${p.zh})`;
+        const clue = lang === "zh" ? p.clueZh : p.clueEn;
+        const isLocked = p.status === "locked";
+        const statusBadge = p.status === "solved"
+          ? `<span class="px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-bold">Solved (已解開)</span>`
+          : p.status === "unsolved"
+          ? `<span class="px-2.5 py-0.5 rounded bg-amber-400/20 text-amber-200 text-xs font-bold">Unsolved (進行中)</span>`
+          : `<span class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-400 text-xs">Locked (未解鎖)</span>`;
+
+        return `
+          <div class="ice-card rounded-2xl p-5 flex flex-col justify-between gap-3 ${isLocked ? 'opacity-70' : ''}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded bg-sky-400/20 text-cyan-200 font-bold text-xs">${esc(p.page)}</span>
+                <div class="flex items-center gap-2">
+                  ${statusBadge}
+                  <button onclick="openPuzzleModal('${esc(p.id)}')" class="text-xs text-sky-300 hover:underline">${I18N[lang].edit}</button>
+                </div>
               </div>
+              <h3 class="font-fantasy text-lg font-bold text-white mb-1.5">${esc(title)}</h3>
+              <p class="text-xs sm:text-sm text-sky-100/90 leading-relaxed whitespace-pre-line">${esc(clue)}</p>
             </div>
-            <h3 class="font-fantasy text-lg font-bold text-white mb-1">${esc(p.title)}</h3>
-            <p class="text-sm text-slate-300 whitespace-pre-line">${esc(p.notes)}</p>
+            <div class="pt-3 border-t border-sky-300/15 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div>
+                <span class="text-sky-300/75">${lang === "zh" ? "謎底答案：" : "Answer: "}</span>
+                <strong class="text-emerald-300">${hideSpoilers ? "•••••• (已隱藏)" : esc(p.answer || (lang === "zh" ? "待解開" : "Pending"))}</strong>
+              </div>
+              ${isLocked ? `<button onclick="unlockPuzzlePage(${idx})" class="px-2.5 py-1 rounded bg-amber-500/25 hover:bg-amber-500/40 border border-amber-400/40 text-amber-200 font-semibold">🔓 立即解鎖此頁</button>` : ""}
+            </div>
           </div>
-        </div>
-      `).join("");
+        `;
+      }).join("");
     }
 
-    // ==================== GLOBAL INTERACTION HANDLERS ====================
+    // ==================== INTERACTION HANDLERS ====================
     window.switchTab = (tab) => {
-      ["overview", "characters", "map", "outpost", "puzzles"].forEach(t => {
+      ["overview", "characters", "map", "outpost", "stables", "puzzles"].forEach(t => {
         document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
         const btn = document.getElementById(`tab-${t}`);
         btn.className = t === tab
-          ? "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-sky-600 text-white transition"
-          : "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition";
+          ? "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-sky-400 text-slate-950 shadow transition"
+          : "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition";
       });
+    };
+
+    window.openImageLightbox = (url) => {
+      if (!url) return;
+      document.getElementById("lightboxImg").src = url;
+      showModal("lightboxModal");
     };
 
     window.closeModal = (id) => {
@@ -968,40 +1499,86 @@
       el.classList.add("flex");
     }
 
+    // Event Voting Handlers
+    window.loadEventForVoting = () => {
+      const prefix = document.getElementById("eventTypeSelect").value;
+      const rawNum = document.getElementById("eventNumInput").value.trim();
+      if (!rawNum) return;
+      const padded = rawNum.padStart(2, "0");
+      const code = `${prefix}-${padded}`.toUpperCase();
+      const evMeta = GD.events[code];
+      if (!evMeta) {
+        alert(lang === "zh" ? `找不到事件代碼 ${code}，請確認編號（例如 01–65）。` : `Event ${code} not found.`);
+        return;
+      }
+      state.activeEvent = {
+        code,
+        frontUrl: evMeta.front,
+        backUrl: evMeta.back,
+        revealed: false,
+        votes: {}
+      };
+      renderEventVoting();
+      persistState();
+    };
+
+    window.submitAnonymousVote = (choice) => {
+      const voter = document.getElementById("voterNameInput").value.trim();
+      if (!voter) {
+        alert(lang === "zh" ? "請先輸入你的玩家名稱再投票！" : "Please enter your player name first!");
+        return;
+      }
+      if (!state.activeEvent) state.activeEvent = { votes: {} };
+      if (!state.activeEvent.votes) state.activeEvent.votes = {};
+      state.activeEvent.votes[voter] = choice;
+      renderEventVoting();
+      persistState();
+    };
+
+    window.revealEventOutcome = () => {
+      if (!state.activeEvent) return;
+      state.activeEvent.revealed = true;
+      renderEventVoting();
+      persistState();
+    };
+
+    window.resetEventVotes = () => {
+      if (!state.activeEvent) return;
+      state.activeEvent.votes = {};
+      state.activeEvent.revealed = false;
+      renderEventVoting();
+      persistState();
+    };
+
+    // Resources & Buildings
     window.adjustResource = (group, key, delta) => {
       state[group][key] = (state[group][key] || 0) + delta;
       renderResources();
       persistState();
     };
 
-    window.upgradeBuilding = (idx, delta) => {
-      state.buildings[idx].level = Math.max(1, (state.buildings[idx].level || 1) + delta);
-      renderResources();
-      persistState();
-    };
-
-    window.removeBuilding = (idx) => {
-      state.buildings.splice(idx, 1);
-      renderResources();
-      persistState();
-    };
-
     window.openBuildingModal = () => {
-      document.getElementById("bldgName").value = "";
-      document.getElementById("bldgLevel").value = 1;
-      document.getElementById("bldgNotes").value = "";
+      const sel = document.getElementById("bldgSelectDropdown");
+      sel.innerHTML = GD.buildings.map((b, i) => `
+        <option value="${i}">#${b.num} ${b.zh} (${b.en}) — Level ${b.level}</option>
+      `).join("");
       showModal("buildingModal");
     };
 
     window.saveBuildingForm = (e) => {
       e.preventDefault();
-      state.buildings.push({
-        id: "b" + Date.now(),
-        name: document.getElementById("bldgName").value,
-        level: Number(document.getElementById("bldgLevel").value) || 1,
-        notes: document.getElementById("bldgNotes").value
-      });
-      closeModal("buildingModal");
+      const idx = Number(document.getElementById("bldgSelectDropdown").value);
+      const b = GD.buildings[idx];
+      if (b) {
+        state.buildings.push(structuredClone(b));
+        closeModal("buildingModal");
+        renderResources();
+        persistState();
+      }
+    };
+
+    window.removeBuilding = (idx) => {
+      state.buildings.splice(idx, 1);
       renderResources();
       persistState();
     };
@@ -1011,7 +1588,7 @@
       persistState();
     };
 
-    // Party Settings Modal
+    // Party Settings
     window.openPartyModal = () => {
       document.getElementById("partyNameInput").value = state.partyName;
       document.getElementById("partyWeekInput").value = state.week;
@@ -1029,11 +1606,10 @@
       persistState();
     };
 
-    // Objective Modal
+    // Objective & Last Scenario
     window.openObjectiveModal = () => {
       document.getElementById("objTitleInput").value = state.objectiveTitle;
       document.getElementById("objDescInput").value = state.objectiveDesc;
-      document.getElementById("objNextScenInput").value = state.nextScenarios;
       showModal("objectiveModal");
     };
 
@@ -1041,13 +1617,18 @@
       e.preventDefault();
       state.objectiveTitle = document.getElementById("objTitleInput").value;
       state.objectiveDesc = document.getElementById("objDescInput").value;
-      state.nextScenarios = document.getElementById("objNextScenInput").value;
       closeModal("objectiveModal");
       renderAll();
       persistState();
     };
 
-    // Last Scenario Modal
+    window.autoFillLastScenarioTitle = (numStr) => {
+      const sc = (state.scenarios || []).find(s => String(s.num) === String(numStr).trim());
+      if (sc) {
+        document.getElementById("lastTitleInput").value = `${sc.zh} / ${sc.en}`;
+      }
+    };
+
     window.openLastScenarioModal = () => {
       const ls = state.lastScenario || {};
       document.getElementById("lastNumInput").value = ls.num || "";
@@ -1061,10 +1642,10 @@
     window.saveLastScenarioForm = (e) => {
       e.preventDefault();
       state.lastScenario = {
-        num: document.getElementById("lastNumInput").value,
-        title: document.getElementById("lastTitleInput").value,
+        num: document.getElementById("lastNumInput").value.trim(),
+        title: document.getElementById("lastTitleInput").value.trim(),
         result: document.getElementById("lastResultInput").value,
-        date: document.getElementById("lastDateInput").value,
+        date: document.getElementById("lastDateInput").value.trim(),
         summary: document.getElementById("lastSummaryInput").value
       };
       closeModal("lastScenarioModal");
@@ -1072,131 +1653,223 @@
       persistState();
     };
 
-    // Story Reader & Scenario Edit Modals
-    window.openStoryModal = (id) => {
-      const sc = state.scenarios.find(s => s.id === id);
+    // Scenarios & Map Modals
+    window.openStoryModal = (numStr) => {
+      const sc = (state.scenarios || []).find(s => String(s.num) === String(numStr));
       if (!sc) return;
-      document.getElementById("storyModalNum").textContent = `Scenario #${sc.num}`;
-      document.getElementById("storyModalTitle").textContent = sc.title;
+      activeStoryScenarioNum = sc.num;
+      document.getElementById("storyModalNum").textContent = `#${sc.num}`;
+      document.getElementById("storyModalTitle").textContent = lang === "zh" ? `${sc.zh} (${sc.en})` : `${sc.en} (${sc.zh})`;
+      document.getElementById("storyModalRegion").textContent = lang === "zh" ? sc.regionZh : sc.regionEn;
+
       const st = document.getElementById("storyModalStatus");
       st.textContent = sc.status.toUpperCase();
       st.className = sc.status === "cleared"
-        ? "px-2.5 py-0.5 rounded text-xs font-semibold bg-emerald-500/20 text-emerald-300"
-        : "px-2.5 py-0.5 rounded text-xs font-semibold bg-amber-500/20 text-amber-300";
+        ? "px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-500/20 text-emerald-300"
+        : sc.status === "unlocked"
+        ? "px-2.5 py-0.5 rounded text-xs font-bold bg-amber-400/20 text-amber-200"
+        : "px-2.5 py-0.5 rounded text-xs font-semibold bg-slate-800 text-slate-300";
 
-      document.getElementById("storyModalBody").textContent = sc.story || "No story notes entered yet.";
-      document.getElementById("storyModalRewards").textContent = sc.rewards || "None recorded";
-      document.getElementById("storyModalLinks").textContent = (sc.linksFrom && sc.linksFrom.length) ? sc.linksFrom.map(n => `#${n}`).join(", ") : "Starting Scenario";
+      const storyText = lang === "zh"
+        ? (sc.storyZh || sc.storyEn || "尚未填寫此劇本故事，點擊下方「編輯故事」即可新增。")
+        : (sc.storyEn || sc.storyZh || "No story recorded yet. Click Edit below to add.");
+      document.getElementById("storyModalBody").textContent = storyText;
+      document.getElementById("storyModalRewards").textContent = sc.rewards || (lang === "zh" ? "尚未記錄" : "None recorded");
       document.getElementById("storyModalEditBtn").onclick = () => {
         closeModal("storyModal");
-        openScenarioEditModal(sc.id);
+        openScenarioEditModal(sc.num);
       };
       showModal("storyModal");
     };
 
-    window.openScenarioEditModal = (id = null) => {
-      const delBtn = document.getElementById("scenDeleteBtn");
-      if (id) {
-        const sc = state.scenarios.find(s => s.id === id);
-        document.getElementById("scenEditId").value = sc.id;
-        document.getElementById("scenNum").value = sc.num;
-        document.getElementById("scenTitle").value = sc.title;
-        document.getElementById("scenStatus").value = sc.status;
-        document.getElementById("scenLinks").value = (sc.linksFrom || []).join(", ");
-        document.getElementById("scenX").value = sc.x;
-        document.getElementById("scenXVal").textContent = sc.x;
-        document.getElementById("scenY").value = sc.y;
-        document.getElementById("scenYVal").textContent = sc.y;
-        document.getElementById("scenRewards").value = sc.rewards || "";
-        document.getElementById("scenStory").value = sc.story || "";
-        delBtn.classList.remove("hidden");
+    window.quickSetScenarioStatus = (newStatus) => {
+      if (activeStoryScenarioNum === null) return;
+      const sc = (state.scenarios || []).find(s => String(s.num) === String(activeStoryScenarioNum));
+      if (!sc) return;
+      sc.status = newStatus;
+      renderScenarios();
+      renderAll();
+      openStoryModal(sc.num);
+      persistState();
+    };
+
+    window.autoFillScenarioByNumber = (numStr) => {
+      const sc = (state.scenarios || []).find(s => String(s.num) === String(numStr).trim());
+      if (!sc) return;
+      document.getElementById("scenEditId").value = sc.num;
+      document.getElementById("scenStatus").value = sc.status;
+      document.getElementById("scenTitleEn").value = sc.en;
+      document.getElementById("scenTitleZh").value = sc.zh;
+      document.getElementById("scenX").value = sc.x;
+      document.getElementById("scenXVal").textContent = sc.x;
+      document.getElementById("scenY").value = sc.y;
+      document.getElementById("scenYVal").textContent = sc.y;
+      document.getElementById("scenRewards").value = sc.rewards || "";
+      document.getElementById("scenStoryZh").value = sc.storyZh || "";
+      document.getElementById("scenStoryEn").value = sc.storyEn || "";
+    };
+
+    window.openScenarioEditModal = (numStr = null) => {
+      if (numStr !== null) {
+        document.getElementById("scenNum").value = numStr;
+        autoFillScenarioByNumber(numStr);
       } else {
         document.getElementById("scenEditId").value = "";
         document.getElementById("scenNum").value = "";
-        document.getElementById("scenTitle").value = "";
-        document.getElementById("scenStatus").value = "cleared";
-        document.getElementById("scenLinks").value = "";
+        document.getElementById("scenStatus").value = "unlocked";
+        document.getElementById("scenTitleEn").value = "";
+        document.getElementById("scenTitleZh").value = "";
         document.getElementById("scenX").value = 50;
         document.getElementById("scenXVal").textContent = 50;
         document.getElementById("scenY").value = 50;
         document.getElementById("scenYVal").textContent = 50;
         document.getElementById("scenRewards").value = "";
-        document.getElementById("scenStory").value = "";
-        delBtn.classList.add("hidden");
+        document.getElementById("scenStoryZh").value = "";
+        document.getElementById("scenStoryEn").value = "";
       }
       showModal("scenarioEditModal");
     };
 
     window.saveScenarioForm = (e) => {
       e.preventDefault();
-      const id = document.getElementById("scenEditId").value;
-      const linksRaw = document.getElementById("scenLinks").value;
-      const linksFrom = linksRaw.split(",").map(s => s.trim()).filter(Boolean);
-
-      const payload = {
-        id: id || ("s" + Date.now()),
-        num: document.getElementById("scenNum").value.trim(),
-        title: document.getElementById("scenTitle").value.trim(),
+      const num = document.getElementById("scenNum").value.trim();
+      const idx = (state.scenarios || []).findIndex(s => String(s.num) === num);
+      const updated = {
+        id: "s_" + num,
+        num,
         status: document.getElementById("scenStatus").value,
-        linksFrom,
+        en: document.getElementById("scenTitleEn").value.trim(),
+        zh: document.getElementById("scenTitleZh").value.trim(),
         x: Number(document.getElementById("scenX").value),
         y: Number(document.getElementById("scenY").value),
+        regionEn: idx > -1 ? state.scenarios[idx].regionEn : "",
+        regionZh: idx > -1 ? state.scenarios[idx].regionZh : "",
         rewards: document.getElementById("scenRewards").value.trim(),
-        story: document.getElementById("scenStory").value
+        storyZh: document.getElementById("scenStoryZh").value,
+        storyEn: document.getElementById("scenStoryEn").value
       };
-
-      if (id) {
-        const idx = state.scenarios.findIndex(s => s.id === id);
-        if (idx > -1) state.scenarios[idx] = payload;
+      if (idx > -1) {
+        state.scenarios[idx] = updated;
       } else {
-        state.scenarios.push(payload);
+        state.scenarios.push(updated);
       }
       closeModal("scenarioEditModal");
-      renderScenarios();
+      renderAll();
       persistState();
     };
 
-    window.deleteCurrentScenario = () => {
-      const id = document.getElementById("scenEditId").value;
-      state.scenarios = state.scenarios.filter(s => s.id !== id);
-      closeModal("scenarioEditModal");
-      renderScenarios();
-      persistState();
+    // Character Modal & Auto-Lookups
+    function populateClassDropdown() {
+      const sel = document.getElementById("charClassSelect");
+      const groups = {
+        fh: "Frosthaven (冰港迷城)",
+        gh: "Gloomhaven (幽港迷城)",
+        jotl: "Jaws of the Lion (雄獅之顎)",
+        fc: "Forgotten Circles (被遺忘的圓環)"
+      };
+      sel.innerHTML = Object.entries(groups).map(([key, label]) => {
+        const opts = GD.classes.filter(c => c.exp === key).map(c =>
+          `<option value="${esc(c.id)}">${esc(c.zh)} (${esc(c.en)})</option>`
+        ).join("");
+        return `<optgroup label="${esc(label)}">${opts}</optgroup>`;
+      }).join("");
+    }
+
+    window.lookupPersonalQuest = (val) => {
+      const key = val.trim().toLowerCase().replace(/^pq-/, "");
+      const pq = GD.personalQuests[key] || GD.personalQuests[val.trim().toLowerCase()];
+      const hintEl = document.getElementById("charPqPreviewHint");
+      if (pq) {
+        document.getElementById("charPqTitle").value = `${pq.code}: ${pq.zh} / ${pq.en}`;
+        hintEl.textContent = lang === "zh" ? pq.reqZh : pq.reqEn;
+      } else {
+        hintEl.textContent = "";
+      }
     };
 
-    // Character Modal
+    window.previewItemLookup = (val) => {
+      const key = val.trim().toLowerCase().replace(/^#/, "");
+      const it = GD.items[key];
+      const prev = document.getElementById("itemLookupPreview");
+      if (it) {
+        prev.innerHTML = `${getSlotSvg(it.slot)} <strong>#${esc(it.num)} ${esc(it.zh)} (${esc(it.en)})</strong>`;
+      } else {
+        prev.textContent = "";
+      }
+    };
+
+    window.addLookedUpItemToChar = () => {
+      const inp = document.getElementById("itemLookupInput");
+      const key = inp.value.trim().toLowerCase().replace(/^#/, "");
+      const it = GD.items[key];
+      if (!it) {
+        alert(lang === "zh" ? "找不到此道具編號，請輸入 001–264。" : "Item number not found.");
+        return;
+      }
+      modalTempItems.push(it.num);
+      inp.value = "";
+      document.getElementById("itemLookupPreview").textContent = "";
+      renderModalItemChips();
+    };
+
+    window.removeModalItemChip = (idx) => {
+      modalTempItems.splice(idx, 1);
+      renderModalItemChips();
+    };
+
+    function renderModalItemChips() {
+      const box = document.getElementById("charModalItemsChips");
+      box.innerHTML = modalTempItems.map((num, idx) => {
+        const it = GD.items[String(num).toLowerCase()];
+        const label = it ? `#${it.num} ${it.zh}` : `#${num}`;
+        return `
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-900/80 border border-sky-400/35 text-xs text-white">
+            ${it ? getSlotSvg(it.slot) : ""}
+            <span>${esc(label)}</span>
+            <button type="button" onclick="removeModalItemChip(${idx})" class="text-rose-300 hover:text-white ml-1">✕</button>
+          </span>
+        `;
+      }).join("");
+    }
+
     window.openCharModal = (id = null) => {
+      populateClassDropdown();
       const delBtn = document.getElementById("charDeleteBtn");
       if (id) {
         const c = state.characters.find(x => x.id === id);
         document.getElementById("charEditId").value = c.id;
         document.getElementById("charName").value = c.name;
         document.getElementById("charPlayer").value = c.player;
-        document.getElementById("charClass").value = c.charClass;
+        document.getElementById("charClassSelect").value = c.classId || "drifter";
         document.getElementById("charLevel").value = c.level;
         document.getElementById("charXp").value = c.xp;
         document.getElementById("charGold").value = c.gold;
         document.getElementById("charPerks").value = c.perks;
-        document.getElementById("charItems").value = c.items;
-        document.getElementById("charPqTitle").value = c.pqTitle;
-        document.getElementById("charPqProgress").value = c.pqProgress;
+        document.getElementById("charPqNumLookup").value = c.pqNum || "";
+        document.getElementById("charPqTitle").value = c.pqTitle || "";
+        document.getElementById("charPqProgress").value = c.pqProgress || "";
+        if (c.pqNum) lookupPersonalQuest(c.pqNum);
+        modalTempItems = [...(c.itemNums || [])];
         document.getElementById("charRetired").checked = !!c.retired;
         delBtn.classList.remove("hidden");
       } else {
         document.getElementById("charEditId").value = "";
         document.getElementById("charName").value = "";
         document.getElementById("charPlayer").value = "";
-        document.getElementById("charClass").value = "";
+        document.getElementById("charClassSelect").value = "bannerspear";
         document.getElementById("charLevel").value = 1;
         document.getElementById("charXp").value = 0;
         document.getElementById("charGold").value = 30;
         document.getElementById("charPerks").value = "0 perks";
-        document.getElementById("charItems").value = "";
+        document.getElementById("charPqNumLookup").value = "";
         document.getElementById("charPqTitle").value = "";
         document.getElementById("charPqProgress").value = "0 / 1";
+        document.getElementById("charPqPreviewHint").textContent = "";
+        modalTempItems = [];
         document.getElementById("charRetired").checked = false;
         delBtn.classList.add("hidden");
       }
+      renderModalItemChips();
       showModal("charModal");
     };
 
@@ -1207,17 +1880,17 @@
         id: id || ("c" + Date.now()),
         name: document.getElementById("charName").value.trim(),
         player: document.getElementById("charPlayer").value.trim(),
-        charClass: document.getElementById("charClass").value.trim(),
+        classId: document.getElementById("charClassSelect").value,
         level: Number(document.getElementById("charLevel").value) || 1,
         xp: Number(document.getElementById("charXp").value) || 0,
         gold: Number(document.getElementById("charGold").value) || 0,
         perks: document.getElementById("charPerks").value.trim(),
-        items: document.getElementById("charItems").value,
+        itemNums: [...modalTempItems],
+        pqNum: document.getElementById("charPqNumLookup").value.trim(),
         pqTitle: document.getElementById("charPqTitle").value.trim(),
         pqProgress: document.getElementById("charPqProgress").value.trim(),
         retired: document.getElementById("charRetired").checked
       };
-
       if (id) {
         const idx = state.characters.findIndex(c => c.id === id);
         if (idx > -1) state.characters[idx] = payload;
@@ -1225,7 +1898,7 @@
         state.characters.push(payload);
       }
       closeModal("charModal");
-      renderCharacters();
+      renderAll();
       persistState();
     };
 
@@ -1233,28 +1906,51 @@
       const id = document.getElementById("charEditId").value;
       state.characters = state.characters.filter(c => c.id !== id);
       closeModal("charModal");
-      renderCharacters();
+      renderAll();
       persistState();
     };
 
-    // Puzzle Modal
+    // Stables Toggle
+    window.togglePetCaptured = (idx) => {
+      state.pets[idx].captured = !state.pets[idx].captured;
+      renderStables();
+      persistState();
+    };
+
+    // Puzzle Book Handlers
+    window.toggleSpoilerMode = () => {
+      hideSpoilers = !hideSpoilers;
+      renderPuzzles();
+    };
+
+    window.unlockPuzzlePage = (idx) => {
+      state.puzzles[idx].status = "unsolved";
+      renderPuzzles();
+      persistState();
+    };
+
     window.openPuzzleModal = (id = null) => {
-      const delBtn = document.getElementById("puzDeleteBtn");
       if (id) {
         const p = state.puzzles.find(x => x.id === id);
         document.getElementById("puzEditId").value = p.id;
         document.getElementById("puzPage").value = p.page;
-        document.getElementById("puzTitle").value = p.title;
         document.getElementById("puzStatus").value = p.status;
-        document.getElementById("puzNotes").value = p.notes;
-        delBtn.classList.remove("hidden");
+        document.getElementById("puzTitleZh").value = p.zh;
+        document.getElementById("puzTitleEn").value = p.en;
+        document.getElementById("puzClueZh").value = p.clueZh;
+        document.getElementById("puzClueEn").value = p.clueEn;
+        document.getElementById("puzAnswer").value = p.answer || "";
+        document.getElementById("puzReward").value = p.reward || "";
       } else {
         document.getElementById("puzEditId").value = "";
         document.getElementById("puzPage").value = "";
-        document.getElementById("puzTitle").value = "";
-        document.getElementById("puzStatus").value = "Unsolved";
-        document.getElementById("puzNotes").value = "";
-        delBtn.classList.add("hidden");
+        document.getElementById("puzStatus").value = "unsolved";
+        document.getElementById("puzTitleZh").value = "";
+        document.getElementById("puzTitleEn").value = "";
+        document.getElementById("puzClueZh").value = "";
+        document.getElementById("puzClueEn").value = "";
+        document.getElementById("puzAnswer").value = "";
+        document.getElementById("puzReward").value = "";
       }
       showModal("puzzleModal");
     };
@@ -1263,11 +1959,15 @@
       e.preventDefault();
       const id = document.getElementById("puzEditId").value;
       const payload = {
-        id: id || ("p" + Date.now()),
+        id: id || ("puz_" + Date.now()),
         page: document.getElementById("puzPage").value.trim(),
-        title: document.getElementById("puzTitle").value.trim(),
         status: document.getElementById("puzStatus").value,
-        notes: document.getElementById("puzNotes").value
+        zh: document.getElementById("puzTitleZh").value.trim(),
+        en: document.getElementById("puzTitleEn").value.trim(),
+        clueZh: document.getElementById("puzClueZh").value,
+        clueEn: document.getElementById("puzClueEn").value,
+        answer: document.getElementById("puzAnswer").value.trim(),
+        reward: document.getElementById("puzReward").value.trim()
       };
       if (id) {
         const idx = state.puzzles.findIndex(p => p.id === id);
@@ -1275,14 +1975,6 @@
       } else {
         state.puzzles.push(payload);
       }
-      closeModal("puzzleModal");
-      renderPuzzles();
-      persistState();
-    };
-
-    window.deleteCurrentPuzzle = () => {
-      const id = document.getElementById("puzEditId").value;
-      state.puzzles = state.puzzles.filter(p => p.id !== id);
       closeModal("puzzleModal");
       renderPuzzles();
       persistState();
