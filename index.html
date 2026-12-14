@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frosthaven Campaign Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b1120;
+      color: #e2e8f0;
+      background-image: radial-gradient(circle at 50% 0%, #172554 0%, #0b1120 65%);
+      min-height: 100vh;
+    }
+    .font-fantasy {
+      font-family: 'Cinzel', serif;
+    }
+    .glass-card {
+      background: rgba(15, 23, 42, 0.82);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      backdrop-filter: blur(10px);
+    }
+    .map-canvas {
+      background:
+        radial-gradient(circle at 25% 30%, rgba(56, 189, 248, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 75% 70%, rgba(245, 158, 11, 0.10) 0%, transparent 45%),
+        linear-gradient(180deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      background-size: 100% 100%;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+  </style>
+</head>
+<body class="pb-16">
+
+  <!-- Top Navigation & Status Bar -->
+  <header class="border-b border-sky-500/20 bg-slate-950/80 sticky top-0 z-30 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-400/40 flex items-center justify-center text-sky-300 font-fantasy text-xl font-bold shadow-lg shadow-sky-500/10">
+          FH
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 id="partyNameDisplay" class="font-fantasy text-lg sm:text-xl font-bold text-sky-100 tracking-wide">Frosthaven Outpost</h1>
+            <button onclick="openPartyModal()" title="Edit Party Info" class="text-xs text-slate-400 hover:text-sky-300 px-1.5 py-0.5 rounded border border-slate-700 hover:border-sky-500/50">Edit</button>
+          </div>
+          <div class="flex items-center gap-3 text-xs text-slate-400 mt-0.5">
+            <span id="seasonBadge" class="px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-300 font-medium">Week 1 • Summer</span>
+            <span id="syncStatus" class="flex items-center gap-1.5 text-emerald-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Connecting...
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="flex flex-wrap gap-1.5 bg-slate-900/90 p-1 rounded-xl border border-slate-800">
+        <button onclick="switchTab('overview')" id="tab-overview" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-sky-600 text-white transition">Overview</button>
+        <button onclick="switchTab('characters')" id="tab-characters" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">Characters</button>
+        <button onclick="switchTab('map')" id="tab-map" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">Scenario Map</button>
+        <button onclick="switchTab('outpost')" id="tab-outpost" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">City & Resources</button>
+        <button onclick="switchTab('puzzles')" id="tab-puzzles" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition">Puzzle Book</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pt-6 space-y-6">
+
+    <!-- ==================== TAB 1: OVERVIEW ==================== -->
+    <section id="view-overview" class="space-y-6">
+      <!-- Current Party Objective & Last Scenario Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Current Party Objective -->
+        <div class="glass-card rounded-2xl p-5 shadow-xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+                Current Party Objective
+              </span>
+              <button onclick="openObjectiveModal()" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700">Edit Objective</button>
+            </div>
+            <h2 id="objectiveTitle" class="font-fantasy text-xl font-bold text-white mb-2">Defend the Northern Frontier</h2>
+            <p id="objectiveDesc" class="text-sm text-slate-300 whitespace-pre-line leading-relaxed">Establish Frosthaven's defenses, gather resources to construct key outpost buildings, and investigate the Algox sightings near the foothills.</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-800 flex flex-wrap gap-2 text-xs text-slate-400">
+            <span class="bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">Next Unlocked Scenarios: <strong id="nextScenariosDisplay" class="text-sky-300">#1, #2</strong></span>
+          </div>
+        </div>
+
+        <!-- Summary of Last Scenario Played -->
+        <div class="glass-card rounded-2xl p-5 shadow-xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-400">
+                Last Scenario Played
+              </span>
+              <button onclick="openLastScenarioModal()" class="text-xs px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700">Edit Summary</button>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+              <span id="lastScenarioNum" class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold text-xs">#0</span>
+              <h2 id="lastScenarioTitle" class="font-fantasy text-xl font-bold text-white">Howling in the Snow</h2>
+              <span id="lastScenarioResult" class="ml-auto px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-semibold">Victory</span>
+            </div>
+            <p id="lastScenarioSummary" class="text-sm text-slate-300 whitespace-pre-line leading-relaxed">Our party arrived at Frosthaven just in time to help repel an initial Algox assault outside the gates. After securing the perimeter, Commander Satha welcomed us to the outpost.</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+            <span>Session Date: <strong id="lastScenarioDate" class="text-slate-200">Session 1</strong></span>
+            <button onclick="switchTab('map')" class="text-sky-400 hover:underline">View on Scenario Map →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Snapshot: Resources & Active Party -->
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="font-fantasy text-lg font-bold text-sky-100">Outpost Quick Snapshot</h3>
+          <button onclick="switchTab('outpost')" class="text-xs text-sky-400 hover:underline">Manage All Resources →</button>
+        </div>
+        <div id="overviewResourcesGrid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3"></div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="font-fantasy text-lg font-bold text-sky-100">Active Mercenaries</h3>
+          <button onclick="switchTab('characters')" class="text-xs text-sky-400 hover:underline">Full Character Sheets →</button>
+        </div>
+        <div id="overviewCharsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Campaign Notes / Etc. -->
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="font-fantasy text-lg font-bold text-sky-100">Party Scratchpad & Event Log</h3>
+          <button onclick="saveNotes()" class="text-xs px-3 py-1 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-medium">Save Notes</button>
+        </div>
+        <textarea id="campaignNotesInput" rows="4" placeholder="Record road/outpost event outcomes, active scenario rules, alchemy reminders, or house rules..." class="w-full bg-slate-950/70 border border-slate-700 rounded-xl p-3 text-sm text-slate-200 focus:outline-none focus:border-sky-500"></textarea>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: CHARACTERS ==================== -->
+    <section id="view-characters" class="hidden space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-fantasy text-2xl font-bold text-white">Party Roster</h2>
+          <p class="text-xs text-slate-400">Track character levels, gold, equipped items, perks, and personal quests.</p>
+        </div>
+        <button onclick="openCharModal()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold shadow-lg shadow-sky-600/20">+ Add Character</button>
+      </div>
+      <div id="charactersList" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- ==================== TAB 3: SCENARIO MAP ==================== -->
+    <section id="view-map" class="hidden space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-fantasy text-2xl font-bold text-white">Scenario Map & Chronicles</h2>
+          <p class="text-xs text-slate-400">Click any scenario node on the map (or list below) to read its story and rewards.</p>
+        </div>
+        <button onclick="openScenarioEditModal()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold shadow-lg shadow-sky-600/20">+ Add Scenario</button>
+      </div>
+
+      <!-- Interactive Visual Map -->
+      <div class="glass-card rounded-2xl p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
+          <div class="flex items-center gap-4">
+            <span class="flex items-center gap-1.5 text-emerald-300"><span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span> Cleared</span>
+            <span class="flex items-center gap-1.5 text-amber-300"><span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span> Unlocked / Available</span>
+            <span class="flex items-center gap-1.5 text-rose-300"><span class="w-3 h-3 rounded-full bg-rose-500/60 inline-block"></span> Locked Out</span>
+          </div>
+          <span class="text-slate-400">Tip: Click a node to open its Scenario Story</span>
+        </div>
+
+        <div id="scenarioMapContainer" class="relative w-full h-[460px] rounded-xl border border-slate-700/80 map-canvas overflow-hidden select-none">
+          <!-- Landmark Labels -->
+          <div class="absolute top-3 left-4 text-[11px] uppercase tracking-widest text-sky-400/40 font-fantasy pointer-events-none">Northern Wastes</div>
+          <div class="absolute bottom-3 left-4 text-[11px] uppercase tracking-widest text-amber-400/40 font-fantasy pointer-events-none">Frosthaven Outpost</div>
+          <div class="absolute top-3 right-4 text-[11px] uppercase tracking-widest text-sky-400/40 font-fantasy pointer-events-none">Copperneck Mountains</div>
+          <div class="absolute bottom-3 right-4 text-[11px] uppercase tracking-widest text-sky-400/40 font-fantasy pointer-events-none">Radiant Forest</div>
+          <!-- SVG Lines Layer -->
+          <svg id="scenarioLinesSvg" class="absolute inset-0 w-full h-full pointer-events-none"></svg>
+          <!-- Nodes Layer -->
+          <div id="scenarioNodesLayer" class="absolute inset-0 w-full h-full"></div>
+        </div>
+      </div>
+
+      <!-- Scenario Directory Cards -->
+      <div class="glass-card rounded-2xl p-5">
+        <h3 class="font-fantasy text-lg font-bold text-sky-100 mb-3">All Recorded Scenarios</h3>
+        <div id="scenarioCardsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: CITY & RESOURCES ==================== -->
+    <section id="view-outpost" class="hidden space-y-6">
+      <div>
+        <h2 class="font-fantasy text-2xl font-bold text-white">Frosthaven Outpost & Supply</h2>
+        <p class="text-xs text-slate-400">Use + and - buttons to update shared city resources in real time.</p>
+      </div>
+
+      <!-- Core Outpost Stats & Materials -->
+      <div class="glass-card rounded-2xl p-5">
+        <h3 class="font-fantasy text-lg font-bold text-amber-300 mb-4">Outpost Materials & Metrics</h3>
+        <div id="fullResourcesGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+      </div>
+
+      <!-- Herbs Supply -->
+      <div class="glass-card rounded-2xl p-5">
+        <h3 class="font-fantasy text-lg font-bold text-emerald-300 mb-4">Herb Supply (Alchemy)</h3>
+        <div id="herbsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
+      </div>
+
+      <!-- Buildings -->
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="font-fantasy text-lg font-bold text-sky-200">Built & Upgraded Structures</h3>
+          <button onclick="openBuildingModal()" class="px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">+ Add Building</button>
+        </div>
+        <div id="buildingsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: PUZZLE BOOK ==================== -->
+    <section id="view-puzzles" class="hidden space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-fantasy text-2xl font-bold text-white">Puzzle Book & Envelopes</h2>
+          <p class="text-xs text-slate-400">Log discovered puzzle pages, clues, solved answers, and opened envelopes.</p>
+        </div>
+        <button onclick="openPuzzleModal()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold">+ Add Puzzle Entry</button>
+      </div>
+      <div id="puzzlesList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Scenario Story Reader Modal -->
+  <div id="storyModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col border border-sky-400/40 shadow-2xl">
+      <div class="p-5 border-b border-slate-800 flex items-start justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2 mb-1">
+            <span id="storyModalNum" class="px-2.5 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold text-xs">#0</span>
+            <span id="storyModalStatus" class="px-2.5 py-0.5 rounded text-xs font-semibold">Cleared</span>
+          </div>
+          <h3 id="storyModalTitle" class="font-fantasy text-2xl font-bold text-white">Scenario Title</h3>
+        </div>
+        <button onclick="closeModal('storyModal')" class="text-slate-400 hover:text-white text-xl px-2">✕</button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4">
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">Scenario Story & Chronicle</h4>
+          <div id="storyModalBody" class="text-sm text-slate-200 whitespace-pre-line leading-relaxed bg-slate-950/60 p-4 rounded-xl border border-slate-800"></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
+            <span class="text-slate-400 block mb-1">Rewards / Unlocks</span>
+            <strong id="storyModalRewards" class="text-emerald-300">None recorded</strong>
+          </div>
+          <div class="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
+            <span class="text-slate-400 block mb-1">Connected From Scenario(s)</span>
+            <strong id="storyModalLinks" class="text-sky-300">None</strong>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 border-t border-slate-800 flex justify-between items-center bg-slate-950/50 rounded-b-2xl">
+        <button id="storyModalEditBtn" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs font-semibold">Edit Scenario Details</button>
+        <button onclick="closeModal('storyModal')" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add/Edit Scenario Modal -->
+  <div id="scenarioEditModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-xl w-full max-h-[90vh] flex flex-col border border-sky-400/40">
+      <div class="p-5 border-b border-slate-800 flex justify-between items-center">
+        <h3 id="scenarioFormHeading" class="font-fantasy text-xl font-bold text-white">Add / Edit Scenario</h3>
+        <button onclick="closeModal('scenarioEditModal')" class="text-slate-400 hover:text-white text-xl">✕</button>
+      </div>
+      <form id="scenarioForm" onsubmit="saveScenarioForm(event)" class="p-5 overflow-y-auto space-y-4 text-sm">
+        <input type="hidden" id="scenEditId" />
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Scenario #</label>
+            <input id="scenNum" type="text" required placeholder="e.g. 1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-xs text-slate-400 mb-1">Scenario Title</label>
+            <input id="scenTitle" type="text" required placeholder="e.g. A Town in Flames" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Status</label>
+            <select id="scenStatus" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
+              <option value="cleared">Cleared</option>
+              <option value="unlocked">Unlocked / Available</option>
+              <option value="locked">Locked Out</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Linked From Scenario #s (comma separated)</label>
+            <input id="scenLinks" type="text" placeholder="e.g. 0, 1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3 bg-slate-900/60 p-3 rounded-xl border border-slate-800">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Map Position Left-Right (<span id="scenXVal">50</span>%)</label>
+            <input id="scenX" type="range" min="6" max="94" value="50" oninput="document.getElementById('scenXVal').textContent=this.value" class="w-full accent-sky-400" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Map Position Top-Bottom (<span id="scenYVal">50</span>%)</label>
+            <input id="scenY" type="range" min="10" max="90" value="50" oninput="document.getElementById('scenYVal').textContent=this.value" class="w-full accent-sky-400" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Rewards / Unlocks</label>
+          <input id="scenRewards" type="text" placeholder="e.g. 2 Prosperity, Unlock Scenario #2 & #3" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Scenario Story / Narrative (English or 中文)</label>
+          <textarea id="scenStory" rows="5" placeholder="Paste or summarize the intro, special rules narrative, and conclusion text..." class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+        </div>
+        <div class="flex justify-between pt-2">
+          <button type="button" id="scenDeleteBtn" onclick="deleteCurrentScenario()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 hover:bg-rose-900 text-rose-300 text-xs font-semibold">Delete</button>
+          <div class="flex gap-2 ml-auto">
+            <button type="button" onclick="closeModal('scenarioEditModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">Save Scenario</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add/Edit Character Modal -->
+  <div id="charModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-xl w-full max-h-[90vh] flex flex-col border border-sky-400/40">
+      <div class="p-5 border-b border-slate-800 flex justify-between items-center">
+        <h3 class="font-fantasy text-xl font-bold text-white">Mercenary Character Sheet</h3>
+        <button onclick="closeModal('charModal')" class="text-slate-400 hover:text-white text-xl">✕</button>
+      </div>
+      <form id="charForm" onsubmit="saveCharForm(event)" class="p-5 overflow-y-auto space-y-3 text-sm">
+        <input type="hidden" id="charEditId" />
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Character Name</label>
+            <input id="charName" type="text" required placeholder="e.g. Bjorn" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Player Name</label>
+            <input id="charPlayer" type="text" required placeholder="e.g. Alex" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="col-span-2">
+            <label class="block text-xs text-slate-400 mb-1">Class</label>
+            <input id="charClass" type="text" required placeholder="e.g. Drifter, Banner Spear, Blinkblade..." class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Level</label>
+            <input id="charLevel" type="number" min="1" max="9" value="1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">XP</label>
+            <input id="charXp" type="number" min="0" value="0" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Gold</label>
+            <input id="charGold" type="number" min="0" value="30" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Perks / Checkmarks</label>
+            <input id="charPerks" type="text" placeholder="e.g. 2 perks, 1/3 ✓" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Equipped & Bag Items</label>
+          <textarea id="charItems" rows="2" placeholder="e.g. Crude Helmet (#01), Leather Armor (#04), Minor Healing Potion" class="w-full bg-slate-950 border border-slate-700 rounded-lg p-2.5 text-white"></textarea>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="col-span-2">
+            <label class="block text-xs text-slate-400 mb-1">Personal Quest</label>
+            <input id="charPqTitle" type="text" placeholder="e.g. The Study of Plants (#03)" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">PQ Progress</label>
+            <input id="charPqProgress" type="text" placeholder="e.g. 2 / 5" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div class="flex items-center gap-2 pt-1">
+          <input id="charRetired" type="checkbox" class="rounded bg-slate-950 border-slate-700 text-sky-500" />
+          <label for="charRetired" class="text-xs text-slate-300">Character has Retired</label>
+        </div>
+        <div class="flex justify-between pt-3">
+          <button type="button" id="charDeleteBtn" onclick="deleteCurrentChar()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 hover:bg-rose-900 text-rose-300 text-xs font-semibold">Delete</button>
+          <div class="flex gap-2 ml-auto">
+            <button type="button" onclick="closeModal('charModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white text-xs font-semibold">Save Character</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Party Info Modal -->
+  <div id="partyModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Party & Calendar Settings</h3>
+      <form onsubmit="savePartyForm(event)" class="space-y-3 text-sm">
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Party / Campaign Name</label>
+          <input id="partyNameInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Campaign Week</label>
+            <input id="partyWeekInput" type="number" min="1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Current Season</label>
+            <select id="partySeasonInput" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
+              <option value="Summer">Summer</option>
+              <option value="Winter">Winter</option>
+            </select>
+          </div>
+        </div>
+        <div class="flex justify-end gap-2 pt-3">
+          <button type="button" onclick="closeModal('partyModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Objective Modal -->
+  <div id="objectiveModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Edit Current Party Objective</h3>
+      <form onsubmit="saveObjectiveForm(event)" class="space-y-3 text-sm">
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Objective Headline</label>
+          <input id="objTitleInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Details & Next Steps</label>
+          <textarea id="objDescInput" rows="4" class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Next Unlocked Scenario #s</label>
+          <input id="objNextScenInput" type="text" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+        </div>
+        <div class="flex justify-end gap-2 pt-3">
+          <button type="button" onclick="closeModal('objectiveModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Last Scenario Modal -->
+  <div id="lastScenarioModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Edit Last Scenario Played</h3>
+      <form onsubmit="saveLastScenarioForm(event)" class="space-y-3 text-sm">
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Scenario #</label>
+            <input id="lastNumInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-xs text-slate-400 mb-1">Title</label>
+            <input id="lastTitleInput" type="text" required class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Outcome</label>
+            <select id="lastResultInput" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
+              <option value="Victory">Victory</option>
+              <option value="Defeat">Defeat</option>
+              <option value="In Progress">In Progress</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Session / Date</label>
+            <input id="lastDateInput" type="text" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Session Recap / Summary</label>
+          <textarea id="lastSummaryInput" rows="4" class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-3">
+          <button type="button" onclick="closeModal('lastScenarioModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Building Modal -->
+  <div id="buildingModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Add Outpost Building</h3>
+      <form onsubmit="saveBuildingForm(event)" class="space-y-3 text-sm">
+        <div class="grid grid-cols-3 gap-3">
+          <div class="col-span-2">
+            <label class="block text-xs text-slate-400 mb-1">Building Name</label>
+            <input id="bldgName" type="text" required placeholder="e.g. Craftsman" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Level</label>
+            <input id="bldgLevel" type="number" min="1" max="9" value="1" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Building # & Effect</label>
+          <input id="bldgNotes" type="text" placeholder="e.g. #44 • Craft items 1–10" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+        </div>
+        <div class="flex justify-end gap-2 pt-3">
+          <button type="button" onclick="closeModal('buildingModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Add</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add/Edit Puzzle Modal -->
+  <div id="puzzleModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="glass-card rounded-2xl max-w-md w-full border border-sky-400/40 p-5">
+      <h3 class="font-fantasy text-xl font-bold text-white mb-4">Puzzle Book Entry</h3>
+      <form onsubmit="savePuzzleForm(event)" class="space-y-3 text-sm">
+        <input type="hidden" id="puzEditId" />
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Page / Code</label>
+            <input id="puzPage" type="text" required placeholder="e.g. Page 2" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-xs text-slate-400 mb-1">Puzzle Title / Clue</label>
+            <input id="puzTitle" type="text" required placeholder="e.g. Encrypted Runes" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Status</label>
+          <select id="puzStatus" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-white">
+            <option value="Unsolved">Unsolved (Clues Gathered)</option>
+            <option value="Solved">Solved</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs text-slate-400 mb-1">Notes, Clues & Solution</label>
+          <textarea id="puzNotes" rows="3" placeholder="Record symbols, requirements, or reward unlocked..." class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 text-white"></textarea>
+        </div>
+        <div class="flex justify-between pt-3">
+          <button type="button" id="puzDeleteBtn" onclick="deleteCurrentPuzzle()" class="hidden px-3 py-2 rounded-lg bg-rose-950/80 text-rose-300 text-xs font-semibold">Delete</button>
+          <div class="flex gap-2 ml-auto">
+            <button type="button" onclick="closeModal('puzzleModal')" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-sky-600 text-white text-xs font-semibold">Save Entry</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase & Application Logic -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyB_1WpQBwBDeDXxpVBZPW9HRvAfPPrHYI8",
+      authDomain: "frosthaven-tracker-3c66c.firebaseapp.com",
+      projectId: "frosthaven-tracker-3c66c",
+      storageBucket: "frosthaven-tracker-3c66c.firebasestorage.app",
+      messagingSenderId: "876579701313",
+      appId: "1:876579701313:web:315a75dfd80b1a16b43cc0",
+      measurementId: "G-Q1B86F8C0J"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const campaignRef = doc(db, "frosthaven_campaigns", "main_party");
+
+    // Default starter state (used only if database is brand new)
+    const defaultState = {
+      partyName: "Frosthaven Vanguard",
+      week: 1,
+      season: "Summer",
+      objectiveTitle: "Fortify Frosthaven & Investigate the Algox",
+      objectiveDesc: "Gather Lumber, Metal, and Hide to repair the outpost walls and explore the northern foothills.",
+      nextScenarios: "#1",
+      lastScenario: {
+        num: "0",
+        title: "Howling in the Snow",
+        result: "Victory",
+        date: "Session 1",
+        summary: "Arrived at Frosthaven amidst an Algox ambush. Defended the outer gate and met Commander Satha."
+      },
+      notes: "",
+      resources: {
+        Lumber: 4,
+        Metal: 4,
+        Hide: 4,
+        Morale: 0,
+        Defense: 0,
+        Inspiration: 0,
+        Prosperity: 1
+      },
+      herbs: {
+        Arrowvine: 0,
+        Axenut: 0,
+        Corpsecap: 0,
+        Flamefruit: 0,
+        Rockroot: 0,
+        Snowthistle: 0
+      },
+      buildings: [
+        { id: "b1", name: "Barracks", level: 1, notes: "#98 • Recruit soldiers" },
+        { id: "b2", name: "Craftsman", level: 1, notes: "#44 • Craft basic gear" },
+        { id: "b3", name: "Alchemist", level: 1, notes: "#37 • Brew potions" },
+        { id: "b4", name: "Workshop", level: 1, notes: "#74 • Build sled, boat, climbing gear" }
+      ],
+      characters: [
+        {
+          id: "c1",
+          name: "Mercenary 1",
+          player: "Player 1",
+          charClass: "Drifter",
+          level: 1,
+          xp: 0,
+          gold: 30,
+          perks: "0 perks • 0/3 ✓",
+          items: "Starting gear",
+          pqTitle: "Click Edit to enter Personal Quest",
+          pqProgress: "0 / 1",
+          retired: false
+        }
+      ],
+      scenarios: [
+        {
+          id: "s0",
+          num: "0",
+          title: "Howling in the Snow",
+          status: "cleared",
+          x: 24,
+          y: 76,
+          linksFrom: [],
+          rewards: "Unlock Scenario #1",
+          story: "The bitter northern wind howls across the snowfields as Frosthaven comes into view. Before your party can even catch its breath, horns blare from the wooden palisade—Algox raiders are attacking the gates!\n\nAfter driving back the raiders, Commander Satha thanks your mercenary company and asks you to help rebuild the struggling outpost."
+        },
+        {
+          id: "s1",
+          num: "1",
+          title: "A Town in Flames",
+          status: "unlocked",
+          x: 42,
+          y: 56,
+          linksFrom: ["0"],
+          rewards: "2 Prosperity, Unlock #2 & #3",
+          story: "Smoke rises from the nearby settlement as another wave of Algox approaches. Click 'Edit Scenario Details' once cleared to record your party's story!"
+        }
+      ],
+      puzzles: [
+        {
+          id: "p1",
+          page: "Page 1",
+          title: "The Frosthaven Cipher",
+          status: "Unsolved",
+          notes: "Unlocked when instructed by scenario rewards or outpost events."
+        }
+      ]
+    };
+
+    let state = structuredClone(defaultState);
+
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function setSyncBadge(status, colorClass) {
+      const el = document.getElementById("syncStatus");
+      el.className = `flex items-center gap-1.5 ${colorClass}`;
+      el.innerHTML = `<span class="w-2 h-2 rounded-full bg-current"></span> ${status}`;
+    }
+
+    async function persistState() {
+      setSyncBadge("Saving...", "text-amber-400");
+      try {
+        await setDoc(campaignRef, state);
+        setSyncBadge("Live Synced", "text-emerald-400");
+      } catch (err) {
+        console.error(err);
+        setSyncBadge("Sync Error (Check Rules)", "text-rose-400");
+      }
+    }
+
+    // Listen to live Firestore updates
+    onSnapshot(campaignRef, (snap) => {
+      if (snap.exists()) {
+        state = { ...structuredClone(defaultState), ...snap.data() };
+        renderAll();
+        setSyncBadge("Live Synced", "text-emerald-400");
+      } else {
+        persistState();
+        renderAll();
+      }
+    }, (error) => {
+      console.error(error);
+      setSyncBadge("Connection Error", "text-rose-400");
+      renderAll();
+    });
+
+    // ==================== RENDER FUNCTIONS ====================
+    function renderAll() {
+      // Header
+      document.getElementById("partyNameDisplay").textContent = state.partyName;
+      const badge = document.getElementById("seasonBadge");
+      badge.textContent = `Week ${state.week} • ${state.season}`;
+      badge.className = state.season === "Winter"
+        ? "px-2 py-0.5 rounded-full bg-indigo-500/25 text-indigo-300 font-medium"
+        : "px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-medium";
+
+      // Overview Objective & Last Scenario
+      document.getElementById("objectiveTitle").textContent = state.objectiveTitle;
+      document.getElementById("objectiveDesc").textContent = state.objectiveDesc;
+      document.getElementById("nextScenariosDisplay").textContent = state.nextScenarios || "None";
+
+      const ls = state.lastScenario || {};
+      document.getElementById("lastScenarioNum").textContent = `#${ls.num || "?"}`;
+      document.getElementById("lastScenarioTitle").textContent = ls.title || "Untitled";
+      document.getElementById("lastScenarioResult").textContent = ls.result || "Victory";
+      document.getElementById("lastScenarioSummary").textContent = ls.summary || "";
+      document.getElementById("lastScenarioDate").textContent = ls.date || "";
+
+      if (document.activeElement !== document.getElementById("campaignNotesInput")) {
+        document.getElementById("campaignNotesInput").value = state.notes || "";
+      }
+
+      renderResources();
+      renderCharacters();
+      renderScenarios();
+      renderPuzzles();
+    }
+
+    function renderResources() {
+      const resKeys = Object.keys(state.resources || {});
+      const overviewGrid = document.getElementById("overviewResourcesGrid");
+      const fullGrid = document.getElementById("fullResourcesGrid");
+
+      overviewGrid.innerHTML = resKeys.map(k => `
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 text-center">
+          <div class="text-[11px] uppercase tracking-wider text-slate-400">${esc(k)}</div>
+          <div class="text-xl font-bold text-sky-200 mt-0.5">${state.resources[k]}</div>
+        </div>
+      `).join("");
+
+      fullGrid.innerHTML = resKeys.map(k => `
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex items-center justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-slate-400">${esc(k)}</div>
+            <div class="text-2xl font-bold text-white mt-0.5">${state.resources[k]}</div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button onclick="adjustResource('resources', '${esc(k)}', -1)" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold">-</button>
+            <button onclick="adjustResource('resources', '${esc(k)}', 1)" class="w-8 h-8 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-bold">+</button>
+          </div>
+        </div>
+      `).join("");
+
+      const herbKeys = Object.keys(state.herbs || {});
+      document.getElementById("herbsGrid").innerHTML = herbKeys.map(h => `
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 text-center">
+          <div class="text-xs text-emerald-300 font-medium">${esc(h)}</div>
+          <div class="text-xl font-bold text-white my-1">${state.herbs[h]}</div>
+          <div class="flex justify-center gap-1.5">
+            <button onclick="adjustResource('herbs', '${esc(h)}', -1)" class="w-7 h-7 rounded bg-slate-800 hover:bg-slate-700 text-xs font-bold">-</button>
+            <button onclick="adjustResource('herbs', '${esc(h)}', 1)" class="w-7 h-7 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">+</button>
+          </div>
+        </div>
+      `).join("");
+
+      const bldgs = state.buildings || [];
+      document.getElementById("buildingsList").innerHTML = bldgs.map((b, idx) => `
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5 flex items-center justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-white text-sm">${esc(b.name)}</span>
+              <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 text-xs font-bold">Lvl ${b.level}</span>
+            </div>
+            <div class="text-xs text-slate-400 mt-1">${esc(b.notes)}</div>
+          </div>
+          <div class="flex items-center gap-1">
+            <button onclick="upgradeBuilding(${idx}, 1)" title="Upgrade Level" class="px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs">+Lvl</button>
+            <button onclick="removeBuilding(${idx})" title="Remove" class="px-2 py-1 rounded bg-slate-800 hover:bg-rose-900/70 text-slate-400 hover:text-rose-200 text-xs">✕</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderCharacters() {
+      const chars = state.characters || [];
+      const active = chars.filter(c => !c.retired);
+
+      document.getElementById("overviewCharsGrid").innerHTML = active.length ? active.map(c => `
+        <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between gap-2">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="font-bold text-white text-base">${esc(c.name)}</span>
+              <span class="text-xs text-sky-300 ml-2">${esc(c.charClass)} • Lvl ${c.level}</span>
+            </div>
+            <span class="text-xs text-slate-400">Player: ${esc(c.player)}</span>
+          </div>
+          <div class="text-xs text-slate-300">
+            <span class="text-amber-300">PQ:</span> ${esc(c.pqTitle)} <span class="text-slate-400">(${esc(c.pqProgress)})</span>
+          </div>
+        </div>
+      `).join("") : `<p class="text-xs text-slate-400">No active characters yet.</p>`;
+
+      document.getElementById("charactersList").innerHTML = chars.map(c => `
+        <div class="glass-card rounded-2xl p-5 space-y-3 ${c.retired ? 'opacity-60' : ''}">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-fantasy text-xl font-bold text-white">${esc(c.name)}</h3>
+                <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 text-xs font-semibold">Lvl ${c.level} ${esc(c.charClass)}</span>
+                ${c.retired ? '<span class="px-2 py-0.5 rounded bg-slate-700 text-slate-300 text-xs">Retired</span>' : ''}
+              </div>
+              <p class="text-xs text-slate-400 mt-0.5">Controlled by <strong class="text-slate-200">${esc(c.player)}</strong></p>
+            </div>
+            <button onclick="openCharModal('${esc(c.id)}')" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 text-xs font-medium">Edit</button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 text-center bg-slate-950/60 p-2.5 rounded-xl border border-slate-800/80 text-xs">
+            <div><span class="text-slate-400 block">XP</span><strong class="text-white text-sm">${c.xp}</strong></div>
+            <div><span class="text-slate-400 block">Gold</span><strong class="text-amber-300 text-sm">${c.gold}</strong></div>
+            <div><span class="text-slate-400 block">Perks</span><strong class="text-sky-200 text-sm">${esc(c.perks)}</strong></div>
+          </div>
+
+          <div class="text-xs space-y-2">
+            <div class="bg-slate-900/70 p-3 rounded-xl border border-slate-800">
+              <span class="text-slate-400 font-semibold uppercase tracking-wider text-[10px] block mb-1">Equipped & Bag Items</span>
+              <p class="text-slate-200 whitespace-pre-line">${esc(c.items || "None")}</p>
+            </div>
+            <div class="bg-slate-900/70 p-3 rounded-xl border border-slate-800 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-amber-400 font-semibold uppercase tracking-wider text-[10px] block">Personal Quest</span>
+                <span class="text-slate-200 font-medium">${esc(c.pqTitle || "None")}</span>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-300 font-bold shrink-0">${esc(c.pqProgress || "0%")}</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderScenarios() {
+      const scenarios = state.scenarios || [];
+      const nodesLayer = document.getElementById("scenarioNodesLayer");
+      const svgLayer = document.getElementById("scenarioLinesSvg");
+      const cardsList = document.getElementById("scenarioCardsList");
+
+      // Draw connecting lines
+      let linesHtml = "";
+      scenarios.forEach(sc => {
+        (sc.linksFrom || []).forEach(parentNum => {
+          const parent = scenarios.find(p => String(p.num).trim() === String(parentNum).trim());
+          if (parent) {
+            linesHtml += `<line x1="${parent.x}%" y1="${parent.y}%" x2="${sc.x}%" y2="${sc.y}%" stroke="rgba(56, 189, 248, 0.35)" stroke-width="2" stroke-dasharray="5,5" />`;
+          }
+        });
+      });
+      svgLayer.innerHTML = linesHtml;
+
+      // Draw clickable nodes
+      nodesLayer.innerHTML = scenarios.map(sc => {
+        let colorClasses = "bg-emerald-600 border-emerald-300 text-white shadow-emerald-500/30";
+        if (sc.status === "unlocked") colorClasses = "bg-amber-500 border-amber-200 text-slate-950 shadow-amber-500/30";
+        if (sc.status === "locked") colorClasses = "bg-rose-900/90 border-rose-400/60 text-rose-200 opacity-75";
+
+        return `
+          <button
+            onclick="openStoryModal('${esc(sc.id)}')"
+            style="left: ${sc.x}%; top: ${sc.y}%;"
+            class="absolute -translate-x-1/2 -translate-y-1/2 group flex flex-col items-center focus:outline-none z-10"
+          >
+            <span class="w-10 h-10 rounded-full border-2 ${colorClasses} shadow-lg flex items-center justify-center font-bold text-xs group-hover:scale-110 transition">
+              #${esc(sc.num)}
+            </span>
+            <span class="mt-1 px-2 py-0.5 rounded bg-slate-950/90 border border-slate-700 text-[11px] font-medium text-slate-100 whitespace-nowrap shadow group-hover:border-sky-400">
+              ${esc(sc.title)}
+            </span>
+          </button>
+        `;
+      }).join("");
+
+      // Directory cards
+      cardsList.innerHTML = scenarios.map(sc => {
+        const badge = sc.status === "cleared"
+          ? `<span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[11px] font-semibold">Cleared</span>`
+          : sc.status === "unlocked"
+          ? `<span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[11px] font-semibold">Available</span>`
+          : `<span class="px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 text-[11px] font-semibold">Locked</span>`;
+
+        return `
+          <div onclick="openStoryModal('${esc(sc.id)}')" class="cursor-pointer bg-slate-900/90 hover:bg-slate-800/90 border border-slate-800 hover:border-sky-500/50 rounded-xl p-3.5 transition">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-bold text-sky-300 text-xs">Scenario #${esc(sc.num)}</span>
+              ${badge}
+            </div>
+            <div class="font-semibold text-white text-sm">${esc(sc.title)}</div>
+            <div class="text-xs text-slate-400 truncate mt-1">${esc(sc.rewards || "Click to read story")}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderPuzzles() {
+      const puzzles = state.puzzles || [];
+      document.getElementById("puzzlesList").innerHTML = puzzles.map(p => `
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-bold text-xs">${esc(p.page)}</span>
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded text-xs font-semibold ${p.status === 'Solved' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-amber-500/20 text-amber-300'}">${esc(p.status)}</span>
+                <button onclick="openPuzzleModal('${esc(p.id)}')" class="text-xs text-sky-400 hover:underline">Edit</button>
+              </div>
+            </div>
+            <h3 class="font-fantasy text-lg font-bold text-white mb-1">${esc(p.title)}</h3>
+            <p class="text-sm text-slate-300 whitespace-pre-line">${esc(p.notes)}</p>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // ==================== GLOBAL INTERACTION HANDLERS ====================
+    window.switchTab = (tab) => {
+      ["overview", "characters", "map", "outpost", "puzzles"].forEach(t => {
+        document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById(`tab-${t}`);
+        btn.className = t === tab
+          ? "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-sky-600 text-white transition"
+          : "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition";
+      });
+    };
+
+    window.closeModal = (id) => {
+      const el = document.getElementById(id);
+      el.classList.add("hidden");
+      el.classList.remove("flex");
+    };
+
+    function showModal(id) {
+      const el = document.getElementById(id);
+      el.classList.remove("hidden");
+      el.classList.add("flex");
+    }
+
+    window.adjustResource = (group, key, delta) => {
+      state[group][key] = (state[group][key] || 0) + delta;
+      renderResources();
+      persistState();
+    };
+
+    window.upgradeBuilding = (idx, delta) => {
+      state.buildings[idx].level = Math.max(1, (state.buildings[idx].level || 1) + delta);
+      renderResources();
+      persistState();
+    };
+
+    window.removeBuilding = (idx) => {
+      state.buildings.splice(idx, 1);
+      renderResources();
+      persistState();
+    };
+
+    window.openBuildingModal = () => {
+      document.getElementById("bldgName").value = "";
+      document.getElementById("bldgLevel").value = 1;
+      document.getElementById("bldgNotes").value = "";
+      showModal("buildingModal");
+    };
+
+    window.saveBuildingForm = (e) => {
+      e.preventDefault();
+      state.buildings.push({
+        id: "b" + Date.now(),
+        name: document.getElementById("bldgName").value,
+        level: Number(document.getElementById("bldgLevel").value) || 1,
+        notes: document.getElementById("bldgNotes").value
+      });
+      closeModal("buildingModal");
+      renderResources();
+      persistState();
+    };
+
+    window.saveNotes = () => {
+      state.notes = document.getElementById("campaignNotesInput").value;
+      persistState();
+    };
+
+    // Party Settings Modal
+    window.openPartyModal = () => {
+      document.getElementById("partyNameInput").value = state.partyName;
+      document.getElementById("partyWeekInput").value = state.week;
+      document.getElementById("partySeasonInput").value = state.season;
+      showModal("partyModal");
+    };
+
+    window.savePartyForm = (e) => {
+      e.preventDefault();
+      state.partyName = document.getElementById("partyNameInput").value;
+      state.week = Number(document.getElementById("partyWeekInput").value) || 1;
+      state.season = document.getElementById("partySeasonInput").value;
+      closeModal("partyModal");
+      renderAll();
+      persistState();
+    };
+
+    // Objective Modal
+    window.openObjectiveModal = () => {
+      document.getElementById("objTitleInput").value = state.objectiveTitle;
+      document.getElementById("objDescInput").value = state.objectiveDesc;
+      document.getElementById("objNextScenInput").value = state.nextScenarios;
+      showModal("objectiveModal");
+    };
+
+    window.saveObjectiveForm = (e) => {
+      e.preventDefault();
+      state.objectiveTitle = document.getElementById("objTitleInput").value;
+      state.objectiveDesc = document.getElementById("objDescInput").value;
+      state.nextScenarios = document.getElementById("objNextScenInput").value;
+      closeModal("objectiveModal");
+      renderAll();
+      persistState();
+    };
+
+    // Last Scenario Modal
+    window.openLastScenarioModal = () => {
+      const ls = state.lastScenario || {};
+      document.getElementById("lastNumInput").value = ls.num || "";
+      document.getElementById("lastTitleInput").value = ls.title || "";
+      document.getElementById("lastResultInput").value = ls.result || "Victory";
+      document.getElementById("lastDateInput").value = ls.date || "";
+      document.getElementById("lastSummaryInput").value = ls.summary || "";
+      showModal("lastScenarioModal");
+    };
+
+    window.saveLastScenarioForm = (e) => {
+      e.preventDefault();
+      state.lastScenario = {
+        num: document.getElementById("lastNumInput").value,
+        title: document.getElementById("lastTitleInput").value,
+        result: document.getElementById("lastResultInput").value,
+        date: document.getElementById("lastDateInput").value,
+        summary: document.getElementById("lastSummaryInput").value
+      };
+      closeModal("lastScenarioModal");
+      renderAll();
+      persistState();
+    };
+
+    // Story Reader & Scenario Edit Modals
+    window.openStoryModal = (id) => {
+      const sc = state.scenarios.find(s => s.id === id);
+      if (!sc) return;
+      document.getElementById("storyModalNum").textContent = `Scenario #${sc.num}`;
+      document.getElementById("storyModalTitle").textContent = sc.title;
+      const st = document.getElementById("storyModalStatus");
+      st.textContent = sc.status.toUpperCase();
+      st.className = sc.status === "cleared"
+        ? "px-2.5 py-0.5 rounded text-xs font-semibold bg-emerald-500/20 text-emerald-300"
+        : "px-2.5 py-0.5 rounded text-xs font-semibold bg-amber-500/20 text-amber-300";
+
+      document.getElementById("storyModalBody").textContent = sc.story || "No story notes entered yet.";
+      document.getElementById("storyModalRewards").textContent = sc.rewards || "None recorded";
+      document.getElementById("storyModalLinks").textContent = (sc.linksFrom && sc.linksFrom.length) ? sc.linksFrom.map(n => `#${n}`).join(", ") : "Starting Scenario";
+      document.getElementById("storyModalEditBtn").onclick = () => {
+        closeModal("storyModal");
+        openScenarioEditModal(sc.id);
+      };
+      showModal("storyModal");
+    };
+
+    window.openScenarioEditModal = (id = null) => {
+      const delBtn = document.getElementById("scenDeleteBtn");
+      if (id) {
+        const sc = state.scenarios.find(s => s.id === id);
+        document.getElementById("scenEditId").value = sc.id;
+        document.getElementById("scenNum").value = sc.num;
+        document.getElementById("scenTitle").value = sc.title;
+        document.getElementById("scenStatus").value = sc.status;
+        document.getElementById("scenLinks").value = (sc.linksFrom || []).join(", ");
+        document.getElementById("scenX").value = sc.x;
+        document.getElementById("scenXVal").textContent = sc.x;
+        document.getElementById("scenY").value = sc.y;
+        document.getElementById("scenYVal").textContent = sc.y;
+        document.getElementById("scenRewards").value = sc.rewards || "";
+        document.getElementById("scenStory").value = sc.story || "";
+        delBtn.classList.remove("hidden");
+      } else {
+        document.getElementById("scenEditId").value = "";
+        document.getElementById("scenNum").value = "";
+        document.getElementById("scenTitle").value = "";
+        document.getElementById("scenStatus").value = "cleared";
+        document.getElementById("scenLinks").value = "";
+        document.getElementById("scenX").value = 50;
+        document.getElementById("scenXVal").textContent = 50;
+        document.getElementById("scenY").value = 50;
+        document.getElementById("scenYVal").textContent = 50;
+        document.getElementById("scenRewards").value = "";
+        document.getElementById("scenStory").value = "";
+        delBtn.classList.add("hidden");
+      }
+      showModal("scenarioEditModal");
+    };
+
+    window.saveScenarioForm = (e) => {
+      e.preventDefault();
+      const id = document.getElementById("scenEditId").value;
+      const linksRaw = document.getElementById("scenLinks").value;
+      const linksFrom = linksRaw.split(",").map(s => s.trim()).filter(Boolean);
+
+      const payload = {
+        id: id || ("s" + Date.now()),
+        num: document.getElementById("scenNum").value.trim(),
+        title: document.getElementById("scenTitle").value.trim(),
+        status: document.getElementById("scenStatus").value,
+        linksFrom,
+        x: Number(document.getElementById("scenX").value),
+        y: Number(document.getElementById("scenY").value),
+        rewards: document.getElementById("scenRewards").value.trim(),
+        story: document.getElementById("scenStory").value
+      };
+
+      if (id) {
+        const idx = state.scenarios.findIndex(s => s.id === id);
+        if (idx > -1) state.scenarios[idx] = payload;
+      } else {
+        state.scenarios.push(payload);
+      }
+      closeModal("scenarioEditModal");
+      renderScenarios();
+      persistState();
+    };
+
+    window.deleteCurrentScenario = () => {
+      const id = document.getElementById("scenEditId").value;
+      state.scenarios = state.scenarios.filter(s => s.id !== id);
+      closeModal("scenarioEditModal");
+      renderScenarios();
+      persistState();
+    };
+
+    // Character Modal
+    window.openCharModal = (id = null) => {
+      const delBtn = document.getElementById("charDeleteBtn");
+      if (id) {
+        const c = state.characters.find(x => x.id === id);
+        document.getElementById("charEditId").value = c.id;
+        document.getElementById("charName").value = c.name;
+        document.getElementById("charPlayer").value = c.player;
+        document.getElementById("charClass").value = c.charClass;
+        document.getElementById("charLevel").value = c.level;
+        document.getElementById("charXp").value = c.xp;
+        document.getElementById("charGold").value = c.gold;
+        document.getElementById("charPerks").value = c.perks;
+        document.getElementById("charItems").value = c.items;
+        document.getElementById("charPqTitle").value = c.pqTitle;
+        document.getElementById("charPqProgress").value = c.pqProgress;
+        document.getElementById("charRetired").checked = !!c.retired;
+        delBtn.classList.remove("hidden");
+      } else {
+        document.getElementById("charEditId").value = "";
+        document.getElementById("charName").value = "";
+        document.getElementById("charPlayer").value = "";
+        document.getElementById("charClass").value = "";
+        document.getElementById("charLevel").value = 1;
+        document.getElementById("charXp").value = 0;
+        document.getElementById("charGold").value = 30;
+        document.getElementById("charPerks").value = "0 perks";
+        document.getElementById("charItems").value = "";
+        document.getElementById("charPqTitle").value = "";
+        document.getElementById("charPqProgress").value = "0 / 1";
+        document.getElementById("charRetired").checked = false;
+        delBtn.classList.add("hidden");
+      }
+      showModal("charModal");
+    };
+
+    window.saveCharForm = (e) => {
+      e.preventDefault();
+      const id = document.getElementById("charEditId").value;
+      const payload = {
+        id: id || ("c" + Date.now()),
+        name: document.getElementById("charName").value.trim(),
+        player: document.getElementById("charPlayer").value.trim(),
+        charClass: document.getElementById("charClass").value.trim(),
+        level: Number(document.getElementById("charLevel").value) || 1,
+        xp: Number(document.getElementById("charXp").value) || 0,
+        gold: Number(document.getElementById("charGold").value) || 0,
+        perks: document.getElementById("charPerks").value.trim(),
+        items: document.getElementById("charItems").value,
+        pqTitle: document.getElementById("charPqTitle").value.trim(),
+        pqProgress: document.getElementById("charPqProgress").value.trim(),
+        retired: document.getElementById("charRetired").checked
+      };
+
+      if (id) {
+        const idx = state.characters.findIndex(c => c.id === id);
+        if (idx > -1) state.characters[idx] = payload;
+      } else {
+        state.characters.push(payload);
+      }
+      closeModal("charModal");
+      renderCharacters();
+      persistState();
+    };
+
+    window.deleteCurrentChar = () => {
+      const id = document.getElementById("charEditId").value;
+      state.characters = state.characters.filter(c => c.id !== id);
+      closeModal("charModal");
+      renderCharacters();
+      persistState();
+    };
+
+    // Puzzle Modal
+    window.openPuzzleModal = (id = null) => {
+      const delBtn = document.getElementById("puzDeleteBtn");
+      if (id) {
+        const p = state.puzzles.find(x => x.id === id);
+        document.getElementById("puzEditId").value = p.id;
+        document.getElementById("puzPage").value = p.page;
+        document.getElementById("puzTitle").value = p.title;
+        document.getElementById("puzStatus").value = p.status;
+        document.getElementById("puzNotes").value = p.notes;
+        delBtn.classList.remove("hidden");
+      } else {
+        document.getElementById("puzEditId").value = "";
+        document.getElementById("puzPage").value = "";
+        document.getElementById("puzTitle").value = "";
+        document.getElementById("puzStatus").value = "Unsolved";
+        document.getElementById("puzNotes").value = "";
+        delBtn.classList.add("hidden");
+      }
+      showModal("puzzleModal");
+    };
+
+    window.savePuzzleForm = (e) => {
+      e.preventDefault();
+      const id = document.getElementById("puzEditId").value;
+      const payload = {
+        id: id || ("p" + Date.now()),
+        page: document.getElementById("puzPage").value.trim(),
+        title: document.getElementById("puzTitle").value.trim(),
+        status: document.getElementById("puzStatus").value,
+        notes: document.getElementById("puzNotes").value
+      };
+      if (id) {
+        const idx = state.puzzles.findIndex(p => p.id === id);
+        if (idx > -1) state.puzzles[idx] = payload;
+      } else {
+        state.puzzles.push(payload);
+      }
+      closeModal("puzzleModal");
+      renderPuzzles();
+      persistState();
+    };
+
+    window.deleteCurrentPuzzle = () => {
+      const id = document.getElementById("puzEditId").value;
+      state.puzzles = state.puzzles.filter(p => p.id !== id);
+      closeModal("puzzleModal");
+      renderPuzzles();
+      persistState();
+    };
+  </script>
+</body>
+</html>
