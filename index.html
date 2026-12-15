@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='pudotFxsvM+jU2cpXrL16g==' src='https://contribution.usercontent.google.com/WngTxRPYYLqIyx50QYqm5v_AgT9-PFOR0RwnHh___mECkNmQzD23a5vOIeaQ_xJ0E-BLB8HtZXUH-TyZRoE-lpsWu4mUiGg-mMakTwAski9FDk4zwnxMCWfcLODW1_0QHgV6UR_pgPrabfTH4HxZ5bheZyQMnjDcoC7rVuPC8Vx27XKix1tza7r1poERDo5pZ48vgbijzy4-aOaGeZ8k7OT4L7lJfDL4sCkOZvSb1zH7FHiJ8_vbXVD_dvn-6hH8ZRFg6-KctiMH8EhVWDe3xuyMfM7QHzJdQkFw1uJG2amUWPaIX3Cikh3V20WC_tt_07Ea3QnaMdZRhPNKVdhR3sf9k3E-ACPlY1-zr9nxPGUqSRVpdeVVURoVC3-SkhPdG35SNeKVz2EVrXGtuOSaPnr2zyx4BG_5sbKc3O5y_3COHkve-2gwrnmSssibaC8XfjAO6NaYaH1DudBaTiln-xgRTZHzhwQWCs9DjQ_Sw9LBD5022VmTvQDjimsyIUOXli_Bf1u6q4WA7_YrMX4erta5bNXCfe9PRpq1d1rXY-LyqlA-wL5Jsj17ZMjIi0BuJWJy72NV6nK2nFVpnSOMCcYJys0Padf5oxBXwCz8CDNqQnQfO9-iYfrvQga3inybxGRa4o7Do56wflvIHVG5J9hbbIzMG96WAmGEw33WvFWCpAzwKJMwmeDPK1HsPn4Ar_kPoyFavYjkdO5kVQ'></script>
+<head><script type='text/javascript' nonce='DYuEWqvWObyr7ps48iY7Rg==' src='https://contribution.usercontent.google.com/UyFU2RKaQ9dEaB-VkN7dja8wcgypjSnHNzSI7VpHYRLBnhMIXP-hUl5UWrKa-0tTrFeDLzP0d2emN2J8htokJTmPEPcte7T9Woix0l-hftNvcqx24aqVlNk8qa-sh8pILNM7sgEnxdQqbqfVShR0WKgM3g_GXZtMKK5-QLEvi6ni2AvtvCr5-szqzrw_m2y2JfXHqOZjFau6JLwAA9IKe_umnlNOHYkaMLr53ylSVzFSRMe1VsN8Utit6iKBs_nuC0Rsdq_mWSRz-DiHHAhEmE8IVeFeYCflBsfMM1F67bj2Sq8-xCqhgHNb1TSviTLlLjn7QImkNJ8w97BKL-noo1vGIAGGRVFE7cVd34pyQZ5q7h0iUnfmqm36oHEIQ7o6oSSX8YYU4NWVAfigowM6OP9fhjPAQKgItOdvXaFXe49MVAOmM8eSGXEXaPtC9IxxfRVMCVWpvT1lFQMi6UNIDpa_xRTEKaX20cc0VNmH8E9uCXrj5VBWd6LzoOqUbYVcGlcNKTCrZrA5WQi6I7PDuq5oL7KKh9t-0E5HY1iCnyYz3XDUlo5wRpT-O0rlyIFXXonYE8Nne46J_9AuRy-HStVm2n1b1pfHIEv-b6aelFH6qHq4MC1wVJ8ZKsHb5NQ-reV5phKvIj2XriJt9h3icqCcBFOtH5vERD2j6rRu9wIxOaD4GuiqsTAqLYDWuJ6zqsnBCXTZxJ_aVoJ27w'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -2182,8 +2182,7 @@
             updatedCount = Object.keys(parsed).length;
           } else {
             // Parse CSV rows matching fh-shop-items-verify format
-            const lines = text.split(/?
-/).filter(l => l.trim());
+            const lines = text.split(/\r?\n/).filter(l => l.trim());
             for (let i = 1; i < lines.length; i++) {
               const cols = lines[i].split(",").map(c => c.replace(/^"|"$/g, "").trim());
               const num = (cols[0] || "").replace(/^#/, "").padStart(3, "0");
