@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head>
+<head><script type='text/javascript' nonce='pudotFxsvM+jU2cpXrL16g==' src='https://contribution.usercontent.google.com/WngTxRPYYLqIyx50QYqm5v_AgT9-PFOR0RwnHh___mECkNmQzD23a5vOIeaQ_xJ0E-BLB8HtZXUH-TyZRoE-lpsWu4mUiGg-mMakTwAski9FDk4zwnxMCWfcLODW1_0QHgV6UR_pgPrabfTH4HxZ5bheZyQMnjDcoC7rVuPC8Vx27XKix1tza7r1poERDo5pZ48vgbijzy4-aOaGeZ8k7OT4L7lJfDL4sCkOZvSb1zH7FHiJ8_vbXVD_dvn-6hH8ZRFg6-KctiMH8EhVWDe3xuyMfM7QHzJdQkFw1uJG2amUWPaIX3Cikh3V20WC_tt_07Ea3QnaMdZRhPNKVdhR3sf9k3E-ACPlY1-zr9nxPGUqSRVpdeVVURoVC3-SkhPdG35SNeKVz2EVrXGtuOSaPnr2zyx4BG_5sbKc3O5y_3COHkve-2gwrnmSssibaC8XfjAO6NaYaH1DudBaTiln-xgRTZHzhwQWCs9DjQ_Sw9LBD5022VmTvQDjimsyIUOXli_Bf1u6q4WA7_YrMX4erta5bNXCfe9PRpq1d1rXY-LyqlA-wL5Jsj17ZMjIi0BuJWJy72NV6nK2nFVpnSOMCcYJys0Padf5oxBXwCz8CDNqQnQfO9-iYfrvQga3inybxGRa4o7Do56wflvIHVG5J9hbbIzMG96WAmGEw33WvFWCpAzwKJMwmeDPK1HsPn4Ar_kPoyFavYjkdO5kVQ'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="./gamedata.js"></script>
+  <script src="./fh-sections.js"></script>
+  <script src="./fh-scenarios.js"></script>
+  <script src="./fh-puzzles.js"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
     :root {
@@ -96,6 +99,13 @@
           <button onclick="switchTab('puzzles')" id="tab-puzzles" data-i18n="nav_puzzles" class="nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition">謎題書</button>
         </nav>
 
+        <!-- Quick Section Lookup -->
+        <div class="flex items-center gap-1.5 bg-[#04101e]/90 border border-sky-300/35 rounded-xl px-2.5 py-1 shadow">
+          <span class="text-xs text-cyan-300 font-bold hidden md:inline">📖 章節:</span>
+          <input id="quickSectionInput" type="text" placeholder="e.g. 14.1" onkeydown="if(event.key==='Enter') lookupSectionById()" class="bg-transparent text-xs sm:text-sm text-white placeholder-sky-400/50 w-20 sm:w-24 focus:outline-none font-bold" />
+          <button onclick="lookupSectionById()" class="px-2 py-0.5 rounded-lg bg-cyan-500/25 hover:bg-cyan-500/45 text-cyan-200 text-xs font-bold transition">查詢</button>
+        </div>
+
         <!-- EN / ZH Toggle Button -->
         <button onclick="toggleLanguage()" id="langToggleBtn" class="px-3 py-1.5 rounded-xl bg-sky-300/15 hover:bg-sky-300/25 border border-sky-300/40 text-sky-100 text-xs sm:text-sm font-bold tracking-wide transition flex items-center gap-1.5 shadow">
           <span>🌐</span>
@@ -169,6 +179,7 @@
             </select>
             <input id="eventNumInput" type="text" placeholder="編號 e.g. 01" class="ice-input rounded-lg px-3 py-1.5 text-xs sm:text-sm w-28" />
             <button onclick="loadEventForVoting()" data-i18n="load_event_btn" class="ice-btn-primary px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition">載入事件</button>
+            <button onclick="toggleEventCardImage()" id="toggleEventCardBtn" class="px-3 py-1.5 rounded-lg bg-cyan-900/70 hover:bg-cyan-800 border border-cyan-400/35 text-cyan-200 text-xs font-semibold">🃏 卡牌圖</button>
             <button onclick="openEventTextModal()" data-i18n="edit_event_text_btn" class="px-3 py-1.5 rounded-lg bg-sky-900/70 hover:bg-sky-800 border border-sky-400/30 text-sky-200 text-xs font-semibold">✏️ 編輯事件文字</button>
           </div>
         </div>
@@ -181,6 +192,9 @@
               <span class="text-[11px] text-sky-300/70" data-i18n="event_lang_note">隨右上角語言自動切換 繁中 / EN</span>
             </div>
 
+            <div id="eventFrontImageBox" class="hidden flex justify-center bg-[#04101e]/85 p-3 rounded-xl border border-sky-400/20">
+              <img id="eventFrontCardImg" src="" onclick="openImageLightbox(this.src)" alt="Event Front Card" class="max-h-80 w-auto rounded-xl border border-sky-300/40 shadow-lg cursor-zoom-in" />
+            </div>
             <div id="eventStoryTextBox" class="text-sm text-sky-50 leading-relaxed whitespace-pre-line bg-[#04101e]/75 p-3.5 rounded-xl border border-sky-400/15"></div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
@@ -201,11 +215,16 @@
               </div>
               <div id="eventOutcomeRevealedBox" class="hidden space-y-2.5 p-3.5 rounded-xl bg-emerald-950/35 border border-emerald-400/35">
                 <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider" data-i18n="event_outcome_lbl">選項結果 (Outcomes)</div>
-                <div class="text-xs sm:text-sm text-emerald-100">
-                  <strong class="text-sky-300">[A] </strong><span id="eventOutcomeAText"></span>
+                <div id="eventBackImageBox" class="hidden flex justify-center bg-[#04101e]/85 p-2.5 rounded-xl border border-emerald-400/25">
+                  <img id="eventBackCardImg" src="" onclick="openImageLightbox(this.src)" alt="Event Back Card" class="max-h-80 w-auto rounded-xl border border-emerald-300/40 shadow-lg cursor-zoom-in" />
                 </div>
-                <div class="text-xs sm:text-sm text-emerald-100">
-                  <strong class="text-cyan-300">[B] </strong><span id="eventOutcomeBText"></span>
+                <div id="eventOutcomeTextRows" class="space-y-2">
+                  <div class="text-xs sm:text-sm text-emerald-100">
+                    <strong class="text-sky-300">[A] </strong><span id="eventOutcomeAText"></span>
+                  </div>
+                  <div class="text-xs sm:text-sm text-emerald-100">
+                    <strong class="text-cyan-300">[B] </strong><span id="eventOutcomeBText"></span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -297,11 +316,15 @@
             <h2 data-i18n="shop_heading" class="font-fantasy text-2xl font-bold text-white">冰港道具商店與工匠坊 (Item Shop)</h2>
             <p data-i18n="shop_sub" class="text-xs text-sky-200/80">選擇購買角色後，系統將自動比對該角色金幣與冰港共用資源庫存，亮起可購買/打造之道具。</p>
           </div>
-          <!-- Active Buyer Character Selector -->
+          <!-- Active Buyer Character Selector & Verified Sheet Import -->
           <div class="flex flex-wrap items-center gap-3 ice-subcard px-3.5 py-2.5 rounded-xl">
             <label data-i18n="shop_buyer_lbl" class="text-xs font-bold text-cyan-300">購買角色：</label>
             <select id="shopCharSelect" onchange="renderShop()" class="ice-input rounded-lg px-3 py-1.5 text-sm font-semibold"></select>
             <span id="shopBuyerGoldBadge" class="px-2.5 py-1 rounded-lg bg-amber-400/20 border border-amber-400/30 text-amber-200 text-xs font-bold">Gold: 0</span>
+            <label class="cursor-pointer px-2.5 py-1.5 rounded-lg bg-emerald-600/25 hover:bg-emerald-600/40 border border-emerald-400/40 text-emerald-200 text-xs font-semibold transition" title="匯入已編輯的商店道具 CSV 或 JSON 檔案">
+              📥 匯入驗證表 (CSV)
+              <input type="file" accept=".csv,.json" onchange="importVerifiedShopFile(event)" class="hidden" />
+            </label>
           </div>
         </div>
 
@@ -449,6 +472,27 @@
     <div class="max-w-lg w-full flex flex-col items-center gap-3" onclick="event.stopPropagation()">
       <img id="lightboxImg" src="" alt="Card Preview" class="max-h-[82vh] w-auto rounded-2xl border-2 border-sky-300/50 shadow-2xl" />
       <button onclick="closeModal('lightboxModal')" class="px-5 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold">關閉預覽 (Close)</button>
+    </div>
+  </div>
+
+  <!-- Quick Section Lookup Modal -->
+  <div id="sectionLookupModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="ice-card rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col border border-cyan-300/45 shadow-2xl">
+      <div class="p-5 border-b border-sky-300/15 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">Section Book 劇本章節速查</span>
+          <h3 id="sectionModalTitle" class="font-fantasy text-xl font-bold text-white mt-0.5">Section</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <input id="sectionModalSearchInput" type="text" placeholder="輸入章節如 14.1, 68.5..." onkeydown="if(event.key==='Enter') lookupSectionById(this.value)" class="ice-input rounded-lg px-3 py-1.5 text-xs sm:text-sm w-40 font-bold" />
+          <button onclick="lookupSectionById(document.getElementById('sectionModalSearchInput').value)" class="ice-btn-primary px-3 py-1.5 rounded-lg text-xs font-bold">跳轉</button>
+          <button onclick="closeModal('sectionLookupModal')" class="text-sky-200 hover:text-white text-xl px-2">✕</button>
+        </div>
+      </div>
+      <div id="sectionModalBody" class="p-5 overflow-y-auto space-y-4 text-sm"></div>
+      <div class="p-4 border-t border-sky-300/15 flex justify-end bg-[#04101e]/70 rounded-b-2xl">
+        <button onclick="closeModal('sectionLookupModal')" class="ice-btn-primary px-5 py-2 rounded-xl text-xs font-semibold">關閉 (Close)</button>
+      </div>
     </div>
   </div>
 
@@ -851,6 +895,24 @@
       mapImage: "https://raw.githubusercontent.com/any2cards/worldhaven/master/images/world-map/frosthaven/fh-frosthaven-map.png",
       classes: [], items: {}, shopItems: [], personalQuests: {}, pets: [], buildings: [], events: {}, scenarios: [], puzzles: []
     };
+    const SECTIONS_DB = window.FH_SECTIONS || {};
+    const SCENARIOS_FULL_DB = window.FH_SCENARIOS || [];
+    const PUZZLES_BOOK_DB = window.FH_PUZZLES || { pageImages: {}, spreads: [] };
+
+    // Merge full scenario story texts into GD.scenarios if available
+    if (SCENARIOS_FULL_DB.length && GD.scenarios) {
+      const fullMap = {};
+      SCENARIOS_FULL_DB.forEach(s => { fullMap[String(s.num)] = s; });
+      GD.scenarios.forEach(sc => {
+        const f = fullMap[String(sc.num)];
+        if (f) {
+          if (f.storyEn) sc.storyEn = f.storyEn;
+          if (f.storyZh) sc.storyZh = f.storyZh;
+          if (f.introEn) sc.introEn = f.introEn;
+          if (f.introZh) sc.introZh = f.introZh;
+        }
+      });
+    }
 
     const firebaseConfig = {
       apiKey: "AIzaSyB_1WpQBwBDeDXxpVBZPW9HRvAfPPrHYI8",
@@ -872,6 +934,17 @@
     let activePerksCharId = null;
     let modalTempItems = [];
     let stableShowBack = false;
+    let forceShowEventCard = false;
+
+    const XP_THRESHOLDS = [0, 45, 95, 150, 210, 275, 345, 420, 500];
+    function calcLevelFromXp(xp) {
+      const val = Number(xp) || 0;
+      let lvl = 1;
+      for (let i = 0; i < XP_THRESHOLDS.length; i++) {
+        if (val >= XP_THRESHOLDS[i]) lvl = i + 1;
+      }
+      return Math.min(9, Math.max(1, lvl));
+    }
 
     const I18N = {
       zh: {
@@ -900,7 +973,7 @@
         reveal_vote_btn: "公開投票與結果",
         reset_vote_btn: "重置投票",
         event_outcome_lbl: "選項結果 (Outcomes)",
-        outcome_locked_hint: "投票結束並點擊「公開投票與結果」後顯示選項結果文字。",
+        outcome_locked_hint: "投票結束並點擊「公開投票與結果」後顯示選項結果文字與背面卡圖。",
         outpost_snapshot_title: "冰港資源速覽",
         manage_res_btn: "管理全部資源與建築 →",
         active_party_title: "現役傭兵小隊",
@@ -908,13 +981,13 @@
         scratchpad_title: "冒險日誌與備忘錄",
         save_notes_btn: "儲存筆記",
         roster_heading: "傭兵角色名冊",
-        roster_sub: "支援一鍵增減經驗值/金幣、互動式專精勾選表、個人任務隱私切換，以及指定事件投票輪空角色。",
+        roster_sub: "自動依 XP 計算等級 (0/45/95/150/210/275/345/420/500)，支援本場 +XP/+Gold 快速加總與專精勾選。",
         add_char_btn: "+ 新增角色",
         shop_heading: "冰港道具商店與工匠坊 (Item Shop)",
-        shop_sub: "選擇購買角色後，系統將自動比對該角色金幣與冰港共用資源庫存，亮起可購買/打造之道具。",
+        shop_sub: "自動計算前置裝備連鎖合成總成本 (如 Item-010 → Item-015)，支援一鍵打造與匯入驗證表格。",
         shop_buyer_lbl: "購買角色：",
         map_heading: "冰港世界地圖與劇本編年史",
-        map_sub: "已載入全部 138 個劇本 (#0–#137) 與您的最新通關進度。點擊地圖標記可閱讀/編輯故事或更新狀態。",
+        map_sub: "已載入全部 138 個劇本 (#0–#137) 與完整劇本故事。點擊地圖標記可閱讀故事或更新狀態。",
         add_scen_btn: "+ 新增 / 編輯劇本",
         status_cleared: "已通關 (Cleared)",
         status_unlocked: "已解鎖 (Unlocked)",
@@ -922,7 +995,7 @@
         status_locked: "未解鎖 (Locked)",
         scen_dir_title: "劇本總覽目錄 (#0 – #137)",
         outpost_heading: "冰港哨站與資源庫存",
-        outpost_sub: "點擊 + / - 即時同步所有隊友畫面上的城市資源與草藥。",
+        outpost_sub: "點擊 + / - 即時同步城市資源與草藥；當資源足夠時，建築卡片將亮起綠色升級按鈕。",
         core_res_title: "基礎建材與哨站指標",
         herbs_title: "煉金草藥庫存",
         buildings_title: "已建造與升級建築",
@@ -930,7 +1003,7 @@
         stables_heading: "獸欄 (Stables) — 已捕獲怪物圖鑑",
         stables_sub: "亮起代表已捕獲，暗淡代表尚未捕獲。點擊任意怪物卡即可切換捕獲狀態，或點擊翻面查看能力卡。",
         puzzle_heading: "謎題書進度與解答 (Puzzle Book)",
-        puzzle_sub: "僅顯示至目前最新未解開的謎題頁（防劇透）。輸入正確章節編號即可解鎖結局並開啟下一頁！"
+        puzzle_sub: "顯示謎題書原版掃描頁面與雙語線索。輸入正確章節編號即可解鎖結局並開啟下一頁！"
       },
       en: {
         edit: "Edit",
@@ -966,13 +1039,13 @@
         scratchpad_title: "Campaign Scratchpad & Log",
         save_notes_btn: "Save Notes",
         roster_heading: "Mercenary Roster",
-        roster_sub: "Quick +/- XP & Gold, interactive Perk checkboxes, PQ privacy toggle, and non-voter selector.",
+        roster_sub: "Auto-calculates Level from XP (0/45/95/150/210/275/345/420/500), plus session +XP/+Gold adder and Perk checklists.",
         add_char_btn: "+ Add Character",
         shop_heading: "Frosthaven Item Shop & Craftsman",
-        shop_sub: "Select a character to see which unlocked items can be purchased or crafted using their Gold and shared City Resources.",
+        shop_sub: "Automatically calculates chained prerequisite item costs (e.g. Item-010 → Item-015) and supports CSV import.",
         shop_buyer_lbl: "Active Buyer: ",
         map_heading: "Frosthaven World Map & Scenario Chronicles",
-        map_sub: "All 138 scenarios (#0–#137) synced with your progress. Click any pin to read/add story or update status.",
+        map_sub: "All 138 scenarios (#0–#137) with full scenario book text. Click any pin to read story or update status.",
         add_scen_btn: "+ Add / Edit Scenario",
         status_cleared: "Cleared",
         status_unlocked: "Unlocked",
@@ -980,7 +1053,7 @@
         status_locked: "Locked",
         scen_dir_title: "Scenario Directory (#0 – #137)",
         outpost_heading: "Frosthaven Outpost & Supply",
-        outpost_sub: "Use + and - buttons to update shared city resources and herbs in real time.",
+        outpost_sub: "Update shared city resources and herbs; green Upgrade buttons light up automatically when upgrade costs are met.",
         core_res_title: "Outpost Materials & Metrics",
         herbs_title: "Alchemy Herb Supply",
         buildings_title: "Built & Upgraded Structures",
@@ -988,7 +1061,7 @@
         stables_heading: "Stables — Captured Monsters Gallery",
         stables_sub: "Bright cards are captured; dimmed cards are uncaptured. Click any monster card to toggle capture status.",
         puzzle_heading: "Puzzle Book Progress & Solutions",
-        puzzle_sub: "Shows pages up to the latest unresolved puzzle. Enter the section number answer to unlock the conclusion and next page!"
+        puzzle_sub: "Displays official Puzzle Book page scans and bilingual clues. Enter the section number answer to unlock the next spread!"
       }
     };
 
@@ -1010,6 +1083,25 @@
       Rockroot: { zh: "岩根 (Rockroot)", en: "Rockroot" },
       Snowthistle: { zh: "雪薊 (Snowthistle)", en: "Snowthistle" }
     };
+
+    function getResourceSvg(key) {
+      const svgs = {
+        Lumber: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-400 shrink-0"><rect x="3" y="7" width="18" height="4" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/><rect x="5" y="13" width="14" height="4" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Metal: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-300 shrink-0"><polygon points="6,16 9,8 15,8 18,16" stroke="currentColor" stroke-width="1.8" fill="none"/><line x1="4" y1="16" x2="20" y2="16" stroke="currentColor" stroke-width="1.8"/></svg>`,
+        Hide: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-orange-300 shrink-0"><path d="M7 4l3 2h4l3-2 2 4-2 3v7l-3 2h-4l-3-2v-7L5 8l2-4z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Morale: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-rose-400 shrink-0"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Defense: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-sky-400 shrink-0"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Inspiration: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-yellow-300 shrink-0"><path d="M12 3a6 6 0 00-3.5 10.9V17h7v-3.1A6 6 0 0012 3zm-2 17h4" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Prosperity: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-cyan-300 shrink-0"><polygon points="12,2 15,9 22,9 16.5,13.5 18.5,21 12,16.5 5.5,21 7.5,13.5 2,9 9,9" stroke="currentColor" stroke-width="1.7" fill="none"/></svg>`,
+        Arrowvine: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-lime-400 shrink-0"><path d="M6 18L18 6M13 6h5v5M7 13c3 0 5 2 5 5" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Axenut: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-300 shrink-0"><ellipse cx="12" cy="13" rx="5" ry="6" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M8 9c1-2 7-2 8 0M12 4v3" stroke="currentColor" stroke-width="1.8"/></svg>`,
+        Corpsecap: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-purple-300 shrink-0"><path d="M5 13a7 7 0 0114 0H5zm5 0v6h4v-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Flamefruit: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-orange-400 shrink-0"><path d="M12 3c3 4 5 6 5 10a5 5 0 01-10 0c0-3 2-5 3-7 0 2 1 3 2 3-1-2 0-4 0-6z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Rockroot: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-stone-300 shrink-0"><polygon points="7,6 17,6 20,13 15,19 9,19 4,13" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>`,
+        Snowthistle: `<svg viewBox="0 0 24 24" class="w-4 h-4 text-sky-200 shrink-0"><path d="M12 3v18M5 8l14 8M19 8L5 16" stroke="currentColor" stroke-width="1.8"/></svg>`
+      };
+      return svgs[key] || `<span class="w-2 h-2 rounded-full bg-cyan-300 inline-block"></span>`;
+    }
 
     function getClassSvg(classId) {
       const icons = {
@@ -1060,9 +1152,10 @@
       activeEvent: {
         code: "FH-WRE-01",
         revealed: false,
-        votes: {} // { charId: "A" | "B" }
+        votes: {}
       },
       customEvents: structuredClone(GD.events),
+      customItemCosts: {},
       unlockedItems: initialUnlockedItems,
       resources: {
         Lumber: 6,
@@ -1200,11 +1293,24 @@
           ...structuredClone(defaultState),
           ...remote,
           customEvents: { ...structuredClone(GD.events), ...(remote.customEvents || {}) },
+          customItemCosts: remote.customItemCosts || {},
           unlockedItems: { ...initialUnlockedItems, ...(remote.unlockedItems || {}) },
           scenarios: (remote.scenarios && remote.scenarios.length) ? remote.scenarios : structuredClone(GD.scenarios),
           pets: (remote.pets && remote.pets.length) ? remote.pets : structuredClone(GD.pets),
           puzzles: (remote.puzzles && remote.puzzles.length) ? remote.puzzles : structuredClone(GD.puzzles)
         };
+        // Ensure full scenario stories from FH_SCENARIOS are attached if remote lacks them
+        if (SCENARIOS_FULL_DB.length && state.scenarios) {
+          const fullMap = {};
+          SCENARIOS_FULL_DB.forEach(s => { fullMap[String(s.num)] = s; });
+          state.scenarios.forEach(sc => {
+            const f = fullMap[String(sc.num)];
+            if (f) {
+              if (!sc.storyEn && f.storyEn) sc.storyEn = f.storyEn;
+              if (!sc.storyZh && f.storyZh) sc.storyZh = f.storyZh;
+            }
+          });
+        }
         renderAll();
         setSyncBadge(lang === "zh" ? "雲端已即時同步" : "Live Synced", "text-emerald-300");
       } else {
@@ -1270,7 +1376,74 @@
       renderPuzzles();
     }
 
-    // ==================== 1. OVERVIEW: TEXT EVENT & 3-VOTER SYSTEM ====================
+    // ==================== 0. QUICK SECTION LOOKUP ====================
+    window.lookupSectionById = (rawVal) => {
+      const q = (rawVal !== undefined ? rawVal : document.getElementById("quickSectionInput").value).trim();
+      if (!q) return;
+      document.getElementById("sectionModalSearchInput").value = q;
+      const bodyEl = document.getElementById("sectionModalBody");
+      const titleEl = document.getElementById("sectionModalTitle");
+
+      // Exact section match first (e.g., "14.1", "68.5")
+      const exact = SECTIONS_DB[q];
+      if (exact) {
+        titleEl.textContent = `Section ${exact.id} • ${lang === "zh" ? (exact.titleZh || exact.title) : exact.title}`;
+        const scenTag = exact.scenarioNum
+          ? `<span class="px-2.5 py-0.5 rounded bg-amber-400/20 border border-amber-400/35 text-amber-200 text-xs font-bold">Scenario #${esc(exact.scenarioNum)}</span>`
+          : "";
+        bodyEl.innerHTML = `
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded bg-cyan-500/20 border border-cyan-400/35 text-cyan-200 text-xs font-bold">${esc(exact.title)}</span>
+            ${exact.titleZh && exact.titleZh !== exact.title ? `<span class="px-2.5 py-0.5 rounded bg-sky-500/20 text-sky-200 text-xs font-bold">${esc(exact.titleZh)}</span>` : ""}
+            ${scenTag}
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="ice-subcard p-4 rounded-xl space-y-1.5">
+              <div class="text-xs font-bold text-cyan-300 uppercase tracking-wider">English Original</div>
+              <div class="text-xs sm:text-sm text-sky-50 whitespace-pre-line leading-relaxed">${esc(exact.enText || "")}</div>
+            </div>
+            <div class="ice-subcard p-4 rounded-xl space-y-1.5">
+              <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider">繁體中文對照 (Traditional Chinese)</div>
+              <div class="text-xs sm:text-sm text-emerald-50 whitespace-pre-line leading-relaxed">${esc(exact.zhText || exact.enText || "")}</div>
+            </div>
+          </div>
+        `;
+        showModal("sectionLookupModal");
+        return;
+      }
+
+      // Otherwise keyword/prefix search across SECTIONS_DB
+      const ql = q.toLowerCase();
+      const matches = Object.values(SECTIONS_DB).filter(s =>
+        s.id.startsWith(ql) ||
+        (s.title || "").toLowerCase().includes(ql) ||
+        (s.titleZh || "").toLowerCase().includes(ql) ||
+        (s.enText || "").toLowerCase().includes(ql)
+      ).slice(0, 15);
+
+      titleEl.textContent = lang === "zh" ? `章節搜尋結果：「${q}」 (${matches.length})` : `Section Search: "${q}" (${matches.length})`;
+      if (!matches.length) {
+        bodyEl.innerHTML = `<p class="text-sm text-sky-300/80">${lang === "zh" ? `找不到章節「${esc(q)}」。請輸入完整章節編號（例如 2.1、14.1、68.5）。` : `No section found for "${esc(q)}".`}</p>`;
+      } else {
+        bodyEl.innerHTML = matches.map(m => `
+          <div onclick="lookupSectionById('${esc(m.id)}')" class="cursor-pointer ice-subcard hover:border-cyan-300/60 p-3.5 rounded-xl transition">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="font-bold text-cyan-300 text-sm">Section ${esc(m.id)} — ${esc(lang === "zh" ? (m.titleZh || m.title) : m.title)}</span>
+              <span class="text-xs text-sky-300/70">點擊展開 →</span>
+            </div>
+            <p class="text-xs text-sky-100/80 line-clamp-2">${esc(m.enText || "")}</p>
+          </div>
+        `).join("");
+      }
+      showModal("sectionLookupModal");
+    };
+
+    // ==================== 1. OVERVIEW: TEXT & CARD IMAGE EVENT + 3-VOTER SYSTEM ====================
+    window.toggleEventCardImage = () => {
+      forceShowEventCard = !forceShowEventCard;
+      renderEventVoting();
+    };
+
     function renderEventVoting() {
       const evState = state.activeEvent || { code: "FH-WRE-01", revealed: false, votes: {} };
       const code = (evState.code || "FH-WRE-01").toUpperCase();
@@ -1279,30 +1452,68 @@
       const typeLabel = lang === "zh" ? (evData.typeZh || code) : (evData.typeEn || code);
       document.getElementById("activeEventHeader").textContent = `${code} • ${typeLabel}`;
 
-      const storyText = lang === "zh"
-        ? (evData.storyZh || evData.storyEn || `【${code}】尚未輸入此事件的故事譯文。請點擊右上角「✏️ 編輯事件文字」貼上或輸入故事與選項！`)
-        : (evData.storyEn || evData.storyZh || `[${code}] Story text not entered yet. Click '✏️ Edit Event Text' above to paste or enter the narrative.`);
-      document.getElementById("eventStoryTextBox").textContent = storyText;
+      const hasStoryText = !!(evData.storyZh || evData.storyEn);
+      const frontImgBox = document.getElementById("eventFrontImageBox");
+      const frontImgEl = document.getElementById("eventFrontCardImg");
+      const storyBox = document.getElementById("eventStoryTextBox");
+
+      // Automatically display Front Event Card Image when text is not populated (or when toggled on)
+      if ((!hasStoryText || forceShowEventCard) && evData.front) {
+        frontImgEl.src = evData.front;
+        frontImgBox.classList.remove("hidden");
+      } else {
+        frontImgBox.classList.add("hidden");
+      }
+
+      if (hasStoryText) {
+        storyBox.classList.remove("hidden");
+        storyBox.textContent = lang === "zh"
+          ? (evData.storyZh || evData.storyEn)
+          : (evData.storyEn || evData.storyZh);
+      } else if (evData.front) {
+        storyBox.classList.add("hidden");
+      } else {
+        storyBox.classList.remove("hidden");
+        storyBox.textContent = lang === "zh"
+          ? `【${code}】尚未輸入此事件的故事譯文。請點擊右上角「✏️ 編輯事件文字」貼上或輸入故事與選項！`
+          : `[${code}] Story text not entered yet. Click '✏️ Edit Event Text' above to paste or enter the narrative.`;
+      }
 
       document.getElementById("eventOptionAText").textContent = lang === "zh"
-        ? (evData.optAZh || evData.optAEn || "選項 A")
-        : (evData.optAEn || evData.optAZh || "Option A");
+        ? (evData.optAZh || evData.optAEn || "選項 A (詳見卡面)")
+        : (evData.optAEn || evData.optAZh || "Option A (See Card)");
       document.getElementById("eventOptionBText").textContent = lang === "zh"
-        ? (evData.optBZh || evData.optBEn || "選項 B")
-        : (evData.optBEn || evData.optBZh || "Option B");
+        ? (evData.optBZh || evData.optBEn || "選項 B (詳見卡面)")
+        : (evData.optBEn || evData.optBZh || "Option B (See Card)");
 
-      // Outcomes
+      // Outcomes (Show Back Card Image automatically when outcome text is empty!)
       const lockedBanner = document.getElementById("eventOutcomeLockedBanner");
       const revealedBox = document.getElementById("eventOutcomeRevealedBox");
+      const backImgBox = document.getElementById("eventBackImageBox");
+      const backImgEl = document.getElementById("eventBackCardImg");
+      const outcomeTextRows = document.getElementById("eventOutcomeTextRows");
+
       if (evState.revealed) {
         lockedBanner.classList.add("hidden");
         revealedBox.classList.remove("hidden");
-        document.getElementById("eventOutcomeAText").textContent = lang === "zh"
-          ? (evData.resAZh || evData.resAEn || "（尚未填寫選項 A 結果，可點擊編輯事件文字補充）")
-          : (evData.resAEn || evData.resAZh || "(Outcome A text not recorded yet)");
-        document.getElementById("eventOutcomeBText").textContent = lang === "zh"
-          ? (evData.resBZh || evData.resBEn || "（尚未填寫選項 B 結果，可點擊編輯事件文字補充）")
-          : (evData.resBEn || evData.resBZh || "(Outcome B text not recorded yet)");
+        const hasOutcomeText = !!(evData.resAZh || evData.resAEn || evData.resBZh || evData.resBEn);
+        if ((!hasOutcomeText || forceShowEventCard) && evData.back) {
+          backImgEl.src = evData.back;
+          backImgBox.classList.remove("hidden");
+        } else {
+          backImgBox.classList.add("hidden");
+        }
+        if (hasOutcomeText) {
+          outcomeTextRows.classList.remove("hidden");
+          document.getElementById("eventOutcomeAText").textContent = lang === "zh"
+            ? (evData.resAZh || evData.resAEn || "")
+            : (evData.resAEn || evData.resAZh || "");
+          document.getElementById("eventOutcomeBText").textContent = lang === "zh"
+            ? (evData.resBZh || evData.resBEn || "")
+            : (evData.resBEn || evData.resBZh || "");
+        } else {
+          outcomeTextRows.classList.add("hidden");
+        }
       } else {
         lockedBanner.classList.remove("hidden");
         revealedBox.classList.add("hidden");
@@ -1455,7 +1666,7 @@
       persistState();
     };
 
-    // ==================== 2. CHARACTERS: +/- XP & GOLD, TEXT PERKS, PQ STEPPER, ICONS ====================
+    // ==================== 2. CHARACTERS: AUTO-LEVEL FROM XP & SESSION +XP/+GOLD ADDER ====================
     function renderCharacters() {
       const chars = state.characters || [];
       const active = chars.filter(c => !c.retired);
@@ -1493,6 +1704,9 @@
         const clsName = lang === "zh" ? `${clsObj.zh} (${clsObj.en})` : `${clsObj.en} (${clsObj.zh})`;
         const perkCount = (c.checkedPerks || []).length;
         const itemNums = c.itemNums || [];
+        const nextXp = c.level < 9 ? XP_THRESHOLDS[c.level] : 500;
+        const prevXp = XP_THRESHOLDS[Math.max(0, c.level - 1)];
+        const xpPct = c.level >= 9 ? 100 : Math.min(100, Math.max(0, Math.round(((c.xp - prevXp) / Math.max(1, nextXp - prevXp)) * 100)));
 
         const itemsHtml = itemNums.length ? itemNums.map(num => {
           const it = GD.items[String(num).toLowerCase()];
@@ -1509,7 +1723,6 @@
 
         return `
           <div class="ice-card rounded-2xl p-5 space-y-3.5 ${c.retired ? 'opacity-60' : ''} ${c.abstainVote ? 'border-amber-400/45' : ''}">
-            <!-- Top Row: Character Portrait Picture + Class Icon + Perk Count Badge + Edit -->
             <div class="flex items-start justify-between gap-3">
               <div class="flex items-center gap-3">
                 <div class="relative shrink-0">
@@ -1543,30 +1756,55 @@
               <button onclick="openCharModal('${esc(c.id)}')" class="px-3 py-1 rounded-lg bg-sky-900/70 hover:bg-sky-800 border border-sky-400/30 text-sky-200 text-xs font-medium shrink-0">${I18N[lang].edit}</button>
             </div>
 
-            <!-- Interactive XP & Gold Up/Down Steppers -->
-            <div class="grid grid-cols-3 gap-2.5 text-center ice-subcard p-2.5 rounded-xl text-xs">
-              <div class="flex flex-col items-center justify-center">
-                <span class="text-sky-300/75 text-[11px]">Level</span>
-                <div class="flex items-center gap-1.5 mt-0.5">
-                  <button onclick="adjustCharStat('${esc(c.id)}', 'level', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-sky-200 font-bold">▼</button>
-                  <strong class="text-white text-sm w-5">${c.level}</strong>
-                  <button onclick="adjustCharStat('${esc(c.id)}', 'level', 1)" class="w-6 h-6 rounded bg-sky-700 hover:bg-sky-600 text-white font-bold">▲</button>
+            <!-- Interactive Level (Auto-calculated from XP), XP & Gold + Session Adder -->
+            <div class="ice-subcard p-3 rounded-xl space-y-2.5 text-xs">
+              <div class="grid grid-cols-3 gap-2.5 text-center">
+                <div class="flex flex-col items-center justify-center">
+                  <span class="text-sky-300/75 text-[11px]">Level (自動計算)</span>
+                  <div class="flex items-center gap-1.5 mt-0.5">
+                    <button onclick="adjustCharStat('${esc(c.id)}', 'level', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-sky-200 font-bold">▼</button>
+                    <strong class="text-cyan-300 text-sm w-5">${c.level}</strong>
+                    <button onclick="adjustCharStat('${esc(c.id)}', 'level', 1)" class="w-6 h-6 rounded bg-sky-700 hover:bg-sky-600 text-white font-bold">▲</button>
+                  </div>
+                </div>
+                <div class="flex flex-col items-center justify-center">
+                  <span class="text-sky-300/75 text-[11px]">Total XP</span>
+                  <div class="flex items-center gap-1.5 mt-0.5">
+                    <button onclick="adjustCharStat('${esc(c.id)}', 'xp', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-sky-200 font-bold">▼</button>
+                    <strong class="text-white text-sm min-w-[2.2rem]">${c.xp}</strong>
+                    <button onclick="adjustCharStat('${esc(c.id)}', 'xp', 1)" class="w-6 h-6 rounded bg-sky-700 hover:bg-sky-600 text-white font-bold">▲</button>
+                  </div>
+                </div>
+                <div class="flex flex-col items-center justify-center">
+                  <span class="text-amber-300/80 text-[11px]">Total Gold</span>
+                  <div class="flex items-center gap-1.5 mt-0.5">
+                    <button onclick="adjustCharStat('${esc(c.id)}', 'gold', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-amber-200 font-bold">▼</button>
+                    <strong class="text-amber-300 text-sm min-w-[2.2rem]">${c.gold}</strong>
+                    <button onclick="adjustCharStat('${esc(c.id)}', 'gold', 1)" class="w-6 h-6 rounded bg-amber-600/80 hover:bg-amber-500 text-white font-bold">▲</button>
+                  </div>
                 </div>
               </div>
-              <div class="flex flex-col items-center justify-center">
-                <span class="text-sky-300/75 text-[11px]">XP</span>
-                <div class="flex items-center gap-1.5 mt-0.5">
-                  <button onclick="adjustCharStat('${esc(c.id)}', 'xp', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-sky-200 font-bold">▼</button>
-                  <strong class="text-white text-sm min-w-[2rem]">${c.xp}</strong>
-                  <button onclick="adjustCharStat('${esc(c.id)}', 'xp', 1)" class="w-6 h-6 rounded bg-sky-700 hover:bg-sky-600 text-white font-bold">▲</button>
+
+              <!-- XP Progress Bar to Next Level -->
+              <div class="space-y-1">
+                <div class="flex justify-between text-[10px] text-sky-300/80">
+                  <span>${c.level < 9 ? (lang === "zh" ? `距離 Lvl ${c.level + 1} 還差 ${Math.max(0, nextXp - c.xp)} XP` : `${Math.max(0, nextXp - c.xp)} XP to Lvl ${c.level + 1}`) : "MAX LEVEL 9"}</span>
+                  <span>${c.xp} / ${nextXp} XP</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-900 rounded-full overflow-hidden">
+                  <div class="h-full bg-gradient-to-r from-sky-400 to-cyan-300 transition-all" style="width: ${xpPct}%"></div>
                 </div>
               </div>
-              <div class="flex flex-col items-center justify-center">
-                <span class="text-amber-300/80 text-[11px]">Gold</span>
-                <div class="flex items-center gap-1.5 mt-0.5">
-                  <button onclick="adjustCharStat('${esc(c.id)}', 'gold', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-amber-200 font-bold">▼</button>
-                  <strong class="text-amber-300 text-sm min-w-[2rem]">${c.gold}</strong>
-                  <button onclick="adjustCharStat('${esc(c.id)}', 'gold', 1)" class="w-6 h-6 rounded bg-amber-600/80 hover:bg-amber-500 text-white font-bold">▲</button>
+
+              <!-- Session +XP / +Gold Quick Adder -->
+              <div class="pt-2 border-t border-sky-300/15 flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold text-cyan-200">${lang === "zh" ? "本場結算增加：" : "Session Gain:"}</span>
+                <div class="flex items-center gap-1.5">
+                  <input id="addXpInput_${esc(c.id)}" type="number" placeholder="+XP" class="ice-input w-16 rounded-lg px-2 py-1 text-xs text-center font-bold" />
+                  <input id="addGoldInput_${esc(c.id)}" type="number" placeholder="+Gold" class="ice-input w-16 rounded-lg px-2 py-1 text-xs text-center font-bold text-amber-200" />
+                  <button onclick="applySessionGain('${esc(c.id)}')" class="ice-btn-primary px-2.5 py-1 rounded-lg text-xs font-bold transition">
+                    + ${lang === "zh" ? "加入" : "Add"}
+                  </button>
                 </div>
               </div>
             </div>
@@ -1607,6 +1845,28 @@
       const minVal = field === "level" ? 1 : 0;
       const maxVal = field === "level" ? 9 : 9999;
       c[field] = Math.min(maxVal, Math.max(minVal, (Number(c[field]) || 0) + delta));
+      if (field === "xp") {
+        c.level = calcLevelFromXp(c.xp);
+      }
+      renderAll();
+      persistState();
+    };
+
+    window.applySessionGain = (charId) => {
+      const c = state.characters.find(x => x.id === charId);
+      if (!c) return;
+      const xpInp = document.getElementById(`addXpInput_${charId}`);
+      const goldInp = document.getElementById(`addGoldInput_${charId}`);
+      const addXp = Number(xpInp?.value) || 0;
+      const addGold = Number(goldInp?.value) || 0;
+      if (addXp === 0 && addGold === 0) return;
+
+      c.xp = Math.max(0, (Number(c.xp) || 0) + addXp);
+      c.gold = Math.max(0, (Number(c.gold) || 0) + addGold);
+      c.level = calcLevelFromXp(c.xp);
+
+      if (xpInp) xpInp.value = "";
+      if (goldInp) goldInp.value = "";
       renderAll();
       persistState();
     };
@@ -1631,7 +1891,6 @@
       const target = state.characters.find(x => x.id === charId);
       if (!target) return;
       const newVal = !target.abstainVote;
-      // Ensure only 1 character is marked abstainVote at a time
       state.characters.forEach(c => { c.abstainVote = false; });
       target.abstainVote = newVal;
       renderAll();
@@ -1688,35 +1947,92 @@
       persistState();
     };
 
-    // ==================== 3. ITEM SHOP TAB ====================
-    function canAffordItem(item, buyerChar) {
+    // ==================== 3. ITEM SHOP WITH RECURSIVE CHAINED COST CALCULATOR ====================
+    function getEffectiveItemCost(itemNum) {
+      const key = String(itemNum).padStart(3, "0");
+      if (state.customItemCosts && state.customItemCosts[key]) {
+        return state.customItemCosts[key];
+      }
+      const it = GD.items[key] || GD.items[String(itemNum).toLowerCase()];
+      return (it && it.cost) ? it.cost : { gold: 0, res: {}, herbs: {} };
+    }
+
+    function getChainedItemCost(itemNum, buyerChar = null) {
+      const visited = new Set();
+      const total = { gold: 0, res: {}, herbs: {} };
+      const chain = [];
+      const directCost = getEffectiveItemCost(itemNum);
+
+      // Check if buyer directly owns the immediate prerequisite item
+      const ownsImmediateReq = !!(directCost.reqItem && buyerChar && (buyerChar.itemNums || []).includes(directCost.reqItem));
+
+      function accumulate(numStr) {
+        const clean = String(numStr).replace(/^item-/i, "").padStart(3, "0");
+        if (visited.has(clean)) return;
+        visited.add(clean);
+        chain.unshift(clean);
+        const c = getEffectiveItemCost(clean);
+        total.gold += (Number(c.gold) || 0);
+        for (const [rk, rv] of Object.entries(c.res || {})) {
+          if (rv > 0) total.res[rk] = (total.res[rk] || 0) + Number(rv);
+        }
+        for (const [hk, hv] of Object.entries(c.herbs || {})) {
+          if (hv > 0) total.herbs[hk] = (total.herbs[hk] || 0) + Number(hv);
+        }
+        if (c.reqItem) {
+          accumulate(c.reqItem);
+        }
+      }
+
+      accumulate(itemNum);
+      return { directCost, totalCost: total, chain, ownsImmediateReq };
+    }
+
+    function canAffordCostBundle(costObj, buyerChar) {
       if (!buyerChar) return false;
-      const cost = item.cost || { gold: 0, res: {}, herbs: {} };
-      if ((buyerChar.gold || 0) < (cost.gold || 0)) return false;
-      for (const [rKey, rAmt] of Object.entries(cost.res || {})) {
+      if ((buyerChar.gold || 0) < (costObj.gold || 0)) return false;
+      for (const [rKey, rAmt] of Object.entries(costObj.res || {})) {
         if ((state.resources[rKey] || 0) < rAmt) return false;
       }
-      for (const [hKey, hAmt] of Object.entries(cost.herbs || {})) {
+      for (const [hKey, hAmt] of Object.entries(costObj.herbs || {})) {
         if ((state.herbs[hKey] || 0) < hAmt) return false;
-      }
-      if (cost.reqItem && !(buyerChar.itemNums || []).includes(cost.reqItem)) {
-        return false;
       }
       return true;
     }
 
-    function formatItemCostBadge(item) {
-      const cost = item.cost || { gold: 0, res: {}, herbs: {} };
+    function canAffordItem(item, buyerChar) {
+      if (!buyerChar) return false;
+      const { directCost, totalCost, ownsImmediateReq } = getChainedItemCost(item.num, buyerChar);
+      if (ownsImmediateReq) {
+        return canAffordCostBundle(directCost, buyerChar);
+      }
+      return canAffordCostBundle(totalCost, buyerChar);
+    }
+
+    function formatCostObjText(costObj) {
       const parts = [];
-      if (cost.gold > 0) parts.push(`${cost.gold} Gold`);
-      for (const [k, v] of Object.entries(cost.res || {})) {
+      if (costObj.gold > 0) parts.push(`${costObj.gold} Gold`);
+      for (const [k, v] of Object.entries(costObj.res || {})) {
         if (v > 0) parts.push(`${v} ${lang === "zh" ? RES_LABELS[k]?.zh.split(" ")[0] : k}`);
       }
-      for (const [k, v] of Object.entries(cost.herbs || {})) {
+      for (const [k, v] of Object.entries(costObj.herbs || {})) {
         if (v > 0) parts.push(`${v} ${lang === "zh" ? HERB_LABELS[k]?.zh.split(" ")[0] : k}`);
       }
-      if (cost.reqItem) parts.push(`+ #${cost.reqItem}`);
       return parts.length ? parts.join(" + ") : (lang === "zh" ? "免費 / 特殊解鎖" : "Free / Special");
+    }
+
+    function formatItemCostBadge(item, buyerChar) {
+      const { directCost, totalCost, chain, ownsImmediateReq } = getChainedItemCost(item.num, buyerChar);
+      if (chain.length <= 1) {
+        return formatCostObjText(directCost);
+      }
+      const chainLabel = chain.map(n => `#${n}`).join(" → ");
+      const directStr = formatCostObjText(directCost);
+      const totalStr = formatCostObjText(totalCost);
+      if (ownsImmediateReq) {
+        return `${lang === "zh" ? "升級價" : "Upgrade"} (含 #${directCost.reqItem}): ${directStr} | ${lang === "zh" ? "全套總計" : "Full Total"}: ${totalStr}`;
+      }
+      return `${lang === "zh" ? "全套合成總計" : "Total Craft"} (${chainLabel}): ${totalStr}`;
     }
 
     window.renderShop = () => {
@@ -1731,12 +2047,12 @@
         ? `${buyer.name} Gold: ${buyer.gold}`
         : "Gold: 0";
 
-      // City Supply Bar
+      // City Supply Bar with Icons
       const resStrip = ["Lumber", "Metal", "Hide"].map(k =>
-        `<span class="px-2.5 py-1 rounded-lg ice-subcard text-sky-200">${esc(RES_LABELS[k][lang])}: <strong class="text-white">${state.resources[k] || 0}</strong></span>`
+        `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg ice-subcard text-sky-200">${getResourceSvg(k)}${esc(RES_LABELS[k][lang])}: <strong class="text-white">${state.resources[k] || 0}</strong></span>`
       ).join("");
       const herbStrip = Object.keys(HERB_LABELS).map(h =>
-        `<span class="px-2.5 py-1 rounded-lg ice-subcard text-emerald-200">${esc(HERB_LABELS[h][lang].split(" ")[0])}: <strong class="text-white">${state.herbs[h] || 0}</strong></span>`
+        `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg ice-subcard text-emerald-200">${getResourceSvg(h)}${esc(HERB_LABELS[h][lang].split(" ")[0])}: <strong class="text-white">${state.herbs[h] || 0}</strong></span>`
       ).join("");
       document.getElementById("shopCitySupplyBar").innerHTML = resStrip + herbStrip;
 
@@ -1765,9 +2081,8 @@
         const isPurchasable = isUnlocked && canAffordItem(it, buyer);
         const title = lang === "zh" ? `#${it.num} ${it.zh}` : `#${it.num} ${it.en}`;
         const subTitle = lang === "zh" ? it.en : it.zh;
-        const costText = formatItemCostBadge(it);
+        const costText = formatItemCostBadge(it, buyer);
 
-        // Dim items that are not purchasable
         const cardVisualClass = isPurchasable
           ? "ice-card border-cyan-300/55 shadow-lg shadow-cyan-500/10"
           : "ice-card opacity-45 hover:opacity-85 transition";
@@ -1797,7 +2112,7 @@
             </div>
 
             <div class="pt-2 border-t border-sky-300/15 space-y-2">
-              <div class="text-[11px] font-semibold text-amber-200">${esc(costText)}</div>
+              <div class="text-[11px] font-semibold text-amber-200 leading-snug">${esc(costText)}</div>
               ${isUnlocked
                 ? `<button onclick="purchaseShopItem('${esc(it.num)}')" ${!isPurchasable ? "disabled" : ""}
                     class="w-full py-1.5 px-3 rounded-lg text-xs font-bold transition ${isPurchasable ? 'ice-btn-primary cursor-pointer' : 'bg-slate-800 text-slate-500 cursor-not-allowed'}">
@@ -1826,19 +2141,18 @@
       const it = GD.items[String(itemNum).toLowerCase()];
       if (!buyer || !it || !canAffordItem(it, buyer)) return;
 
-      const cost = it.cost || { gold: 0, res: {}, herbs: {} };
-      // Deduct Gold from character
-      buyer.gold = Math.max(0, (buyer.gold || 0) - (cost.gold || 0));
-      // Deduct Lumber, Metal, Hide, Herbs from shared city resources
-      for (const [rKey, rAmt] of Object.entries(cost.res || {})) {
+      const { directCost, totalCost, ownsImmediateReq } = getChainedItemCost(it.num, buyer);
+      const costToCharge = ownsImmediateReq ? directCost : totalCost;
+
+      buyer.gold = Math.max(0, (buyer.gold || 0) - (costToCharge.gold || 0));
+      for (const [rKey, rAmt] of Object.entries(costToCharge.res || {})) {
         state.resources[rKey] = Math.max(0, (state.resources[rKey] || 0) - rAmt);
       }
-      for (const [hKey, hAmt] of Object.entries(cost.herbs || {})) {
+      for (const [hKey, hAmt] of Object.entries(costToCharge.herbs || {})) {
         state.herbs[hKey] = Math.max(0, (state.herbs[hKey] || 0) - hAmt);
       }
-      // Replace prerequisite item if required
-      if (cost.reqItem && buyer.itemNums) {
-        const reqIdx = buyer.itemNums.indexOf(cost.reqItem);
+      if (ownsImmediateReq && directCost.reqItem && buyer.itemNums) {
+        const reqIdx = buyer.itemNums.indexOf(directCost.reqItem);
         if (reqIdx > -1) buyer.itemNums.splice(reqIdx, 1);
       }
       if (!buyer.itemNums) buyer.itemNums = [];
@@ -1849,6 +2163,66 @@
       alert(lang === "zh"
         ? `已為 ${buyer.name} 購買/打造「#${it.num} ${it.zh}」，並自動扣除所需金幣與城市資源！`
         : `Purchased/Crafted #${it.num} ${it.en} for ${buyer.name}!`);
+    };
+
+    // Import verified Shop CSV or JSON
+    window.importVerifiedShopFile = (event) => {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const text = e.target.result;
+          if (!state.customItemCosts) state.customItemCosts = {};
+          let updatedCount = 0;
+
+          if (file.name.endsWith(".json")) {
+            const parsed = JSON.parse(text);
+            Object.assign(state.customItemCosts, parsed);
+            updatedCount = Object.keys(parsed).length;
+          } else {
+            // Parse CSV rows matching fh-shop-items-verify format
+            const lines = text.split(/?
+/).filter(l => l.trim());
+            for (let i = 1; i < lines.length; i++) {
+              const cols = lines[i].split(",").map(c => c.replace(/^"|"$/g, "").trim());
+              const num = (cols[0] || "").replace(/^#/, "").padStart(3, "0");
+              if (!/^\d{3}$/.test(num)) continue;
+              const unlockedYes = (cols[4] || "").toLowerCase() === "yes";
+              if (unlockedYes) state.unlockedItems[num] = true;
+              const reqRaw = (cols[15] || "").replace(/^item-/i, "").trim();
+              const reqItem = reqRaw ? reqRaw.padStart(3, "0") : "";
+              state.customItemCosts[num] = {
+                gold: Number(cols[5]) || 0,
+                res: {
+                  Lumber: Number(cols[6]) || 0,
+                  Metal: Number(cols[7]) || 0,
+                  Hide: Number(cols[8]) || 0
+                },
+                herbs: {
+                  Arrowvine: Number(cols[9]) || 0,
+                  Axenut: Number(cols[10]) || 0,
+                  Corpsecap: Number(cols[11]) || 0,
+                  Flamefruit: Number(cols[12]) || 0,
+                  Rockroot: Number(cols[13]) || 0,
+                  Snowthistle: Number(cols[14]) || 0
+                },
+                ...(reqItem ? { reqItem } : {})
+              };
+              updatedCount++;
+            }
+          }
+          renderShop();
+          persistState();
+          alert(lang === "zh"
+            ? `✅ 成功匯入 ${updatedCount} 項商店道具價格與前置合成規則！`
+            : `✅ Imported ${updatedCount} verified shop items!`);
+        } catch (err) {
+          console.error(err);
+          alert("匯入失敗，請確認檔案為 CSV 或 JSON 格式。");
+        }
+      };
+      reader.readAsText(file);
     };
 
     // ==================== 4. STABLES (IMAGE-ONLY BRIGHT/DIM GRID) ====================
@@ -1887,14 +2261,16 @@
       persistState();
     };
 
-    // ==================== 5. PUZZLE BOOK (UP TO LATEST UNRESOLVED + ANSWER INPUT) ====================
+    // ==================== 5. PUZZLE BOOK (PDF PAGE IMAGES + ANSWER INPUT) ====================
     function renderPuzzles() {
       const allPuzzles = state.puzzles || [];
-      // Show all solved puzzles up to the FIRST unresolved/locked puzzle (hide subsequent locked puzzles)
       let firstUnresolvedIdx = allPuzzles.findIndex(p => p.status !== "solved");
       const visiblePuzzles = firstUnresolvedIdx === -1
         ? allPuzzles
         : allPuzzles.slice(0, firstUnresolvedIdx + 1);
+
+      const pageImgsMap = PUZZLES_BOOK_DB.pageImages || {};
+      const spreadsList = PUZZLES_BOOK_DB.spreads || [];
 
       document.getElementById("puzzlesList").innerHTML = visiblePuzzles.map((p, idx) => {
         const title = lang === "zh" ? `${p.zh} (${p.en})` : `${p.en} (${p.zh})`;
@@ -1902,17 +2278,38 @@
         const isSolved = p.status === "solved";
         const conclusion = lang === "zh" ? (p.conclusionZh || p.reward || "") : (p.conclusionEn || p.reward || "");
 
+        // Resolve page numbers for this spread
+        const pagesArr = (p.pages && p.pages.length)
+          ? p.pages
+          : (spreadsList[idx]?.pages || (String(p.page).match(/\d+/g) || []));
+
+        const pageThumbsHtml = pagesArr.map(pgNum => {
+          const imgSrc = pageImgsMap[String(pgNum)];
+          if (!imgSrc) return "";
+          return `
+            <div onclick="openImageLightbox('${imgSrc}')" title="點擊放大謎題書第 ${esc(pgNum)} 頁" class="cursor-zoom-in rounded-xl overflow-hidden border border-sky-300/30 bg-slate-950 relative group">
+              <img src="${imgSrc}" alt="Puzzle Book Page ${esc(pgNum)}" class="w-full h-48 object-cover group-hover:scale-105 transition" />
+              <span class="absolute bottom-1.5 right-1.5 px-2 py-0.5 rounded bg-slate-950/85 text-cyan-200 text-[10px] font-bold border border-sky-400/30">
+                Page ${esc(pgNum)} 🔍
+              </span>
+            </div>
+          `;
+        }).filter(Boolean).join("");
+
         return `
           <div class="ice-card rounded-2xl p-5 flex flex-col justify-between gap-3 ${!isSolved ? 'border-amber-400/50 shadow-lg shadow-amber-500/10' : ''}">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
                 <span class="px-2.5 py-0.5 rounded bg-sky-400/20 text-cyan-200 font-bold text-xs">${esc(p.page)}</span>
                 ${isSolved
                   ? `<span class="px-2.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-xs font-bold">✓ Solved (${lang === "zh" ? "已解開" : "Completed"})</span>`
                   : `<span class="px-2.5 py-0.5 rounded bg-amber-400/25 text-amber-200 text-xs font-bold animate-pulse">★ ${lang === "zh" ? "目前最新謎題" : "Current Active Puzzle"}</span>`
                 }
               </div>
-              <h3 class="font-fantasy text-lg font-bold text-white mb-1.5">${esc(title)}</h3>
+
+              ${pageThumbsHtml ? `<div class="grid grid-cols-${pagesArr.length > 1 ? '2' : '1'} gap-2">${pageThumbsHtml}</div>` : ""}
+
+              <h3 class="font-fantasy text-lg font-bold text-white">${esc(title)}</h3>
               <p class="text-xs sm:text-sm text-sky-100/90 leading-relaxed whitespace-pre-line">${esc(clue)}</p>
             </div>
 
@@ -1953,14 +2350,17 @@
         return;
       }
 
-      // Mark current solved & unlock next page
       p.status = "solved";
       if (idx + 1 < state.puzzles.length) {
         state.puzzles[idx + 1].status = "unsolved";
       }
       const msg = lang === "zh"
-        ? `🎉 答案正確！\n\n${p.conclusionZh || p.conclusionEn}`
-        : `🎉 Correct!\n\n${p.conclusionEn || p.conclusionZh}`;
+        ? `🎉 答案正確！
+
+${p.conclusionZh || p.conclusionEn}`
+        : `🎉 Correct!
+
+${p.conclusionEn || p.conclusionZh}`;
       alert(msg);
       renderPuzzles();
       persistState();
@@ -1971,12 +2371,15 @@
       renderPuzzles();
     };
 
-    // ==================== RESOURCES, MAP & MODALS ====================
+    // ==================== 6. RESOURCES WITH ICONS & BUILDING UPGRADES ====================
     function renderResources() {
       const resKeys = Object.keys(state.resources || {});
       document.getElementById("overviewResourcesGrid").innerHTML = resKeys.map(k => `
         <div class="ice-subcard rounded-xl p-3 text-center">
-          <div class="text-[11px] font-medium text-sky-300">${esc(RES_LABELS[k]?.[lang] || k)}</div>
+          <div class="flex items-center justify-center gap-1.5 text-[11px] font-medium text-sky-300">
+            ${getResourceSvg(k)}
+            <span>${esc(RES_LABELS[k]?.[lang] || k)}</span>
+          </div>
           <div class="text-2xl font-bold text-white mt-0.5">${state.resources[k]}</div>
         </div>
       `).join("");
@@ -1984,7 +2387,10 @@
       document.getElementById("fullResourcesGrid").innerHTML = resKeys.map(k => `
         <div class="ice-subcard rounded-xl p-4 flex items-center justify-between">
           <div>
-            <div class="text-xs font-medium text-sky-300">${esc(RES_LABELS[k]?.[lang] || k)}</div>
+            <div class="flex items-center gap-1.5 text-xs font-medium text-sky-300">
+              ${getResourceSvg(k)}
+              <span>${esc(RES_LABELS[k]?.[lang] || k)}</span>
+            </div>
             <div class="text-2xl font-bold text-white mt-0.5">${state.resources[k]}</div>
           </div>
           <div class="flex items-center gap-1.5">
@@ -1997,7 +2403,10 @@
       const herbKeys = Object.keys(state.herbs || {});
       document.getElementById("herbsGrid").innerHTML = herbKeys.map(h => `
         <div class="ice-subcard rounded-xl p-3 text-center">
-          <div class="text-xs text-emerald-300 font-medium">${esc(HERB_LABELS[h]?.[lang] || h)}</div>
+          <div class="flex items-center justify-center gap-1.5 text-xs text-emerald-300 font-medium">
+            ${getResourceSvg(h)}
+            <span>${esc(HERB_LABELS[h]?.[lang] || h)}</span>
+          </div>
           <div class="text-xl font-bold text-white my-1">${state.herbs[h]}</div>
           <div class="flex justify-center gap-1.5">
             <button onclick="adjustResource('herbs', '${esc(h)}', -1)" class="w-7 h-7 rounded bg-slate-800 hover:bg-slate-700 text-xs font-bold">-</button>
@@ -2010,27 +2419,94 @@
       document.getElementById("buildingsList").innerHTML = bldgs.map((b, idx) => {
         const bTitle = lang === "zh" ? `${b.zh} (${b.en})` : `${b.en} (${b.zh})`;
         const bEff = lang === "zh" ? (b.effZh || b.effEn || "") : (b.effEn || "");
+
+        // Look up next level upgrade in GD.buildings
+        const nextLevelObj = (GD.buildings || []).find(
+          x => String(x.num) === String(b.num) && Number(x.level) === Number(b.level) + 1
+        );
+        let upgradeHtml = "";
+        if (nextLevelObj) {
+          const upCost = nextLevelObj.cost || { Lumber: 3, Metal: 2, Hide: 2 };
+          const canAffordUpgrade =
+            (state.resources.Lumber || 0) >= (upCost.Lumber || 0) &&
+            (state.resources.Metal || 0) >= (upCost.Metal || 0) &&
+            (state.resources.Hide || 0) >= (upCost.Hide || 0);
+
+          const costBadges = ["Lumber", "Metal", "Hide"].filter(rk => (upCost[rk] || 0) > 0).map(rk => `
+            <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-slate-900/90 border border-sky-400/20 text-[11px] text-sky-100">
+              ${getResourceSvg(rk)} ${upCost[rk]}
+            </span>
+          `).join("");
+
+          upgradeHtml = `
+            <div class="pt-2 border-t border-sky-300/15 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-1 flex-wrap">
+                <span class="text-[10px] text-sky-300/75 mr-1">${lang === "zh" ? "升級需求:" : "Upgrade:"}</span>
+                ${costBadges}
+              </div>
+              <button onclick="upgradeBuilding(${idx})" ${!canAffordUpgrade ? "disabled" : ""}
+                class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${canAffordUpgrade ? 'bg-emerald-600 hover:bg-emerald-500 text-white shadow cursor-pointer' : 'bg-slate-700/80 text-slate-400 cursor-not-allowed'}">
+                ⬆️ ${lang === "zh" ? `升級至 Lvl ${nextLevelObj.level}` : `Upgrade to Lvl ${nextLevelObj.level}`}
+              </button>
+            </div>
+          `;
+        } else {
+          upgradeHtml = `
+            <div class="pt-2 border-t border-sky-300/15 text-right">
+              <span class="px-2.5 py-0.5 rounded bg-amber-400/20 text-amber-200 text-[11px] font-bold">★ ${lang === "zh" ? "已達最高等級 (Max Level)" : "Max Level Reached"}</span>
+            </div>
+          `;
+        }
+
         return `
-          <div class="ice-subcard rounded-xl p-3.5 flex flex-col justify-between gap-2">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <div class="flex items-center gap-2">
-                  <span class="px-2 py-0.5 rounded bg-sky-400/20 text-sky-200 text-xs font-bold">#${esc(b.num)}</span>
-                  <span class="font-semibold text-white text-sm">${esc(bTitle)}</span>
-                </div>
-                <div class="mt-1 flex items-center gap-2">
-                  <span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-200 text-xs font-bold">Lvl ${b.level}</span>
-                  ${b.front ? `<button onclick="openImageLightbox('${esc(b.front)}')" class="text-xs text-cyan-300 hover:underline">查看建築卡 🃏</button>` : ""}
+          <div class="ice-subcard rounded-xl p-3.5 flex flex-col justify-between gap-2.5">
+            <div class="flex items-start justify-between gap-2.5">
+              <div class="flex items-start gap-2.5">
+                ${b.front ? `<img src="${esc(b.front)}" onclick="openImageLightbox('${esc(b.front)}')" alt="${esc(b.en)}" class="w-14 h-20 rounded-lg object-cover border border-sky-300/35 shrink-0 cursor-zoom-in shadow" />` : ""}
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="px-2 py-0.5 rounded bg-sky-400/20 text-sky-200 text-xs font-bold">#${esc(b.num)}</span>
+                    <span class="font-semibold text-white text-sm">${esc(bTitle)}</span>
+                  </div>
+                  <div class="mt-1 flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-200 text-xs font-bold">Lvl ${b.level}</span>
+                    ${b.front ? `<button onclick="openImageLightbox('${esc(b.front)}')" class="text-xs text-cyan-300 hover:underline">放大建築卡 🃏</button>` : ""}
+                  </div>
+                  <p class="text-xs text-sky-200/80 mt-1.5 leading-relaxed">${esc(bEff)}</p>
                 </div>
               </div>
-              <button onclick="removeBuilding(${idx})" class="px-2 py-1 rounded bg-slate-800 hover:bg-rose-900/70 text-slate-400 hover:text-rose-200 text-xs">✕</button>
+              <button onclick="removeBuilding(${idx})" class="px-2 py-1 rounded bg-slate-800 hover:bg-rose-900/70 text-slate-400 hover:text-rose-200 text-xs shrink-0">✕</button>
             </div>
-            <p class="text-xs text-sky-200/80">${esc(bEff)}</p>
+            ${upgradeHtml}
           </div>
         `;
       }).join("");
     }
 
+    window.upgradeBuilding = (idx) => {
+      const b = state.buildings[idx];
+      if (!b) return;
+      const nextLevelObj = (GD.buildings || []).find(
+        x => String(x.num) === String(b.num) && Number(x.level) === Number(b.level) + 1
+      );
+      if (!nextLevelObj) return;
+      const upCost = nextLevelObj.cost || { Lumber: 3, Metal: 2, Hide: 2 };
+      if (
+        (state.resources.Lumber || 0) < (upCost.Lumber || 0) ||
+        (state.resources.Metal || 0) < (upCost.Metal || 0) ||
+        (state.resources.Hide || 0) < (upCost.Hide || 0)
+      ) {
+        return;
+      }
+      state.resources.Lumber = Math.max(0, (state.resources.Lumber || 0) - (upCost.Lumber || 0));
+      state.resources.Metal = Math.max(0, (state.resources.Metal || 0) - (upCost.Metal || 0));
+      state.resources.Hide = Math.max(0, (state.resources.Hide || 0) - (upCost.Hide || 0));
+      state.buildings[idx] = structuredClone(nextLevelObj);
+      renderAll();
+      persistState();
+    };
+
+    // ==================== 7. SCENARIO MAP & MODALS ====================
     function renderScenarios() {
       const mapImg = document.getElementById("frosthavenWorldMapImg");
       if (!mapImg.src) mapImg.src = GD.mapImage;
@@ -2461,13 +2937,14 @@
       if (abstainChecked) {
         state.characters.forEach(c => { c.abstainVote = false; });
       }
+      const xpVal = Number(document.getElementById("charXp").value) || 0;
       const payload = {
         id: id || ("c" + Date.now()),
         name: document.getElementById("charName").value.trim(),
         player: document.getElementById("charPlayer").value.trim(),
         classId: document.getElementById("charClassSelect").value,
-        level: Number(document.getElementById("charLevel").value) || 1,
-        xp: Number(document.getElementById("charXp").value) || 0,
+        level: calcLevelFromXp(xpVal),
+        xp: xpVal,
         gold: Number(document.getElementById("charGold").value) || 0,
         checkedPerks: existing ? (existing.checkedPerks || []) : [],
         itemNums: [...modalTempItems],
