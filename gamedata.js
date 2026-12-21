@@ -16780,7 +16780,9 @@ window.FH_GAMEDATA = {
         "2.2",
         "197.1",
         "2.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith enough of the pack slain, the rest slink off back into the white wasteland. But there is no time for celebration. No cheers to mark your victory. You still need to get over the next ridge before nightfall, and all you’ve done is tire yourself out. The caravan trudges forward. Some of its members nod solemnly to you as they pass—a thanks for keeping them alive just a little longer. This brutal place has not won today, but there is always tomorrow.\n\nRewards:\nYou should now be ready to take on scenario 1 on the following page in the Scenario Book. Do not perform an Outpost Phase until you have completed scenario 1.",
+      "conclusionZh": "結論：\n隨著愈來愈多狼群成員被斬殺，剩下的也只好夾著尾巴逃回白茫茫的荒原。但此刻既沒有時間慶祝，也沒有為這場勝利響起的歡呼。你們還得在夜幕降臨前翻越下一道山脊，而剛才那一戰早已讓你們筋疲力盡。商隊拖著沉重的步伐繼續前行，幾個成員經過你們身邊時，神情肅穆地點了點頭——那是在感謝你們又替他們多爭取了一點活命的機會。今天，這片殘酷的土地沒能奪走你們的性命，但明天依然等在前頭。\n\n獎勵：\n你們現在應該已經準備好挑戰劇本冊（Scenario Book）下一頁的劇本 1 了。在完成劇本 1 之前，請勿進行前哨站階段（Outpost Phase）。"
     },
     {
       "id": "s_1",
@@ -16801,7 +16803,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "9.1",
         "5.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou lower your weapon and breathe as the remaining Algox retreat, scurrying from Frosthaven like giant white mice. They’ll be back, you’re certain of it, but for now, you can rest. You wipe the soot from your face and take stock. Frosthaven is almost exactly what you imagined: a knot of gray stone and timber surrounded by sharpened palisade walls—a place where mere survival is an everyday concern and where only the desperate could feel at home. Thankfully though, the townsfolk are tough. They’re already on their feet, dousing fires and picking through rubble. In fact, one of those townspeople is marching right for you; a sharp-featured human woman with a fighter’s muscular build, close-cropped hair and dark skin, approaches and offers a gauntleted hand in greeting.“The sea be praised,” she says, crushing your fingers with enthusiasm. “We wouldn’t have held out much longer without you.” You nod and ask what happened. “Oh, just life up north is all,” she chuckles. “I’m Satha, mayor of this fort now that my predecessor and his lieutenant have fallen. As for the Algox, they’ve been at us all winter. Took them months to break through, but they finally did. Killed a dozen or so of my people... and would’ve done worse if you hadn’t shown up.” You explain who you are, that you’ve been sent from White Oak. At the mention of the capital, her face scrunches up in displeasure. “It’s about time they sent someone to help fix this mess they made,” she says, then tries to lighten her mood. “I don’t mean to be ungrateful. I am overjoyed to still be among the living, but a lot more people\n\nwould be alive if your employers, the Merchant’s Guild, never stuck their noses in our business. “I’ve spent my whole life here in what was once a fishing village, living and letting live with the Algox. Until last summer, that is, when the Merchant’s Guild sent some garrisons and bureaucratic-types up here to see how Frosthaven could ‘be of more use to the empire’. One of their expeditions proceeded to muck about in an Algox burial site, and the next thing we know, righteously angry Algox are attacking us. The ink-stains immediately high-tailed it out of here, leaving just a handful of soldiers behind to keep us safe.” Satha clenches her gauntlet tighter and tighter as she tells the story, but now releases her grip. “I’ve had to learn a lot of things in the last year. The hard truth is that the Algox refuse to be reasoned with, and the only way to stay alive and keep this place I call home is to win the fight, regardless of who started it.” Her face softens and she clasps your shoulder, hard. “There’s not many of you, but I’ll take what I can get, especially now that our garrison’s been thinned. And as it happens, I have an idea.” She turns and gestures to the town’s smoldering walls. “We took a beating in that fight, so if we’re going to survive much longer, we’ll have to do more than just sit around and wait for the next attack.” She sizes you up carefully. “I’ve already sent a scout to track the Algox back home to the mountains. Drop your gear at any longhouse that’s still standing and rest up. As soon as you’re ready, I want you to get over there and find a way to slow these attacks.”\n\nThe bunks in the remaining longhouses are all occupied by the injured, but you find a dry stretch of floor to lay your heads on your packs. You doubt you can sleep after the horror that greeted you in this little outpost, but before you know it a young Valrath man is nudging you awake: Satha’s scout has returned with his report. He tracked the attackers to the foothills of the Copperneck mountains, where they entered a cave at the base of Snowscorn Mountain 3 . Interestingly, a smaller band split from the main group before they reached the cave and hiked around to the mountain’s deadly eastern face 2 . The scout didn’t see where they went, but he suspects a secret entrance to the Algox stronghold. “One last thing,” the Valrath says as you wipe the final dregs of sleep from your eyes. “Another group is moving toward Snowscorn. They were Algox, no doubt, but they’re dressed differently than the ones who attacked us. They carried long sticks and had some wild animals with them. I don’t know if they’re going to attack the mountain or reinforce it, but either way, you’d better get there quick.”\n\nRewards:\nSet your morale to 2+X, where X is the number of City Guards still on the map. New Scenarios: Algox Scouting 2 , Algox Offensive 3 You will now perform an Outpost Phase (read the campaign rules starting on p50 of the Rule Book).",
+      "conclusionZh": "結論：\n你放下武器，長舒一口氣，眼看著剩下的阿爾戈克斯人（Algox）像巨大的白鼠般從霜港鎮（Frosthaven）倉皇逃竄。你很確定他們還會再回來，但至少現在總算能喘口氣。你抹掉臉上的煤灰，環顧四周。Frosthaven 幾乎和你想的一模一樣：一堆灰石與木頭搭成的建築，外頭圍著尖銳的木柵欄——在這裡，光是活下去就得日日搏命，大概只有走投無路的人才會把這裡當成家。幸好鎮民們都很堅韌，已經紛紛起身滅火、在瓦礫堆裡收拾殘局。這時，其中一名鎮民大步朝你走來——她是個五官輪廓分明、身材結實如戰士、留著短髮的深膚色人類女子。她走到跟前，伸出戴著護手的手向你致意。「感謝大海，」她熱情地握住你的手指，力道大得差點把它捏碎。「要不是有你們，我們可撐不了多久。」你點點頭，問起這裡發生了什麼事。「唉，不過就是北方的日常罷了，」她輕笑一聲。「我叫薩莎（Satha）。前任鎮長和他的副手都陣亡了，現在這座堡壘由我當家。至於 Algox，他們整個冬天都在騷擾我們，折騰了好幾個月，最後還是被他們攻破了防線。我十幾個鎮民就這樣沒了……要是你們沒趕到，情況只會更慘。」你表明身分，說明自己是從白橡鎮（White Oak）派來的。一聽到首都的名字，她的臉立刻不悅地皺了起來。「他們總算肯派人來收拾自己捅出來的爛攤子了，」她說完，又試著緩和語氣。「我不是不知感恩啦。能保住這條命我高興都來不及，只是當初要不是你們的雇主——商人公會（Merchant’s Guild）——硬要插手我們的事，現在本該有更多人活著。」\n\n「我這輩子都住在這裡。以前這裡只是個小漁村，我們跟 Algox 一直各過各的、井水不犯河水。直到去年夏天，Merchant’s Guild 派了些駐軍和官僚過來，想看看 Frosthaven 能怎麼『對帝國更有用』。結果他們有支探險隊跑去翻動了 Algox 的墓地，轉眼間，被徹底激怒的 Algox 就打上門來了。那些只會動筆桿子的官僚立刻夾著尾巴逃跑，只留下一小撮士兵守著我們。」Satha 越說越氣，護手握得死緊，說完才緩緩鬆開。「這一年來我學到了很多事。殘酷的事實是，Algox 根本不講道理。不管這場架是誰先挑起的，想保住性命、守住我這個家，唯一的辦法就是打贏。」她的神情柔和下來，用力拍了拍你的肩膀。「你們人雖然不多，但能來我就收下了，畢竟我們的駐軍現在也折損得差不多了。剛好我也有個主意。」她轉身指向城鎮仍在冒煙的城牆。「這一仗我們被打得很慘。想再撐久一點，光坐著等他們下一波攻勢是不行的。」她仔細打量了你一番。「我已經派了一名斥候去追蹤 Algox 回山裡的老巢。找棟還站著的長屋放下裝備，好好歇息吧。等你們準備好了，我希望你們趕過去，想辦法拖慢他們的攻勢。」\n\n剩下的長屋裡，床鋪早就擠滿了傷患，但你們總算找到一塊乾燥的地板，把背包當枕頭躺下。剛在這座小前哨站見識過如此慘烈的場面，你原以為自己怎麼也睡不著，沒想到轉眼間，一名年輕的瓦爾拉斯人（Valrath）便輕推著把你叫醒：Satha 的斥候帶著消息回來了。他一路追蹤襲擊者來到銅頸山脈（Copperneck mountains）的山腳下，看見他們進了雪怒山（Snowscorn Mountain）底部的一個洞穴 3。有趣的是，有一小隊人在進洞前脫離了主力，徒步繞去了山體險峻的東側峭壁 2。斥候沒看清他們去了哪裡，但懷疑那裡藏著通往 Algox 據點的秘密入口。「還有最後一件事，」正當你揉掉最後一絲睡意時，那名 Valrath 說道。「另外有一批人正朝 Snowscorn 移動。毫無疑問也是 Algox，但打扮跟襲擊我們的那批不一樣。他們拿著長棍，身邊還跟著一些野生動物。我不知道他們是要去打那座山，還是去增援的，但總之，你們最好動作快點。」\n\n獎勵：\n將你們的士氣（morale）設為 2+X，其中 X 為地圖上仍存活的城市守衛（City Guards）數量。解鎖新劇本：阿爾戈克斯偵察（Algox Scouting）2、阿爾戈克斯攻勢（Algox Offensive）3。你們現在將進行一次 Outpost Phase（請閱讀規則書（Rule Book）第 50 頁起的戰役規則）。"
     },
     {
       "id": "s_2",
@@ -16822,7 +16826,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "77.3",
         "27.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe ice barrier shatters with a great earsplitting crack and you look down through the hole to a chamber far below. A stone floor covered in strange runic symbols and a spiral of pedestals radiating out from its center—Skyhall, it would seem. However, it’s much too far to simply jump. “Ha! Finally it’s open.” You turn to see the Algox you rescued staring forward. She nods with a confident, satisfied frown. “Those foul Icespeakers cannot hope to keep this mountain now.” She bends down and grabs a handful of snow, testing it between her fingers. Satisfied, she brings it to her face and whispers. The white powder flies from her hand and swirls around her. Whirling like a miniature storm, the snow lifts her off the ground and carries her gently down through the hole. “Ah,” the Algox calls to you from below, “Are you not coming? Plenty more Icespeakers to kill.” On cue, the snow around you swirls into a great eddy of white and lifts you like a leaf, carrying you down through the\n\nopening just like the Algox. As you float down, you get a grand view of the majestic open cavern that must be the Skyhall. It is a circular layout of stone seats with a raised platform in the center that holds an ornate altar. The priest is doing something at the altar—perhaps praying—when you land, but she quickly turns and introduces herself as Lanprul, explaining the situation. According to her, this mountain— Snowscorn—is a site of great religious significance to all Algox. However, the clans in the area are divided into two rival factions who disagree violently over how to communicate with their god. The Snowspeakers—led by the priest in front of you—believe their god speaks to them through the snow falling from the heavens, while the Icespeakers—or “dirtlovers”—claim to commune with divinity through ice that emerges from the ground below. Currently, the Icespeakers inhabit the mountain, but when their war party went out to attack Frosthaven and returned battle-weary, the Snowspeakers used the\n\nopening to launch an attack of their own. “But there is no more time for speech,” she says decisively. “The battle must be raging in the mountain’s heart, so if you want my help, we must head there with all haste.” With that, the Snowspeaker chieftain turns and moves to a tunnel leading deeper into the mountain. You’re not sure which side you should take here, but you know this information is valuable. If you can help turn the tide in the Snowspeakers’ favor, you might be able to broker a truce with the victors. You follow the priest deeper into the mountain, wondering whether this is what Satha had in mind.\n\nRewards:\nGain 1 each. Place map overlay sticker W on the map in location W (M7). New Scenario: Heart of Ice 4 Locked Out Scenario: Algox Offensive 3 PERMISSION.",
+      "conclusionZh": "結論：\n冰層屏障在一陣震耳欲聾的碎裂聲中炸開，你透過破口往下望去，只見下方深處有一座廳堂。石頭地面上刻滿了詭異的符文，一座座基座從中心呈螺旋狀向外延伸——看來這就是天廳（Skyhall）了。不過這裡實在太高，沒辦法直接跳下去。「哈！總算開了。」你轉頭一看，方才被你們救下的阿爾戈克斯人（Algox）正凝視著前方，皺著眉頭卻一臉自信滿意地點了點頭。「那些噁心的冰語者（Icespeakers）這下別想再霸佔這座山了。」她彎下腰抓了一把雪，在指間搓了搓確認質感，滿意地捧到臉前低聲唸誦。白色的雪粉從她掌心飛散開來，在她身旁盤旋，宛如一場小型風雪將她托離地面，輕柔地載著她穿過破口降落。「啊，」Algox 從下方朝你們喊道，「你們不下來嗎？還有更多 Icespeakers 等著殺呢。」彷彿聽見暗號一般，你們周圍的積雪瞬間捲成一股巨大的白色漩渦，像托起落葉一樣將你們抬起，帶著你們穿過缺口飄下去。往下漂浮的同時，你們將這座壯闊的開闊洞窟盡收眼底——這肯定就是 Skyhall。洞窟裡環形排列著石座，中央的高台上立著一座華麗的祭壇。你們著陸時，那位祭司正在祭壇旁忙著什麼——或許是在祈禱——但她很快轉過身來，自稱蘭普魯爾（Lanprul），並向你們說明了來龍去脈。據她所說，這座雪怒山（Snowscorn）對所有 Algox 而言都是極具宗教意義的聖地。然而，這一帶的氏族分裂成兩個水火不容的派系，對於該如何與神明溝通產生了激烈分歧。由眼前這位祭司帶領的雪語者（Snowspeakers）相信神明透過天降的飛雪向他們傳達旨意；而 Icespeakers——也就是她口中的「愛泥巴的傢伙」——則堅稱自己是透過地底湧出的寒冰與神靈交流。目前由 Icespeakers 盤踞這座山，但先前他們的戰團去攻打霜港鎮（Frosthaven）後疲憊而歸，Snowspeakers 便趁這個空檔發動了突襲。「沒時間廢話了，」她果斷地說道。「山心那邊現在一定打得不可開交，如果想要我幫忙，就得趕快過去。」說完，這位 Snowspeaker 族長轉身走進一條通往山體深處的隧道。你們不確定這裡該選邊站哪一方，但深知這份情報極具價值。若能幫 Snowspeakers 扭轉戰局，說不定就能與勝者談成停戰協議。你們跟著祭司繼續往山裡走去，心裡不禁想著：這就是薩莎（Satha）想要的結果嗎？\n\n獎勵：\n每人獲得 1 點。將地圖覆蓋貼紙 W 貼於地圖位置 W（M7）。解鎖新劇本：寒冰之心（Heart of Ice）4。鎖定劇本：阿爾戈克斯攻勢（Algox Offensive）3。"
     },
     {
       "id": "s_3",
@@ -16843,7 +16849,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "8.3",
         "30.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nOnce inside the cave, the sounds of battle soften, the thick ice-covered walls dampening the roars. As you look back, however, a single large figure stumbles back from the fray and calls to you. “Warm-bloods,” the Algox says. It’s one of the brawler Algox—a fighter as tall as a horse—but one of its arms is hanging loose by its side, and the fur on its stomach is matted with blood. “All our enemies come to fall upon our head at once, eh?” Your look of confusion prompts the creature to speak further. “The Snowspeakers,” he growls and gestures outside, “invaded our home. They have killed many.” He looms over you even from a distance. “But perhaps you can help us fight back?” Until a second ago you didn’t even realize Algox could speak your language. And yet here one stands, asking for your help. He moves his massive bulk to the side and waves a hand toward his dead comrades. “They kill us... because we are... Icespeakers,” he taps himself on the chest as he says this, wincing slightly. The creature, despite his great size, is made somehow smaller by the gesture. “You can help us.”\n\nThe offer is bizarre, certainly, but there’s This an advantage to be had here. Satha charged bark you to find a way to help stop the attacks, are and it would seem one has presented itself: it if you help this group defend their home from these “Snowspeakers,” you may be able to make peace with the victors. It’s slow going at first. The Algox explains its situation further through labored breath. It seems this place, Snowscorn Mountain, holds religious significance to the Algox clans. Both factions want control of it, but because of the animosity, only one can occupy it. Apparently, when the resident Icespeakers returned battleweary from their attack on Frosthaven, the Snowspeakers seized the opportunity and launched an invasion to take back the mountain. You’re not sure which side you should take in this whole thing, but you know this information is valuable. So you follow this creature farther into the cave, wondering whether this is what Satha had in mind.\n\nRewards:\nGain 1 each. Place map overlay sticker W on the map in location W (M7). New Scenario: Heart of Ice 4 Locked Out Scenario: Algox Scouting 2",
+      "conclusionZh": "結論：\n一走進洞穴，外頭的喊殺聲便柔和了許多，覆滿厚冰的岩壁吸去了震天的怒吼。但當你們回頭一看，卻見一個高大的身影從戰團中踉蹌退開，朝你們喊道：「熱血種，」那名阿爾戈克斯人（Algox）說道。他是個像馬一樣高大的格鬥者 Algox，但其中一條手臂無力地垂在身側，腹部的皮毛也早已被鮮血浸透。「我們所有的敵人，是一次全衝著我們來了嗎？」見你們一臉困惑，他便接著說下去。「那些雪語者（Snowspeakers），」他低吼著指向洞外，「入侵了我們的家園，殺了我們不少人。」即便隔著一段距離，他的身形仍顯得充滿壓迫感。「但或許，你們能幫我們反擊？」直到剛才為止，你們甚至不知道 Algox 竟然會說你們的語言；然而此刻卻有一名 Algox 站在面前向你們求助。他挪開龐大的身軀，朝倒在地上死去的同伴揮了揮手。「他們殺我們……只是因為我們是……冰語者（Icespeakers），」他說著拍了拍自己的胸口，微微疼得皺了眉。這個舉動讓這隻體型巨大的生物瞬間顯得渺小了些。「你們可以幫我們。」\n\n這個提議聽起來確實古怪，但當中顯然有利可圖。薩莎（Satha）交辦你們要想辦法阻止襲擊，而現在似乎出現了一個契機：若能幫這群人抵禦 Snowspeakers 的入侵，保住他們的家園，說不定就能與勝者談和。起初溝通頗為吃力，Algox 忍著傷痛、氣喘吁吁地把來龍去脈解釋清楚。看來這座雪怒山（Snowscorn Mountain）對 Algox 各氏族具有重大的宗教意義。兩派都想掌控這裡，但彼此水火不容，只容得下其中一方。顯然，當原本駐守於此的 Icespeakers 從 Frosthaven 的戰事中疲憊歸來時，Snowspeakers 便趁機發動突襲，企圖奪回這座山。在這整件事裡，你們不確定該站在哪一邊，但這份情報確實十分寶貴。於是你們跟著這隻生物繼續往洞穴深處走去，心裡不禁想著：這就是 Satha 想要的結果嗎？\n\n獎勵：\n每人獲得 1 點。將地圖覆蓋貼紙 W 貼於地圖位置 W（M7）。解鎖新劇本：寒冰之心（Heart of Ice）4。鎖定劇本：阿爾戈克斯偵察（Algox Scouting）2。"
     },
     {
       "id": "s_4",
@@ -16865,7 +16873,9 @@ window.FH_GAMEDATA = {
         "15.2",
         "22.1",
         "75.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nA blood-curdling howl, a bitter shift in the air, one last fading flurry from the Snowspeaker, and the battle is over. The aged Snowspeaker chief collapses to the ground, lifeless, and the chamber grows still. Sweat evaporates from your forehead and all around the battle-worn Icespeakers look on and the surviving Snowspeakers flee. A low voice rises up. “A good fight, warm-bloods,” the voice says, resounding off the icy walls. It’s the Icespeaker chief, looking much worse for wear. He grasps his ribs, most of his weight settled on one leg. His face, though, shows not pain, but curiosity. “You helped us defeat these invaders, and for that, I am thankful. But why did you do it? Why would you set foot in our sacred mountain and risk the wrath of our god Geryuu?”\n\nfor their aid, we will allow their town to stand for now.” At this proclamation, the entire mountain rumbles, and a fear crosses Elland’s face. “They are at the summit!” An Algox scout rushes into the cavern in a pure panic. “A powerful Snowspeaker is performing a ritual—they intend to bring down the whole mountain!” Elland turns to you. “This clan is not on your side, but with continued help, maybe they can be. “So you must climb,” the chief growls. “You must go up to the peak and find this Snowspeaker. Cast them down so the wolves may eat their flesh. It will take them some time, so you may leave and",
+      "conclusionZh": "結論：\n一聲令人毛骨悚然的嚎叫、空氣中透出的刺骨寒意、雪語者（Snowspeaker）最後消散的飛雪——戰鬥終於結束了。年邁的 Snowspeaker 族長倒地氣絕，洞窟裡隨即陷入一片寂靜。你們額上的汗水漸漸蒸發，四周遍體鱗傷的冰語者（Icespeakers）默默望著一切，倖存的 Snowspeakers 則紛紛逃散。一道低沉的嗓音緩緩響起。「打得不錯啊，熱血種，」聲音在冰壁間迴盪。原來是 Icespeaker 族長，他看上去狼狽不堪，手裡捂著肋骨，大半重量都壓在其中一條腿上。不過他臉上露出的不是痛苦，而是好奇。「你們幫我們擊退了這些入侵者，我很感謝你們。但你們為什麼要這麼做？為何要踏入我們的聖山，冒著觸怒我們神明格爾尤（Geryuu）的風險？」\n\n「作為回報，我們暫時會放過他們的城鎮。」此話一出，整座山體竟劇烈震動起來，一絲恐懼掠過艾蘭德（Elland）的臉龐。「他們在山頂！」一名阿爾戈克斯斥候（Algox scout）驚慌失措地衝進洞穴。「一名強大的 Snowspeaker 正在進行儀式——他們打算把整座山都毀掉！」Elland 轉向你們：「這個氏族目前並不站在你們這邊，但如果繼續幫忙，或許能改變他們的想法。」「所以你們必須往上爬，」族長低吼道。「你們必須登上山頂，找出那個 Snowspeaker。把他們丟下去餵狼。這儀式還需要一點時間，你們現在可以先離開並整頓好再出發。」"
     },
     {
       "id": "s_5",
@@ -16886,7 +16896,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "38.1",
         "7.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nSilence is something you’re beginning to treasure. All around, the crypt is littered with broken bodies, the dusty remains of the undead horde smashed to bits. The altar, which had been pumping out its necrotic fume, now decorates the floor as rubble. In its place, a beam of eerie green light trickles from a new gap in the wall. You move closer and discover a passage that appears to lead farther\n\ndown. It’s clear this complex continues, without and that some bizarre power lies hidden suicidal. within. The question is whether it’s worth have investigating 9 . The other option, of course, is to continue hunting the Algox that dropped you in here 10 . However, after scrambling your way out of the pit, you realize that your quarry’s tracks lead from the forest out into the frozen tundra—attempting to follow\n\nthe right equipment would be If you want to give chase, you’ll to come back with a sled.\n\nRewards:\nGain 2 collective . New Scenarios: Glowing Catacombs 9 , Crystal Enclosure 10",
+      "conclusionZh": "結論：\n安靜是你們漸漸懂得珍惜的東西。地穴四周散落著殘破的屍骸，那群不死大軍早已被砸成一堆灰塵與碎骨。方才不斷冒出腐朽毒煙的祭壇，如今也化作滿地瓦礫。取而代之的，是一道詭異的綠光從牆壁新裂開的縫隙裡透了出來。你們走近一看，發現了一條似乎通往更深處的通道。很顯然這座建築群還在延伸，裡頭暗藏著某種奇異的力量。問題在於，它是否值得你們去調查 9。另一個選擇，當然是繼續追捕把你們丟進這裡的那名阿爾戈克斯人（Algox）10。然而，當你們手腳並用地爬出坑洞後，才發現獵物的足跡一路從森林延伸進冰凍的苔原——在沒有合適裝備的情況下硬要追上去，簡直跟自殺沒兩樣。如果想繼續追蹤，你們得先回去弄一輛雪橇（sled）再來。\n\n獎勵：\n獲得 2 點集體獎勵。解鎖新劇本：發光地下墓穴（Glowing Catacombs）9、水晶圍場（Crystal Enclosure）10。"
     },
     {
       "id": "s_6",
@@ -16907,7 +16919,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "65.1",
         "12.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nClawing from the snow you find the mountain completely changed, its face wiped clean by the slide. You realize the avalanche didn’t carry you as far as you had expected; you can still see the top from where you’re standing, and you’re not too far off. Unfortunately, with the snow cover gone, all that’s left between you and the peak is a painfully steep cliff, and you’re not equipped for that sort of climb. If you want to press on, you’ll need to return with better gear: a harness and ropes and as many pitons as you can carry 11 . You do notice, however, that the avalanche has revealed something more. You spot a lone survivor of a storm a short distance to the east: some sort of ruined stone structure jutting out from the ground. It’s not too far off, and might be worth a look 12 .\n\nRewards:\nGain 2 collective . New Scenarios: Snowscorn Peak 11 , Temple Entrance 12",
+      "conclusionZh": "結論：\n你們從積雪裡掙扎著爬出來，發現整座山的模樣已經徹底改變，山坡被雪崩沖刷得一乾二淨。你們這才意識到，雪崩並沒有把你們沖到原本以為的那麼遠；從站立的地方仍能看見山頂，距離並不算太遙遠。可惜的是，積雪被掃空之後，擋在你們和山頂之間的只剩下一面陡峭得令人頭皮發麻的懸崖，而你們身上根本沒有那種攀岩裝備。如果想繼續往上爬，就得帶著更好的裝備回來：安全吊帶、繩索，以及能背多少算多少的岩釘 11。不過，你們倒是注意到雪崩露出了另一樣東西——往東不遠處，有一處在風暴中屹立不搖的遺跡，像是某種從地底凸出的殘破石造建築。距離並不算遠，或許值得去瞧一瞧 12。\n\n獎勵：\n獲得 2 點集體獎勵。解鎖新劇本：雪怒峰（Snowscorn Peak）11、神殿入口（Temple Entrance）12。"
     },
     {
       "id": "s_7",
@@ -16928,7 +16942,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "3.3",
         "42.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nRipping the shard from the corpse’s eye, you find the thing to be strangely beautiful. It’s slim and hollow, more like piece of coral than a stone, and yet, there a certain weight to it that seems uncanny for something only the size of a dagger handle. You bring it closer, admiring its crags and hollows, but as you do, you feel its weight grow. It presses down on your hand and then into your mind, sinking into you and pulling. The coral shard speaks to each of you, not with words, but with desires. It wants to move north, far out to\n\nsea, away from the cliffs and the frozen safety of Frosthaven. And it wants you to take it there. a is This must have been what the Lurkers were after: a strange goal for what you thought were beasts no more sophisticated than wolves or spiders. Yet as the chunk of coral speaks to you, you know it to be true. They sought this object, and in order to understand why, you’ll have to follow the pull of the shard north across the water. But Frosthaven’s tiny fishing vessels aren’t fit for the journey, and you’re not about\n\nto swim. This leaves you with a choice: You can either keep your feet on dry land, following the shard along the northern coast 13 ; or you can build a proper ship and head out into the ice-choked sea 14 .\n\nRewards:\nGain 10 each. Gain “Coral Shard” campaign sticker. New Scenarios: Frozen Fjord 13 , Jagged Shoals 14 PERMISSION.",
+      "conclusionZh": "結論：\n你從屍體眼中硬生生扯出這塊碎片，發現它美得出奇。它細長而中空，質地比起石頭更像是一塊珊瑚，但不過匕首柄般的大小，握在手裡卻有種難以言喻的沉重感。你將它湊近端詳上面的稜角與孔洞，卻感覺它在掌心越來越沉，先是壓向你的手，接著沉入你的腦海，深深陷進你的意識裡不斷拉扯。這塊珊瑚碎片在對你們每個人說話——不是透過言語，而是透過一股渴望。它想去北方，去到遙遠的大海深處，遠離這些懸崖與霜港鎮（Frosthaven）冰冷的庇護。而且，它要你們帶它去。\n\n這一定就是潛伏者（Lurkers）一直追尋的東西——對你們原本以為只比狼或蜘蛛稍微聰明一點的野獸來說，這個目標實在太奇特了。然而隨著這塊珊瑚在腦中呼喚，你們心裡非常清楚這就是事實。牠們在找這件物品，而為了弄明白原因，你們必須順著碎片的牽引，渡海一路往北。但 Frosthaven 的小漁船根本撐不住這趟航程，你們也不可能游過去。這讓你們面臨兩個選擇：你們可以留在陸地上，沿著北海岸追尋碎片的牽引 13；或者打造一艘像樣的船，駛進浮冰密布的大海 14。\n\n獎勵：\n每人獲得 10 枚金幣。獲得「珊瑚碎片（Coral Shard）」戰役貼紙。解鎖新劇本：冰封峽灣（Frozen Fjord）13、鋸齒淺灘（Jagged Shoals）14。"
     },
     {
       "id": "s_8",
@@ -16949,7 +16965,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "54.4",
         "21.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nbut The pack is far behind you now, their scan snarls and barks fading far into the the distance, and so, finally, you let yourselves Larger slow to a march. The cold, for once, comes it’s as a reprieve. You let it wash over and over steal away the heat of battle, evaporating your sweat and taking the sting from your You wounds. to target For a long time after that, you march. distant The valley extends onward into the icy It expanse of the north, finally opening into It a vast field crowded with towering icy before spikes. It looks almost like another forest, unknown huge frozen pillars all gathered together, but these are no kind of tree you’ve seen. They are raw, frozen obelisks: enormous ice spears shot forth from the ground like huge monuments to some forgotten god. You doubt this is what Satha was imagining when she sent you this way,\n\nthese things can’t be ignored. You the horizon and notice that deep in expanse, one structure stands apart. and darker in color than the others, less a spike than a spire, and it reigns the landscape like a lord’s keep. have the choice: you can either march the massive spire 15 or opt for a closer 16 . You do notice one not too spike that does look a little curious. is shorter than the rest, but also wider. might be worth a cursory investigation venturing too deep into this field.\n\nRewards:\nGain 1 collective and 2 collective . Place map overlay sticker X on the map in location X (C7). New Scenarios: Ancient Spire 15 , Derelict Elevator 16 PERMISSION.",
+      "conclusionZh": "結論：\n狼群早已遠遠落在後頭，牠們的咆哮與吠叫聲漸漸消散在遠方，你們這才終於放慢腳步，轉為行軍。寒冷這回難得成了一種恩賜，任憑它掃過全身、帶走激戰後的燥熱，蒸乾汗水，也讓傷口的刺痛稍微緩和。之後你們又走了好長一段路。山谷一路向北延伸進冰封的原野，最後豁然開朗，化作一片矗立著無數高聳冰刺的遼闊曠野。這看起來幾乎像是另一片森林，無數巨大的冰柱聚集在一起，但那絕對不是你們見過的任何樹木。牠們是未經雕琢的冰封方尖碑——宛如插在大地上的巨大冰矛，像是獻給某位早已被遺忘的神明的宏偉紀念碑。你們很懷疑薩莎（Satha）派你們走這條路時會想到這裡竟是這副模樣，但這些東西顯然無法忽視。\n\n你們掃視著地平線，注意到這片遼闊區域的深處有一座建築顯得格外突出。它比其他的冰刺更大、顏色也更深，與其說是冰刺，倒不如說是一座尖塔，宛如領主的堡壘般主宰著整片地景。現在你們有兩個選擇：直接朝那座巨大的尖塔進發 15，或是先去看看離得比較近的地方 16。你們注意到不遠處有一根冰刺看起來頗為古怪，它比其他的都矮，卻也更寬。在深入這片區域之前，或許值得先順路粗略調查一下。\n\n獎勵：\n獲得 1 點與 2 點集體獎勵。將地圖覆蓋貼紙 X 貼於地圖位置 X（C7）。解鎖新劇本：遠古尖塔（Ancient Spire）15、廢棄電梯（Derelict Elevator）16。"
     },
     {
       "id": "s_9",
@@ -16970,7 +16988,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "93.4",
         "78.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe final switch slides shut with a thunk and the room becomes suddenly still. The breeze stops all at once and so too do the oozes. What few remained slink back to their crevices, leaving behind splashed puddles and their thin, acrid smell. For a moment nothing else moves but your heaving chest and the greenness, thrumming in the dark. Time now for the door. Whoever made the thing certainly put a great deal of effort into the task. A large ring is affixed to the center of the door,\n\nand this ring holds six smaller circular plates at even intervals. You reach out and touch one of the pieces and find it strangely cold compared to the warmth of the room. You press harder and a pained creaking echoes throughout the room, one of the plates giving an unwilling turn. You press harder still, and discover the entire rings spins as well. You spend a great deal of time doing this, turning the ring and the plates into different positions, but, beyond making a fair deal of noise, the door refuses to budge.\n\nYou look closer and see a number of symbols etched in the wall along the circumference of the device. Starting from the top and going clockwise, you see a skull, a scarab, a triangle, a moon, a star, and an anchor. They must mean something, but, as much as it pains you to admit, without further context, you won’t be able to solve this mystery today.\n\nRewards:\nGain 2 collective . PERMISSION.",
+      "conclusionZh": "結論：\n最後一道開關「喀噠」一聲滑進卡榫，房間裡頓時安靜了下來。微風驟停，那些軟泥怪也隨之退散。剩下的幾隻縮回了岩縫裡，只在地上留下一灘灘飛濺的水漬和淡淡的刺鼻氣味。一時間，除了你們劇烈起伏的胸膛，以及在黑暗中低鳴脈動著的綠光之外，沒有任何東西在動。現在該來處理這扇門了。製造這東西的人顯然下了一番苦功。門的中央嵌著一個大圓環，圓環上等距固定著六個較小的圓盤。你伸手摸了摸其中一塊，發現比起房間裡的溫度，它冰冷得出奇。你再用力壓下去，一陣吃力的嘎吱聲在房內迴盪，其中一塊圓盤不情願地轉動了一下。你使出更大的力氣，發現就連整個大圓環也能跟著旋轉。你們花了好一番工夫，把圓環和圓盤轉成各種不同的組合，但除了製造出一堆噪音之外，這扇門依然紋絲不動。\n\n你們湊近仔細觀察，發現裝置外圍的牆壁上刻著許多符號。從最上方開始順時針看去，依序是骷髏、聖甲蟲、三角形、月亮、星星和船錨。它們肯定代表著某種含義，但儘管令人不甘，在沒有更多線索的情況下，你們今天是解不開這個謎題了。\n\n獎勵：\n獲得 2 點集體獎勵。"
     },
     {
       "id": "s_10",
@@ -16991,7 +17011,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "42.4",
         "65.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nIt’s one thing to fight a horde of enormous, frost-coated warriors, but it’s another entirely to fight them in a place where the very air drains your strength. These plains frustrate you—the spikes, the cold—they leach your energy at such an incredible rate that, after catching your breath, you smash the remaining ice spikes in the hope that it foils whatever machinations the Icespeakers were planning.\n\nYou stow your weapons and look further out out into the tundra. There are more: around another field of spikes a short sled ride destroy away, mocking you with their presence. the You remount your sled and head further their east, determined to put an end to this nonsense, but as you approach the second field, your determination turns to despair. The first field was perhaps the size of a small orchard, but this one stretches far into the distance, extending all the way\n\nto the Whitefire Wood, where it bends like a river. It’s much too large to by hand, so you’ll have to follow trail of spikes and hope it leads to source.\n\nRewards:\nGain 1 morale and 1 inspiration. New Scenario: Crystal Fields 18 PERMISSION.",
+      "conclusionZh": "結論：\n對付一群體型龐大、渾身覆霜的戰士是一回事，但在連空氣都會抽乾體力的地方跟他們搏鬥，又是另一回事了。這片平原讓人煩躁不已——那些冰刺、那股刺骨的寒意——正以驚人的速度榨乾你們的精力。喘口氣之後，你們把剩下的冰刺一一砸碎，希望能藉此破壞冰語者（Icespeakers）正在策劃的陰謀。\n\n你們收起武器，往苔原更深處望去。還有更多：只要坐一小段雪橇（sled），遠處又有一整片冰刺像是在嘲諷你們似的矗立著。你們重新跨上雪橇繼續往東，決心徹底終結這些荒唐事；但當你們靠近第二片區域時，這股決心卻化為了絕望。第一片冰刺頂多像一座小果園那麼大，可眼前的這一片卻一路綿延至遠方，甚至直達白火林（Whitefire Wood），在那裡像河流般蜿蜒曲折。這規模實在太大，光靠雙手根本毀不完，你們只能順著冰刺的痕跡繼續追蹤，希望這條線索能引領你們找到源頭。\n\n獎勵：\n獲得 1 點士氣（morale）與 1 點靈感（inspiration）。解鎖新劇本：水晶原野（Crystal Fields）18。"
     },
     {
       "id": "s_11",
@@ -17011,7 +17033,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "47.2",
       "linkedSections": [
         "47.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe mighty Algox gasps at your feet, choking out a final curse. “You... your pathetic flailing does n-nothing...” Coughs wrack her chest and blood drips into the snow. “I never planned to leave this mountain alive. Your fate is already sealed. The mountain... it falls.” Her eyes go dull and her body relaxes into death, but her words still echo. You stand for a moment, thinking. Could she have really done so much, or was that simply the frustrated ravings of defeat?",
+      "conclusionZh": "結論：\n那名強大的阿爾戈克斯人（Algox）在你們腳邊喘著氣，從喉嚨裡擠出最後的詛咒。「你們……你們這些可悲的掙扎毫無……毫無意義……」劇烈的咳嗽震動著她的胸膛，鮮血滴落在白雪上。「我從沒打算活著離開這座山。你們的命運早已註定。這座山……就要垮了。」她的雙眼失去神采，身軀隨著死亡而癱軟，但她的話語卻仍在空氣中迴盪。你們在原地站了片刻，陷入沉思：她真的已經做到這種地步了嗎，抑或那只是敗亡前不甘的囈語？"
     },
     {
       "id": "s_12",
@@ -17032,7 +17056,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "23.2",
         "34.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nHow long has this place been hidden, buried and forgotten by the rest of the world? And how could these metal creatures still be functioning after all that time? It gives you pause, this line of questioning, because to answer it would upturn your understanding of history entirely. Perhaps, then, you should keep your thoughts on present matters. You search the preserved room carefully, minding that you don’t trigger any\n\nsurprises lying in wait. Near the doorway you find a series of small indentations set in the floor that glow with a faint blue light. You dust them off and study their strange luminescence, realizing that the indentations are shaped much like the automatons’ feet—conduits, perhaps, some way for the machines to regain power. But if that is true, then there must be a power source. You fiddle with the conduit ports and discover that each is connected to a thin\n\nmetal cord buried underneath the stone floor, and those cords in turn run farther into an eastern passage. That path is dark, however, and there’s no telling how many automatons wait at its end.\n\nRewards:\nGain 15 each. New Scenario: Temple of Liberation 20 PERMISSION.",
+      "conclusionZh": "結論：\n這個地方究竟被隱藏、埋葬，並被世人遺忘了多久？而這些金屬生物，又怎麼可能在過了那麼久之後依然運作？這個念頭讓你們忍不住停下來思索——因為一旦找到答案，恐怕會徹底顛覆你們對歷史的認知。或許，還是先專注於眼前的事吧。你們仔細搜查這間保存完好的房間，小心翼翼地避免觸動任何潛伏的機關。在門口附近，你們發現地板上有一排微微散發藍光的小凹槽。拂去灰塵仔細研究這道奇異的微光後，你們意識到那些凹槽的形狀簡直就像自動機械（automatons）的腳印——或許是某種導管，讓這些機器得以重新獲取能源。但如果真是如此，這裡必定有個能源核心。你們研究了一下那些導管接口，發現每個接口都連著一條埋在石板地底下的細金屬線，而這些金屬線一路延伸進東側的通道。不過那條通道一片漆黑，誰也不知道盡頭究竟還等著多少 automatons。\n\n獎勵：\n每人獲得 15 點。解鎖新劇本：解放神殿（Temple of Liberation）20。"
     },
     {
       "id": "s_13",
@@ -17055,7 +17081,9 @@ window.FH_GAMEDATA = {
         "44.1",
         "38.2",
         "12.6"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nFeather and flesh coat the ivory bridge, but the fiends are gone, their wasted bodies fallen into the crashing waters below. The birds that remain caw furiously and retreat westward toward a far-distant line of trees. The air grows silent except for the steady tide, and you give yourselves a moment to think. The northern coast is a madness unique to itself. That such strange things could exist up here at the end of the world stretches your minds to the limits of wonder. What more awaits you beyond these bone bridges, if these are only the outermost ridges of the place? You cross the fjords and see that the coast bends to the north. You can continue following it, hoping to reach wherever the shard of coral is leading you 21 . Or—you look back at the western forest—or you could make a small detour and see what oddities lie hidden in the trees 32 .\n\nRewards:\nGain “Dead Raven” 233. New Scenarios: Realm of Endless Frost 21 , Ravens’ Roost 32",
+      "conclusionZh": "結論：\n羽毛與血肉鋪滿了象牙色的橋面，但那些惡魔已經不在了，殘破的屍體墜落進下方奔騰咆哮的海水裡。剩下的飛鳥憤怒地呱呱叫著，往西邊遙遠的樹林退去。空氣漸漸安靜下來，只剩下規律的潮聲，你們也趁機喘口氣、理理思緒。北海岸有著屬於它自己的瘋狂；在這個世界盡頭居然存在著如此奇異的東西，實在遠遠超出了你們的想像。如果這裡還只是這片區域最外圍的山脊，那麼跨越這些骨橋之後，前方還會有什麼等著你們呢？你們穿過峽灣，看見海岸線往北彎曲。你們可以繼續沿著海岸前進，希望能抵達珊瑚碎片指引的目的地 21；或者——你們回頭望了眼西邊的森林——也可以稍微繞個路，去看看樹林裡藏著什麼怪東西 32。\n\n獎勵：\n獲得「死去的渡鴉（Dead Raven）」233。解鎖新劇本：無盡霜域（Realm of Endless Frost）21、渡鴉棲巢（Ravens’ Roost）32。"
     },
     {
       "id": "s_14",
@@ -17075,7 +17103,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "4.1",
       "linkedSections": [
         "4.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe shard breaks loose with a final heave, skittering onto the stones. All at once, the battle around you stops. The creatures turn and stare, their eyes wide, and then flee, shrieking into the water. The new shard is much like the first piece you found, small and hollow, but still you are taken by its beauty. In fact, you are so transfixed that you hardly notice that several new shapes have risen from the water around you. That is, until a lilting echo rings out, like a musician playing a crystal glass. You turn and find a semi-circle of Lurkers watching you from the shallows. You prepare for another fight, but the monsters make no move to attack. Instead, the Lurker in the center tilts her head, repeating the same eerie tone. You realize then that she didn’t actually make a sound, but somehow caused you to “hear” its greeting inside your heads. The echo fades, and with it you feel your aggression wash away—you won’t need your weapons. The Lurker steps forward from the others, and a shared vision flashes through your minds: sunlight filtering through coastal shallows, dancing in dappled waves over a delicate coral reef. The vision fades almost instantly, but you realize with surprise that the Lurker is introducing herself: This image—Sun in Shallows—is the creature’s name. The Lurker turns her attention to the coral shards. She wants them too, you can tell; whatever pull you feel from the shards tugs at these Lurkers twice as hard. You\n\nsense sadness, confusion, jealousy that Finally, the shards have chosen land-dwellers. back But Sun in Shallows doesn’t move to take the the treasures; instead, she inhales deeply, darkness her chinked carapace swelling. When she forevermore. exhales, you feel another vision invite itself into your mind—a story told in a The series of psychic images. in before Deep, deep beneath the waves, a beautiful the crown rests on a pedestal in a palace made All of woven amethyst coral—the work of all-consuming thousands of architects over hundreds of lingers years. A throng of Lurkers has assembled question: to witness a coronation. The The crown calls to you from within the their vision, consuming your focus as the rest of taught the image fades away. You draw closer to the it, feeling its power, but as you reach out to touch it, a cloud of inky sludge emerges You and swirls around the crown, shattering it into and plunging the assembled Lurkers into Lurkers darkness. The crown is gone. one minds. What follows is a period of blind frenzy. You don’t know how many years pass And in the vision, but you watch as the great drawing underwater empire collapses, its citizens’ into minds reduced to animal instinct. Artistry, craft, even language—all are forgotten in the Lurkers’ decline. Then, in the darkness, hope: a pinprick, an oasis of light in the endless black sea. Then another, then another, calling out to each other. They are pieces of the ruined crown, scattered across the world. You see a few Lurkers in these oases begin to stir from their haze and seek the shards out, though the other Lurkers remain in the clutches of the inky water.\n\na plea: you see the shards pull together in your vision, re-making coral crown and banishing the from the realm of the Lurkers vision fades, and you’re left blinking the sunlight. Sun in Shallows stands you, her hope for the future of ancient Lurker kingdom laid bare. that remains of your vision is the pull of the crown, which in your minds as if asking a Will you do it? creatures stand patiently in the surf, huge, barrel-sized claws hanging before them. You feel the sting of crown, the emptiness in your chest. nod, and Sun in Shallows breaks celebratory chitters. She and most descend back into the waters, but remains, an offer of aid clear in your then the shards redouble their pull, you now to the east, farther out the sea.\n\nRewards:\nChoose one: Unlock class box OR unlock class box. Gain “Coral Shard” and “Shard Seeker” campaign stickers. Add event WO-81 to the winter outpost deck. New Scenario: Ice Floes 22",
+      "conclusionZh": "結論：\n最後一次用力撬動後，碎片終於脫落，骨碌碌地滾到石頭上。瞬間，周圍的戰鬥戛然而止。那些生物轉過頭來，睜大雙眼凝視著，隨後尖叫著逃進水裡。這塊新碎片與你們找到的第一塊非常相似，細小而中空，但依然讓你們為它的美麗著迷。事實上，你們看得太入神，幾乎沒注意到周圍水面上又浮出了幾個新的身影——直到一陣輕快悠揚的迴音響起，宛如樂師在演奏水晶杯。你們轉過頭，發現淺灘上有半圈潛伏者（Lurkers）正注視著你們。你們做好了再戰一場的準備，但那些怪物並沒有發動攻擊的意思。相反地，正中央的那隻 Lurker 歪了歪頭，重複了剛才那道詭異的音調。你們這才意識到牠根本沒有發出聲音，而是不知怎麼地在你們腦海中直接「響起」了問候。迴音漸漸消散，你們心中的敵意也隨之被沖刷殆盡——看來不用動武器了。\n\n那隻 Lurker 從同伴中走了出來，一道共享的幻象瞬間在你們腦海裡閃過：陽光穿過淺灘的海水，在精緻的珊瑚礁上舞動著斑駁的波影。幻象幾乎轉瞬即逝，但你們驚訝地領悟到這隻 Lurker 正在自我介紹：這個畫面——淺灘之陽（Sun in Shallows）——就是牠的名字。牠將目光轉向珊瑚碎片。你們感覺得出來，牠也想要這些碎片；無論碎片對你們有多大的吸引力，對這些 Lurkers 而言肯定強烈了兩倍。你們感覺到牠的悲傷、困惑與嫉妒——嫉妒這些碎片竟然選擇了陸地居民。但 Sun in Shallows 並沒有伸手去奪取寶物；相反地，牠深深吸了一口氣，布滿裂痕的甲殼隨之膨脹。當牠吐氣時，你們感覺到另一段幻象進入腦海——一個透過心靈圖像訴說的故事。\n\n在極深極深的海底，一頂美麗的王冠靜靜置於一座由紫晶珊瑚編織而成的宮殿基座上——那是數千名建築師歷經數百年心血的結晶。大批 Lurkers 聚集於此見證加冕典禮。幻象中的王冠呼喚著你們，奪走了你們全部的注意力，周圍的景象隨之淡去。你們湊近它，感受著它的力量，然而當你們伸手觸碰的瞬間，一團墨黑色的淤泥湧出並纏繞住王冠，將它擊碎，也讓在場的 Lurkers 瞬間陷入無邊黑暗。王冠消失了。接下來是一段盲目狂亂的歲月。你們不知道幻象中過了多少年，只眼睜睜看著這個偉大的海底帝國崩潰，子民們的理智退化成了野獸的本能。藝術、工藝，甚至語言——一切都在 Lurkers 的衰落中被遺忘了。然而，在黑暗之中出現了希望：一點微光，宛如無盡黑海中的一片綠洲。接著是另一點、再另一點，彼此呼喚著。那是散落世界各地的王冠碎片。你們看見這些綠洲裡有少數 Lurkers 開始從迷茫中清醒，踏上尋找碎片的旅程，儘管其餘的 Lurkers 仍被困在墨黑的海水中。\n\n最後是一個懇求：在幻象裡，你們看見碎片重新聚攏，重塑珊瑚王冠，將黑暗永遠驅逐出 Lurkers 的國度。幻象消散，你們在陽光下眨了眨眼。Sun in Shallows 站在你們面前，毫無保留地展現了她對這個古老 Lurker 王國未來的期盼。幻象留下的唯一餘韻，是王冠的牽引，在你們腦海中迴盪著，彷彿在發問：你們願意這麼做嗎？那些生物耐心地站在浪花裡，巨大的桶狀蟹鉗垂在身前。你們感受到王冠的刺痛與胸中的空虛。你們點了點頭，Sun in Shallows 隨即發出歡欣的咔噠聲。她與多數同伴沉回了水中，但有一隻留了下來，你們腦海中清楚地浮現出願意提供協助的念頭。隨後，碎片再次加倍散發出牽引力，將你們拉向東方更深的海域。\n\n獎勵：\n擇一：解鎖一個職業盒，或解鎖另一個職業盒。獲得「珊瑚碎片（Coral Shard）」與「碎片尋覓者（Shard Seeker）」戰役貼紙。將事件 WO-81 加入冬季前哨事件牌堆。解鎖新劇本：浮冰群（Ice Floes）22。"
     },
     {
       "id": "s_15",
@@ -17095,7 +17125,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "70.3",
       "linkedSections": [
         "70.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\na It’s over. The demon lies ruined beneath carrying you, its life ebbing slowly out, but still, entered it speaks. Second, “Your efforts mean nothing. Our close machinations are ageless. We will gather radiating our power and turn this world to ash.” It’s warmth glossy eyes swivel toward the tower above, It’s and a terrible smile curls over its face. flowing “Even now my kin prepare to destroy you mortal upstarts and your failed outpost.” Acting ruined The demon tries to laugh but the effort it pushes it over the edge. The creature’s to body swells and then sinks down, second breaking its physical barriers and from dissolving into a slick of prismatic fluid understand. that seeps through the grates below you, thing, leaving only a greasy smear behind. upper have However, with the demon’s passing you notice that the machines—what few were still hanging on—suddenly drop to the floor, dormant. A connection, perhaps, between them and the infernal creature. Taking stock of the chamber again, you find two points worthy of inspection. First is a stairwell leading down, where\n\nnumber of the automatons had been their cargo when you first 23 . the beam of light. Standing to it, you can feel its sickly energy outward, and yet there is a to it that is not entirely repellent. like some immense tropical waterfall in reverse. on a hunch, you grab a hunk of machine from the floor and toss into the light. It hovers there, begins fall, and then vanishes from sight. A later, you hear a soft metal clang somewhere up above, and you Teleportation magic is a fickle but if you decide to investigate the levels of this tower, at least you now a way up 24 .\n\nRewards:\nGain 1 collective , 1 collective , and 1 collective . New Scenarios: Spire Basement 23 , Upper Spire 24 PERMISSION.",
+      "conclusionZh": "結論：\n結束了。那隻惡魔癱倒在你們腳下，生命正緩慢流逝，但它仍開口說道：「你們的努力毫無意義。我們的謀劃超越時代，我們會匯聚力量，將這個世界化為灰燼。」它混濁的雙眼轉向上方的塔樓，臉上勾起一抹駭人的笑容。「就在現在，我的同族也正準備毀滅你們這些凡人跳樑小丑，以及你們那個失敗的前哨站。」惡魔試圖放聲大笑，但這點力氣卻耗盡了它最後的生機。它的身軀膨脹後塌陷，衝破了物理界線，融化成一灘閃爍著稜鏡光澤的液體，滲過你們腳下的鐵柵欄，只留下一道油膩的污漬。\n\n然而，隨著惡魔的死亡，你們注意到那些機器——少數仍在運作的——突然砰然倒地，陷入休眠。這隻地獄生物與它們之間，或許存在著某種連結。重新打量這間密室後，你們發現有兩個地方值得調查。第一是一座通往地下的樓梯，你們剛進來時，不少自動機械（automatons）正將貨物搬往那裡 23。第二則是那道光束。站在它旁邊，你們能感覺到它散發著病態的能量，但卻又帶著一股並非完全令人排斥的溫熱感，彷彿某座龐大的熱帶瀑布正在倒流。出於直覺，你們從地上撿起一塊機器殘骸丟進光束裡。它在那裡懸浮了一會兒，開始墜落，隨即消失在視線之中。一秒後，上方某處傳來一聲輕微的金屬碰撞聲，你們這才明白了。傳送魔法雖然難以捉摸，但如果決定調查這座塔樓的上層，至少你們現在知道該怎麼上去了 24。\n\n獎勵：\n獲得 1 點、1 點與 1 點集體獎勵。解鎖新劇本：尖塔地下室（Spire Basement）23、尖塔上層（Upper Spire）24。"
     },
     {
       "id": "s_16",
@@ -17116,7 +17148,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "48.2",
         "90.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nBent metal and smashed rock lies heaped all around you, and finally, the alarm stops. The elevator continues to drop, and the walls around you vanish completely, the shaft opening up into a vast, yawning blackness. You hang in immeasurable emptiness, the only sound the creaking of the elevator cords as the platform descends. After a long, sobering gap of time, the platform finally comes to a stop. You\n\nstep carefully from the elevator and find head even more metal: a walkway built in two what directions. There is little to see in any direction on this metal grating, but far to the right you can make out a single light flashing red. It’s a fair distance away but you’re certain it’s the same light as the elevator’s security system, which means there will be more machines waiting in that direction. You can’t go back the way you came, so you have to choose: You can either head straight for the light and fight these defenders head on 25 , or you can\n\nthe opposite way, to the left, and see lies in that direction 26 .\n\nRewards:\nGain 5 each. Gain 1 inspiration. Place map overlay sticker Y on the map in location Y (C10). New Scenarios: Rusted Tunnels 25 , Quatryl Library 26",
+      "conclusionZh": "結論：\n扭曲的金屬與碎石堆滿了你們四周，最後，警報聲終於停了下來。升降梯繼續往下降，周圍的岩壁徹底消失，豎井豁然開朗，化作一片龐大而深邃的漆黑。你們懸吊在無邊的虛空中，唯一的聲音是升降梯鋼索隨著平台下降時發出的嘎吱聲。過了一段漫長得令人冷靜下來的時間後，平台終於停住了。你們小心翼翼地踏出升降梯，發現前方還有更多的金屬結構：一條分岔成兩個方向的空中走道。站在這片金屬格柵上，無論往哪個方向看都幾乎什麼也瞧不見，但右邊遠處隱約能辨認出一盞閃爍著紅光的燈。雖然距離相當遠，但你們敢肯定那是和升降梯防禦系統一模一樣的燈光，意味著那個方向肯定還有更多機器在等著。來時的路已經回不去了，所以你們必須做出選擇：要麼直接朝紅燈前進，正面迎戰這些守衛 25；要麼反方向往左走，看看那邊藏著什麼 26。\n\n獎勵：\n每人獲得 5 點。獲得 1 點靈感（inspiration）。將地圖覆蓋貼紙 Y 貼於地圖位置 Y（C10）。解鎖新劇本：鏽蝕隧道（Rusted Tunnels）25、夸特利圖書館（Quatryl Library）26。"
     },
     {
       "id": "s_17",
@@ -17137,7 +17171,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "82.1",
         "42.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nIt is no small feat to face down a room full of wraiths and live to tell about it, and yet here you stand, victorious. With the spirits gone, you turn your attention to the nextmost pressing matter: treasure. You pry open the chest without any trouble, and inside you find a stockpile of treasure from an age long past—gold coins and rare baubles made from silver and brass. You raise your torch and survey the mound in glittering warm light, but as you do, you notice that just behind the dais on which the chest sits stands another door. Much like the others, it’s covered in a complex iron mechanism; however, unlike the other doors, this one has been decorated with an intricately carved relief.\n\nRewards:\nGain 2 each. New Scenario: Depths of Delirium 27",
+      "conclusionZh": "結論：\n面對一整個房間的怨靈還能活著說出來，這絕非易事，但你們就站在這裡，贏得了勝利。亡靈消散後，你們將注意力轉向下一個最要緊的事：寶藏。你們毫不費力地撬開了寶箱，裡頭藏著來自遠古時代的大量財富——金幣，以及銀與黃銅打造的珍稀飾品。你們舉起火把，在溫暖的火光下審視著這堆閃閃發光的財寶，但就在這時，你們注意到放置寶箱的高台後方還有一扇門。與其他的門一樣，這扇門覆蓋著複雜的鐵製機關；然而不同的是，這扇門上還裝飾著一幅雕刻極為精細的浮雕。\n\n獎勵：\n每人獲得 2 點。解鎖新劇本：譫妄深淵（Depths of Delirium）27。"
     },
     {
       "id": "s_18",
@@ -17158,7 +17194,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "13.1",
         "91.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou spin in every direction, scanning for more mounds speeding toward you or dead bodies rising from the snow, but after a moment you’re sure: it’s finally over. You turn to the lone surviving Algox. It is one of the Icespeakers, but he’s badly wounded. You motion to the field, to the spikes of ice and the dead Algox that lie behind you, and ask what it was all for. A look of desperation falls over the wounded Algox. “If you had asked weeks ago, I would have said it was for justice... But now, it looks like a reason to get ourselves killed.” You offer to take him back to Snowscorn and the Snowspeakers, where he may get healing in exchange for information about this whole plot. The survivor shrugs, but you sense a willingness in him. “Fine then, warm-bloods. Take me back. I want to look the snow-sniffers in the eye.” After a day of travel you arrive at the mountain and find the Snowspeaker chief in the central chamber. “You bring curious reports,” the chief says, turning toward the captured Icespeaker, “And you, ice-lover,” she leers at the captured Icespeaker. “What can you say of yourself? What are these ‘conduits’?” The battered Algox speaks plainly. “They are weapons,” he snorts, and a ripple of\n\nangry shock shoots through the assembled crowd. “A forest of crystals that, when called upon by the Icespeakers, would unleash a force that no army could withstand.” His words still carry venom, but they are thinned by exhaustion. “However, Geryuu has turned against us, sending burrowers to slaughter us all. I have seen what this path yields: endless retribution and bloodshed. I wish for rest; that is all.” Outrage. The room breaks into full debate and your ears ring from the noise. “Enough!” Chief Lanprul erupts and a thunderous crack emanates through the room. She looks out over the gathered heads of her kin. “This one speaks truth,” she says, decisively. “There is no way forward through war. We have fought the ice-cult for centuries, and yet we are no closer to peace. There will never be a time when bloodshed is not met by more bloodshed, and I say now is the time for change.” “You are as naïve as your ancestors then.” A tall young Snowspeaker steps forward and addresses the crowd, her voice thick with arrogance. “Sit down, Denpang!” The chief instructs, but the young Snowspeaker does not move. “Shall we simply stand by and let these heretics activate their weapons, destroying our families in the Whitefire\n\nWood?” She asks. A clamor of “No,” rises up. “No, of course not,” the newcomer, Denpang, smirks at the chieftain. “And with these champions on our side, we will have victory once and for all. We must plan for an assault, and these warmbloods had best come with us if they wish to remain in our favor.” With a final confident snort, the young Algox departs, taking with her a sizable portion of the gathered Snowspeakers. The chief nods as if she expected such an outcome. “Do not listen to her,” she says. “It is peace we must seek. I have a plan to heal the divide between our two groups, but it will take time to arrange a peace summit with the Icespeakers. And I will also do what I can to delay Denpang’s assault. When the time comes, I hope you will join me instead, and we will truly end this war.”\n\nRewards:\nGain 1 morale. Gain one random item blueprint.\n\nSection Links:\nAdd 122.3 to the calendar in four weeks.",
+      "conclusionZh": "結論：\n你們轉身環顧四面八方，仔細掃視是否還有更多急速逼近的土堆，或是從雪地裡爬起來的屍體；但過了片刻，你們終於確定：一切總算結束了。你們轉向唯一倖存的阿爾戈克斯人（Algox）。他是名冰語者（Icespeaker），但身受重傷。你們指著這片原野、那些冰刺，以及身後倒下的 Algox 屍體，問他這一切到底是為了什麼。這名受傷的 Algox 臉上露出一抹絕望的神色。「如果你幾週前問我，我會說是為了正義……但現在看來，這只是找個理由讓自己送命罷了。」你們提議帶他回雪怒山（Snowscorn）去見雪語者（Snowspeakers），讓他在那裡接受治療，作為交換，他必須說出整個陰謀的來龍去脈。倖存者聳了聳肩，但你們感覺得出他願意配合。「好吧，熱血種。帶我回去吧。我想直視那些愛嗅雪的傢伙的雙眼。」\n\n經過一天的跋涉，你們抵達了山裡，在中央大廳找到了 Snowspeaker 族長。「你們帶來了很有趣的報告，」族長說道，接著轉向被俘的 Icespeaker，「還有你，愛冰的傢伙，」她斜睨著對方，「你有什麼話想說？這些所謂的『導管（conduits）』是什麼東西？」渾身是傷的 Algox 直截了當地回答：「那是武器。」他哼了一聲，在場眾人頓時爆出一陣既憤怒又震驚的騷動。「一整片水晶森林，一旦由 Icespeakers 喚醒，就會釋放出任何軍隊都無法抵擋的力量。」他的話語裡仍帶著毒刺，但已被疲憊沖淡了許多。「然而，格爾尤（Geryuu）已經背棄了我們，派了掘地獸來屠殺我們所有人。我已經看清這條路的下場：無止盡的報復與流血。我只想歇息，如此而已。」\n\n全場頓時嘩然，大廳裡爆發了激烈的爭辯，吵得你們耳膜生疼。「夠了！」蘭普魯爾（Lanprul）族長怒喝一聲，震耳欲聾的裂響迴盪在廳內。她掃視著聚集在面前的族人們，語氣堅定地說：「這個人說的是實話。靠戰爭是沒有未來的。我們跟這群冰教徒打了好幾個世紀，卻一點也沒有更接近和平。流血只會換來更多流血，我說，現在是改變的時候了。」\n\n「那麼你簡直跟你的祖先一樣天真。」一名高挑的年輕 Snowspeaker 站了出來，面向眾人說道，語氣裡透著滿滿的傲慢。「坐下，丹龐（Denpang）！」族長喝令道，但這名年輕的 Snowspeaker 卻紋絲不動。「難道我們要袖手旁觀，任由這些異端啟動他們的武器，毀滅我們在白火林（Whitefire Wood）的家人嗎？」她問道。群眾立刻高聲喊道：「不要！」Denpang 朝族長冷笑一聲：「沒錯，當然不能。只要有這幾位英雄站在我們這邊，我們就能徹底贏得勝利。我們必須策劃一場突襲，而這些熱血種如果想繼續得到我們的青睞，最好跟我們一起來。」這名年輕的 Algox 最後自信地哼了一聲，便帶著相當一部分的 Snowspeakers 離開了大廳。族長點了點頭，彷彿早已預料到會有這樣的結果。「別聽她的，」她說道。「我們必須追求和平。我有個計畫能彌合兩派之間的分歧，但安排與 Icespeakers 的和平峰會需要時間。我也會盡力拖延 Denpang 的突襲。到時候，我希望你們能選擇站在我這邊，一起真正終結這場戰爭。」\n\n獎勵：\n獲得 1 點士氣（morale）。獲得一張隨機物品藍圖（random item blueprint）。\n\n章節連結：\n將 122.3 加入四週後的日曆中。"
     },
     {
       "id": "s_19",
@@ -17178,7 +17216,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "",
       "linkedSections": [
         "75.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe last of the black shards explodes into a thousand tiny fragments, and the spirits snuff out with a hush. The howling and trembling of the mountain ceases at once. You are left stilled by the silence. The walls and ceiling are all riddled with cracks, and the floor is rent with jagged scars. It seems that the battle ended not a moment too soon.\n\nChief Elland stands and groans, his enormous muscles steaming in the frigid air. “This... this cannot continue,” he says. “Look. Look at what’s befallen the Skyhall: such sacrilege, such plain hatred.” His eyes search for answers.\n\n“The Snowspeakers must be destroyed,” a new voice says, coming from down the hall. It is an older, female Icespeaker, trailed by a group of battle-worn fighters. “The only solution is to wipe them out completely. We can use the conduits our kin have erected around the Whitefire Wood to purge them from the land.”\n\nThe chief clenches his jaw and snaps back, “No, Putargal, for three centuries we have made war with the Snowspeakers, and look what it brings us. If not for the warm-bloods, our home would be rubble. More conflict is not the answer. Water poured on ice will only create more ice.”\n\nPutargal snarls, a raw contempt burning in her eyes. “Do not presume you speak for us all,” she growls. “The Snowspeakers kill us, corrupt the Skyhall itself, and threaten to destroy everything we know... and you call for peace? Those fiends must pay for what they have done this day.” She turns and begins to walk out, but stops and calls back. “You, warm-bloods. Come meet with me after you have recovered. We will honor your alliance only if you aid us in our counterattack.” And with that, she leaves.\n\nFor a moment you stand in the new silence of Skyhall, considering this new schism and how you’ve found yourself at the center of it. The Algox chief turns to you. “Please,” he says, “this is not the way. More fighting will never bring us peace. You must join me instead. I have a plan to end this brutal cycle.” The chieftain takes you aside. “It will take some time, but I believe I can arrange a peace summit with the Snowspeakers to discuss a treaty. After the damage Skyhall has sustained, and that which Putargal threatens, we must end this cycle of destruction. When the time comes, I hope you will join me instead, and we will truly end this war.”",
+      "conclusionZh": "結論：\n最後一塊黑色碎片炸裂成上千道細屑，那些亡靈也悄然熄滅。整座山的咆哮與震顫瞬間止息，四周的死寂讓你們一時動彈不得。牆壁與天花板布滿了裂痕，地面也被撕開一道道參差不齊的裂口。看來這場戰鬥結束得正是時候，再晚一刻都不行。\n\n艾蘭德族長（Chief Elland）站起身來，發出一聲低沉的呻吟，他龐大的肌肉在刺骨的寒氣中冒著熱氣。「這……這樣下去不行，」他說道。「看看吧，看看天穹大廳（Skyhall）變成了什麼樣子：如此褻瀆，如此赤裸的仇恨。」他的雙眼四下尋找著答案。\n\n「必須消滅雪語者（Snowspeakers），」大廳另一頭傳來一道新嗓音。那是一名年長的女性冰語者（Icespeaker），身後跟著一群遍體鱗傷的戰士。「唯一的辦法就是把他們斬草除根。我們可以利用族人在白火林（Whitefire Wood）周圍架設的導管（conduits），把他們從這片土地上徹底清除。」\n\n族長咬緊牙關回喝道：「不行，普塔加爾（Putargal），我們跟 Snowspeakers 打了三個世紀的仗，結果呢？看看我們落得什麼下場。要不是這些熱血種幫忙，我們的家早就變成一堆瓦礫了。更多的衝突解決不了問題——往冰上澆水，只會結出更多冰。」\n\nPutargal 低吼一聲，眼中燃燒著赤裸裸的輕蔑。「別以為你能代表我們所有人，」她咆哮道。「Snowspeakers 殺了我們的人，玷汙了 Skyhall 本身，還威脅要毀掉我們所知的一切……而你竟然還在喊著要和平？那些惡魔今天幹下的事，必須血債血償！」她轉身準備離開，卻又停下腳步回頭喊道：「喂，熱血種。等你們休養好了，來找我一趟。只有你們願意幫我們反擊，我們才會承認這段同盟關係。」說完，她便頭也不回地走了。\n\n你們在重新歸於寂靜的 Skyhall 裡佇立了片刻，思索著這場新掀起的分裂，以及自己竟莫名站到了風暴中心。阿爾戈克斯族長（Algox chief）轉向你們。「拜託，」他說道。「這不是解決之道。繼續打下去永遠換不來和平。你們必須跟我站在一起，我有個計畫能終結這個殘酷的循環。」族長將你們拉到一旁。「雖然需要一點時間，但我相信我能安排一場與 Snowspeakers 的和平峰會，商議停戰條約。經歷了 Skyhall 所受的創傷，還有 Putargal 帶來的威脅，我們必須終結這個毀滅的輪迴。到時候，我希望你們能選擇站在我這邊，一起真正終結這場戰爭。」"
     },
     {
       "id": "s_20",
@@ -17199,7 +17239,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "57.2",
         "14.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou aim true and the orb cracks. The thick glass splits like a piece of marble, and the light within it fades. A puff of smoke leaks out, smelling of burnt sap and rain. The room reels in response. The machines seize and fall silently to the ground, but the door leading onward slams shut, locked into place by thick metal gear. With the yellow glow now gone, you relight your torches and examine the door. In order to move forward, you’ll have to disable the mechanism securing it, but the system is incredibly complex. A large ring is affixed to the center of the door, and this ring holds six smaller circular plates at even intervals. You reach out and touch one of the pieces and find it strangely cold compared to the warmth of the room. You press harder and a pained creaking echoes throughout the room, one of the plates giving an unwilling turn. You press harder still, and discover the entire rings spins as well. You spend a great deal of time doing this, turning the ring and the plates into different positions, but, beyond making a fair deal of noise, the door refuses to budge. You look closer and see a number of symbols etched in the wall along the circumference of the device. Starting from the top and going clockwise, you see a skull, a scarab, a triangle, a moon, a star, and an anchor. They must mean something, but, as much as it pains you to admit, without further context, you’ll have to turn back for now.\n\nRewards:\nGain 15 gold each.",
+      "conclusionZh": "結論：\n你們瞄準得非常精準，球體隨即出現了裂痕。厚實的玻璃像大理石般裂開，裡面的光芒也隨之黯淡下來。一縷青煙滲出，聞起來像是焦黑的樹液混著雨水。整個房間產生了反應：那些機器紛紛卡住並安靜地倒地，但通往下一處的大門卻轟然關上，被厚重的金屬齒輪牢牢鎖住。隨著黃光消失，你們重新點亮火把，仔細檢查這扇門。要想繼續前進，你們得先解除鎖住它的機關，但這套系統極為複雜。門的中央嵌著一個大圓環，圓環上等距固定著六個較小的圓盤。你伸手摸了摸其中一塊，發現比起房間裡的溫度，它冰冷得出奇。你再用力壓下去，一陣吃力的嘎吱聲在房內迴盪，其中一塊圓盤不情願地轉動了一下。你使出更大的力氣，發現就連整個大圓環也能跟著旋轉。你們花了好一番工夫，把圓環和圓盤轉成各種不同的組合，但除了製造出一堆噪音之外，這扇門依然紋絲不動。你們湊近仔細觀察，發現裝置外圍的牆壁上刻著許多符號。從最上方開始順時針看去，依序是骷髏、聖甲蟲、三角形、月亮、星星和船錨。它們肯定代表著某種含義，但儘管令人不甘，在沒有更多線索的情況下，你們現在只能先折返了。\n\n獎勵：\n每人獲得 15 枚金幣（gold）。"
     },
     {
       "id": "s_21",
@@ -17220,7 +17262,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "136.3",
         "51.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nall the parties you’ve been to, this is one of the worst. The creature without any humor or grace. It simply and, like a vase dropped from a shelf, shatters into a thousand pieces. it’s done, the house begins to The doors snap open with force. An exit appears at the of this room, a new door leading a flat plain of white snow. Chunks of crash into the floor. You run and through the door, skidding to a stop in fresh powder. You look back and there the door: hovering above the ground, portal cut out of thin air. Through it you the ice realm crumble and collapse then vanish into nothingness.",
+      "conclusionZh": "結論：\n在你們參加過的所有派對裡，這絕對是最糟糕的一次。那隻生物死去時毫無幽默感也毫無優雅可言，就只是像個從架子上掉下來的花瓶，啪地碎成了一千片。一切結束後，這棟房子開始劇烈搖晃，所有房門猛地彈開。房間的盡頭出現了一個出口——一扇通往平坦雪原的新門。大塊的碎屑不斷砸落在地板上，你們奔跑著衝出那扇門，在鬆軟的新雪裡滑行著停下腳步。你們回頭一看，那扇門依然還在：它就這麼懸浮在離地半空中，宛如憑空切開的一道傳送門。透過它，你們眼睜睜看著那個冰之國度不斷崩解、塌陷，最後徹底消失在虛無之中。"
     },
     {
       "id": "s_22",
@@ -17241,7 +17285,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "96.4",
         "26.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nlast The last Lurker slumps to your feet and the gurgles under the rising pool of seawater. you Hunks of ruined hardtack and broken impossible; barrel float about your knees, blood dying be everything a sickly pink. The attackers are you’ll dead, but the ship is still sinking. find The crew work faster than they’ve ever worked before, and together you manage to stem the flood before the ship sinks too far. When it’s done, you get rid of the bodies. It takes several people to remove each of the dead Lurkers. Their wide, awkward bodies are difficult to maneuver, but they plunge into the icy depths with a satisfying noise. Then there’s only one\n\nproblem to solve: the shards. You hold things tight, but they’re still directing downward, deep into the sea. It’s to dive into this water would certain death. You hate to admit it, but have to return to town until you can another way forward.\n\nRewards:\nLose 1 collective for each set of five hexes with water tiles on tile 7-G. Gain 15 each.\n\nSection Links:\nAdd 62.2 to the calendar in two weeks. PERMISSION.",
+      "conclusionZh": "結論：\n最後一隻潛伏者（Lurker）癱倒在你們腳邊，在不斷上漲的海水裡咕嚕咕嚕地斷了氣。碎裂的硬餅乾與破木桶浮在你們膝蓋周圍，鮮血把一切染成了一種病態的粉紅色。襲擊者雖然都死了，但這艘船仍在下沉。船員們以前所未有的速度搶修，在眾人齊心協力下，總算在船沉得太深之前止住了進水。處理完畢後，你們開始清理屍體。要把這些死去的 Lurkers 搬走，每隻都得動用好幾個人。牠們寬大又笨重的身體很難移動，但最後還是伴隨一陣令人痛快的落水聲，紛紛沉進了冰冷的深海裡。接著只剩最後一個問題要解決：那些碎片。你們緊緊握著它們，但它們依然不斷指向下方、指向大海深處。要潛進這麼冰冷刺骨的海水裡根本是自尋死路。雖然很不甘願，但在找到其他前進的方法之前，你們只能先返回城鎮了。\n\n獎勵：\n板塊 7-G 上每有五個包含水域的六角格，便失去 1 點集體獎勵。每人獲得 15 點。\n\n章節連結：\n將 62.2 加入兩週後的日曆中。"
     },
     {
       "id": "s_23",
@@ -17262,7 +17308,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "105.2",
         "38.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou do not know where spirits go after you dispatch them, but you hope it’s far away. You extinguish the malevolence, releasing its grip on this chamber. What’s left is this empty room—a place made for grisly work. Without the mechanical creatures running up and down the halls, you have to guess at how the furnaces function, but it seems pretty\n\nclear: The machines feed bodies to the stoves, which in turn fuel the beam of energy through some nefarious magic. You cannot fathom who could be responsible for such an operation, but you do know where to look for them. In the rear of the chamber there is an elevator: a metal platform set into the floor, strung up to a system of pulleys and chains leading upward. The controls are\n\nclear enough; you just have to get on and push the button.\n\nRewards:\nGain one random item blueprint. New Scenario: Top of the Spire 34",
+      "conclusionZh": "結論：\n你們不知道亡靈被你們解決後會去哪裡，但希望離這裡越遠越好。你們驅散了這股惡意，解除了它對這間密室的控制。剩下的只有這座空蕩蕩的房間——一個專用來進行駭人作業的地方。沒有了在大廳裡來回奔走的機械生物，你們只能猜測這些熔爐是怎麼運作的，但答案似乎相當明顯：機器把屍體餵進火爐，再透過某種邪惡的魔法，為那道能量光束提供燃料。你們無法想像究竟是誰主使了這種勾當，但你們確實知道該去哪裡找他們。在密室後方有一座升降梯：一個嵌在地板裡的金屬平台，由一套滑輪與鐵鍊系統一路連向上方。操作方式相當清楚——只要站上去，按下按鈕就行了。\n\n獎勵：\n獲得一張隨機物品藍圖（random item blueprint）。解鎖新劇本：尖塔之頂（Top of the Spire）34。"
     },
     {
       "id": "s_24",
@@ -17283,7 +17331,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "88.3",
         "83.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nbeam, The final demon dies like ice thrown into from a weak fire. It sizzles and pops, and then melts away, its body dissolving into a “Silly wet, oily stain on the ground. When it’s an gone, you are left standing in the smallest things. chamber yet, filled with lifeless machines delays, and the ever-present pillar of light. see There is a way forward at least: a set The of iron stairs lead up to what must be then the top of this spire. But you take a few wild moments to rest before continuing on. to All this demon fighting and teleporting but is exhausting work, and you’re looking the forward to a nice drink on solid ground. know But the spire has other plans. at Frosthaven In the midst of your reprieve, the red better beam suddenly brightens and courses upward faster than before. It moves so fast, in fact, that it shakes the floor and lets loose splinters of stray energy. As this happens, the humming noise that you’d grown so used to rises as well, becoming a thunderous roar. You back away from the\n\nguarding your eyes. A voice calls above. things,” it says, deriding you with erratic, fluctuating tone. “Silly mortal Reveling in tiny victories, small as though I haven’t got time. I will you soon, little puppets.” beam settles down for a moment but rises once again, swelling to such a intensity that the entire spire begins shake. Whatever is up there is anything frightened of you, but you remember first demon’s warning. You don’t how long you have, but if the thing the top of the spire finishes its task, could be doomed. You had prepare for a real fight.\n\nRewards:\nGain one random item blueprint. New Scenario: Top of the Spire 34 PERMISSION.",
+      "conclusionZh": "結論：\n最後一隻惡魔像被丟進微弱火焰裡的冰塊般死去。它發出滋滋與劈啪的聲響，隨後融化消散，身軀在地上化作一灘濕答答的油膩污漬。一切結束後，你們獨自站在這間至今最小的一間密室裡，周圍擺滿了毫無生氣的機器，以及那道始終存在的光柱。至少這裡還有繼續往前的路：一座鐵梯通往這座尖塔的頂端。但你們決定先稍作歇息再繼續前進。又是打惡魔又是傳送，這差事實在太耗費體力了，你們此刻只想回到堅實的地面上好好喝一杯。\n\n但尖塔似乎另有打算。就在你們喘息之際，紅色光束突然大亮，比先前更加猛烈地向上奔湧。事實上，它移動得如此之快，甚至震動了地板，還釋放出四處亂竄的能量碎片。與此同時，你們原本已經習慣的嗡嗡聲也隨之拔高，化作一陣震耳欲聾的咆哮。你們護著雙眼從光束旁退開。一個聲音從上方傳了下來。「蠢透了的凡人玩意兒，」那個聲音用飄忽不定的語調嘲弄著你們。「竟然沉浸在這點微不足道的勝利裡，好像我沒時間理你們似的。我很快就會來見你們了，小傀儡們。」光束短暫平靜了一瞬，隨即再次暴漲，強度驚人到整座尖塔都開始劇烈晃動。不管上面的傢伙是什麼，它顯然一點也不怕你們；但你們還記得第一隻惡魔的警告。你們不知道還剩多少時間，但如果尖塔頂端的那東西完成了它的任務，霜港鎮（Frosthaven）恐怕就要完蛋了。你們得做好準備，迎接一場真正的硬仗。\n\n獎勵：\n獲得一張隨機物品藍圖（random item blueprint）。解鎖新劇本：尖塔之頂（Top of the Spire）34。"
     },
     {
       "id": "s_25",
@@ -17305,7 +17355,9 @@ window.FH_GAMEDATA = {
         "16.1",
         "58.2",
         "61.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nMachines and more machines. What you wouldn’t give for an enemy that simply bled. But with the tunnels smashed and the room cleared out, the tide of metal creatures finally comes to an end. As you wipe the sweat and dust from your brow, an odd, high-pitched noise begins to fill the air. You clear out your ears, but the noise persists. It almost sounds like words. “I say, down here, friends,” the noise says again. You look down and discover that the source is actually a Quatryl. The man is tucked at the far end of the tunnel, imprisoned in a small segment of tubing. Several bars of scrap metal have been forced over the entrance in order to create a rudimentary cage. “Well I should say, quite a fight you gave those machines,” the Quatryl says. He appears to be in good humor despite his obviously poor condition. His shirt sleeves and pant legs are all so frayed that bits of fabric hang down like moss. His breathing too is ragged, his chest rising and falling with a labored wheeze. “In any case, I’m mighty pleased to see you all. I quite expected my rescue party sooner, but this should do well.” With a bit of effort, you pry the Quatryl loose and, as soon as he’s free, watch him stretch with genuine pleasure. “Ah then, now we can have a proper introduction.” He extends a long, delicate\n\nhand. “Crain Tallengyr, at your service.” idea Now, You introduce yourselves, explaining ancient that while you aren’t a rescue party per a se, you’re happy to lend a hand, and you since ask how he came to be caged so far below have ground. You learn through an exceedingly in self-important lecture that Crain is an command academic who ventured down here pauses one year ago on an ill-advised solitary theory. exploration. He was eventually captured the by the machines and has been kept prisoner ever since. “Anyway, these You ask whether he knows another way something, out of this complex other than that infernal my elevator. “I should say I do,” says the I Quatryl, nodding emphatically. “I’ve been is here a year and am well versed in this ominous place, and the Unfettered have a dozen holds dozen little ways to ingress and egress as they please.” “Oh time You stop him for a moment and question collapses this term, “the Unfettered.” more best “Oh yes, right, well, that’s what they’ve give named themselves, you see? The machines, that is. Unfettered. They were built long ago by an elder civilization. You see—” Crain dives back into his prison cell and pries up a piece of bent metal to reveal a hidden stash. When he reemerges he’s holding a sheaf of folded papers that look to be cut from a larger text. “They left a history! Whoever they were, they were kind enough to record some of their thoughts and, although their script is quite archaic, I think I’ve got the general\n\nthrough some of the illustrations. originally it would appear that these engineers created the machines as source of cheap labor, but in the years it would seem that the machines found a way to keep themselves operation without anyone around to them, hence their name.” Crain for you to look impressed with his A piece of dead machine clatters to ground. more troubling than that is that machines appear to be planning perhaps an assault if you want opinion, and judging by their numbers, don’t know that any force above ground prepared to take them on.” At this utterance, the Quatryl groans and his head. my, I think I’ve spent too much in that cage...” Crain stumbles and to the ground. If you want any information out of him, it’s probably to bring him back to Frosthaven and him some time to recover.\n\nRewards:\nGain 2 collective and 2 collective . Locked Out Scenario: Quatryl Library 26\n\nSection Links:\nAdd 128.2 to the calendar in four weeks.",
+      "conclusionZh": "結論：\n機器，還是機器。你們此刻是多麼希望能遇到一個單純會流血的敵人啊。不過隨著隧道被砸毀、房間被清空，這波金屬生物的攻勢總算告一段落。就在你們擦去額頭的汗水與灰塵時，空氣裡突然響起一陣古怪又尖細的聲音。你們清了清耳朵，但那聲音仍在持續，聽起來簡直像在說話。「我說，朋友們，看下面啊，」那個聲音又喊了一遍。你們低頭一看，發現聲音的來源竟然是一名夸特利人（Quatryl）。這名男子縮在隧道的最深處，被關在一小截管道裡，入口處還硬塞了幾根廢金屬條充當簡陋的牢籠。「哎呀，我得說，你們跟那些機器打得真精彩，」那名 Quatryl 說道。儘管處境顯然很糟糕，他的心情看起來倒還不錯。他的襯衫袖子和褲腳都磨損得不成樣子，破布條像苔蘚一樣垂掛著；呼吸也十分粗重，胸口隨著吃力的喘息劇烈起伏。「不管怎麼說，能見到你們我真是太高興了。我原本以為救援隊會更早來，但這樣也挺好的。」你們費了一番工夫才把這名 Quatryl 撬出來；一獲得自由，他立刻一臉舒暢地伸了個懶腰。「啊，現在總算可以正式自我介紹了。」他伸出一隻修長纖細的手。「克萊恩・塔倫吉爾（Crain Tallengyr），隨時為您效勞。」\n\n你們也作了自我介紹，說明自己嚴格說起來並非救援隊，但很樂意伸出援手，接著問他怎麼會被關在這麼深的地底下。在一場極度自以為是的長篇大論後，你們得知 Crain 是名學者，一年前貿然獨自來這裡探險，結果不幸被機器俘虜，從此一直被囚禁至今。你們問他知不知道除了那座該死的升降梯之外，還有沒有別的路能離開這座建築群。「我當然知道，」Quatryl 用力點了點頭。「我在這裡待了一年，對這鬼地方瞭若指掌。無縛者（Unfettered）有一打又一打的小通道，想怎麼進出都行。」你們叫停了他，追問什麼是「Unfettered」。「喔對，沒錯，那是它們替自己取的名字，懂嗎？就是那些機器——Unfettered。它們是很久以前一個古老文明造出來的。你們看——」Crain 鑽回自己的牢房，撬起一塊彎曲的金屬片，露出一個秘密藏匿處。等他再出來時，手裡多了一疊摺好的紙，看起來像是從某本更大的書裡裁下來的。「它們留下了歷史紀錄！不管那些人是誰，他們好心記錄下自己的一些想法。雖然文字非常古老，但我透過插圖大概抓到了重點。這些工程師最初似乎是把機器造來當作廉價勞力，但經過多年演變，機器顯然找到了在沒有任何人指揮的情況下也能維持運作的方法——這就是它們名字的由來。」Crain 停頓了一下，等你們對他的理論露出佩服的表情。一具報廢的機器嘩啦一聲掉到地上。「更令人擔憂的是，如果想知道我的看法，這些機器似乎正在策劃一場襲擊；而且光看它們的數量，我真不知道地面上有哪支軍隊做好準備能應付它們。」說到這句話，這名 Quatryl 呻吟了一聲，抱住自己的頭。「天哪，我想我在那個籠子裡待太久了……」Crain 一個踉蹌，倒在地上。如果想從他口中套出更多情報，恐怕得先把他帶回霜港鎮（Frosthaven），讓他好好休息恢復體力才行。\n\n獎勵：\n獲得 2 點與 2 點集體獎勵。鎖定劇本：夸特利圖書館（Quatryl Library）26。\n\n章節連結：\n將 128.2 加入四週後的日曆中。"
     },
     {
       "id": "s_26",
@@ -17326,7 +17378,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "24.1",
         "131.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWhile destroying machines doesn’t quite provide the same satisfaction as, say, slaying monsters, there is a certain pleasure in returning the room to silence; libraries should be quiet, after all. Looking around, you find that the room has held up better than you’d first thought. The shelves are packed with books, and many of them are still quite legible, though their pages are brittle to the touch. You while away some time browsing, and discover two particularly illuminating texts. The first is an unusually shaped book, much taller and wider than the others. Taking it down, you find within it a complex series of diagrams—maps, you realize—that lay out a portion of this complex. You find the library, demarcated by a scribble of ink and, from the library, you can see two avenues branching outward: paths leading to what must be the central core of this place. The map shows an immense inkwork of intricate, almost knotlike design: thousands upon thousands of lines and shapes all leading toward some great labyrinthian chamber. You turn the page yet again and inside that chamber you find another, smaller room made in a triangular design. The script below the map is confusing, but it looks similar to the common word for ‘thought.’ The second book is even more helpful, though at first you take it for junk: the cover is dry, cracked leather, and half the pages have been cut out. The pages that remain offer only a dense, tight script written in a language far older than any spoken today. You are about to toss the\n\nbook aside when a voice makes you freeze. machines of “I say, you’ve found one of my favorites certain, there.” Unfettered troubling, You turn and find a Quatryl, short, dressed be in rags, shuffling through the far door with if a heavy ball and chain shackled to his their ankle. aboveground I “Of course, I’ve borrowed the best section may on something of a long-term loan,” the time. Quatryl laughs and fishes from his shirt a chamber.” sheaf of folded paper. “I’ll let you read it if you get me out of this thing.” There fought You go to the Quatryl’s side and, with a confident bit of effort, help him out of his restraints. stop You learn that he is an academic named land Crain Tallengyr who ventured down here only one year ago on an ill-advised solitary Unfortunately, exploration. He was eventually captured clearly by the machines and has been kept groans prisoner ever since. “Oh “They’re quite rude really, but they are an bit...” impressive force. Being their unwilling ground. companion all this time, I have learned out quite a bit about the Unfettered.” back time You interrupt to ask about the name, ‘Unfettered.’ “Fascinating isn’t it? That’s what they’ve named themselves, these machines. A bit melodramatic if you ask me, but I suppose it fits. Their origins are actually hidden in that tome you were about to toss.” Crain unfolds his sheaf of papers and shows you more of the cramped, eye-glazing text. “The language is archaic, but I’ve been able to glean the general idea from the illustrations. I believe that these\n\nwere once used as a source cheap labor. To what end, I am less but, as their name suggests, the work for themselves now. More however, is that they appear to planning something, perhaps an assault you want my opinion, and judging by numbers, I don’t know that any force is prepared to take them on. believe therefore, that we, or rather you, be the only party able to intervene in I can direct you toward their central is no need for deliberation. Having what machines you have, you’re in Crain’s analysis: if you can the Unfettered from attacking the above then you have to try. The question then is how to proceed. all this excitement has caused the Quatryl some stress. He and holds his head. my, I think I need to lie down for a Crain stumbles and collapses to the If you want any more information of him, it’s probably best to bring him to Frosthaven and give him some to recover.\n\nRewards:\nGain 10 each. Locked Out Scenario: Rusted Tunnels 25\n\nSection Links:\nAdd 169.3 to the calendar in four weeks.",
+      "conclusionZh": "結論：\n雖然摧毀機器不像斬殺怪物那樣有快感，但讓這間房間重新歸於安靜，倒也有種莫名的舒暢——畢竟圖書館本來就該安安靜靜的。你們環顧四周，發現這裡的保存狀況比想像中好得多。書架上塞滿了書籍，許多字跡依然清晰可辨，只是書頁一碰就顯得脆弱易碎。你們花了一點時間翻閱瀏覽，找到了兩本特別有價值的書。\n\n第一本的形狀很不尋常，比其他書都高大寬厚得多。取下來一翻，裡頭竟是一組複雜的圖解——你們這才意識到那是地圖，畫出了這座建築群的部分結構。你們找到了用一筆潦草墨跡標出的圖書館，並看見有兩條通道從這裡向外延伸，通往這地方的中央核心。地圖上畫著一幅龐大而繁複、幾乎打成死結般的線條網：成千上萬條路線與圖形全指向一座巨大的迷宮式大廳。你們再翻一頁，發現那座大廳裡還藏著一間更小的三角形密室。地圖下方的文字令人費解，但看起來頗像平常表達「思想」的字詞。\n\n第二本書甚至更有幫助，雖然起初你們以為它只是堆廢紙：乾裂的皮革封面，裡頭還被裁掉了一半的書頁。剩下的頁面只有密密麻麻、極為緊湊的文字，寫著一種遠比當今任何語言都古老的文字。你們正打算把它扔到一旁時，一道聲音卻讓你們瞬間僵在原地。\n\n「我說，你們找到我最喜歡的一本書了呢。」\n\n你們轉過頭，看見一名矮小的夸特里爾人（Quatryl）衣衫襤褸地從遠處門口蹣跚走來，腳踝上還鎖著一顆沉重的鐵球與鐵鍊。「當然，最有價值的章節我已經借走了——算是長期借閱吧，」這名 Quatryl 大笑著，從襯衫裡掏出一疊摺好的紙。「只要你們幫我解開這玩意兒，我就給你們看。」\n\n你們走到這名 Quatryl 身邊，費了一番工夫替他解開束縛。你們這才得知他名叫克萊恩・塔倫吉爾（Crain Tallengyr），是名學者，一年前貿然獨自來這裡探險，結果不幸被機器俘虜，從此一直被關押至今。「牠們其實挺沒禮貌的，不過實力確實驚人。這段時間被迫跟牠們作伴，我倒是對無縛者（Unfettered）了解了不少。」\n\n你們打斷他，問起「Unfettered」這個名字。「很迷人吧？這些機器就是這麼稱呼自己的。要我說是有點太戲劇化了，不過倒也貼切。牠們的起源其實就藏在你們剛才差點扔掉的那本古書裡。」Crain 攤開手上那疊紙，展示更多令人眼花撩亂的緊湊文字。「這門語言非常古老，但我透過插圖大概抓到了重點。我認為這些機器最初是被用來當作廉價勞力的，但具體用來做什麼我就不太確定了。不過正如牠們的名字所暗示的，這些機器現在已經是為了自己而運作了。」\n\n「然而，更令人擔憂的是，如果想知道我的看法，牠們似乎正在策劃某種行動——也許是一場襲擊；光看牠們的數量，我真不知道地面上有哪支軍隊做好準備能應付得了。因此我認為，我們——或者應該說你們——恐怕是唯一能及時介入阻止的人。我可以指引你們前往牠們的中央大廳。」\n\n根本不需要再多猶豫。既然已經見識過這些機器的本事，Crain 的分析很明顯是對的：如果有機會阻止 Unfettered 襲擊地面，你們就必須試一試。問題只在於該怎麼進行。這一番激動讓這名 Quatryl 有些吃不消，他呻吟一聲，抱住自己的頭。「天哪，我想我得躺下來休息一會兒……」Crain 一個踉蹌，倒在了地上。如果想從他口中套出更多情報，恐怕得先把他帶回霜港鎮（Frosthaven），讓他好好休養恢復體力。\n\n獎勵：\n每人獲得 10 點。鎖定劇本：鏽蝕隧道（Rusted Tunnels）25。\n\n章節連結：\n將 169.3 加入四週後的日曆中。"
     },
     {
       "id": "s_27",
@@ -17350,7 +17404,9 @@ window.FH_GAMEDATA = {
         "68.3",
         "69.2",
         "148.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nit. The monsters are dead, but you keep coral hacking at them until some sense of reason returns. It takes a good while. You When you finish, you look around and then find that the chamber has been reduced hoping to scattered bones and splashes of ooze. Your boot prints mark out a chaotic dance in luminescent green, and the tendrilled beasts, whether or not they were the source of your waking nightmares, are rendered into a slushy heap. The room, now wholly empty of life, sits vacant and cold except for a small stone box in its center. You kneel and open it, hoping that whatever treasure is stored in this long-forgotten place has been worth\n\nAnd, sure enough, a slim piece of pink stares back at you from the box. pocket the piece of the crown and march back to where you started, that the dead will stay that way.\n\nRewards:\nGain 10 and 1 each. Gain “Coral Shard” campaign sticker.\n\nSection Links:\nRead 36.7 now.",
+      "conclusionZh": "結論：\n那些怪物早就死了，但你們仍不斷揮舞武器猛砍，直到理智漸漸回籠，這才花了點時間停下來。結束後你們環顧四周，發現這間密室已經滿地散落著骸骨與飛濺的黏液。你們的靴印在發著螢光的綠色液體上踩出一場混亂的舞步，而那些長滿觸手的野獸——不管牠們是不是你們這場醒著的惡夢的源頭——都已被剁成一灘爛泥。此刻整間屋子毫無生氣，空蕩又冰冷，唯獨正中央放著一只小石盒。你們跪下來打開盒子，滿懷希望這座早被遺忘的地方裡藏著的寶物，確實值得你們付出這番代價。\n\n果然，一塊細長的粉紅色珊瑚靜靜躺在盒中，朝你們回望過來。你們把這塊王冠碎片收進口袋，踏上返回出發點的路上，心裡只祈禱著這些死物最好繼續保持死透的狀態。\n\n獎勵：\n每人獲得 10 點與 1 點。獲得「珊瑚碎片（Coral Shard）」戰役貼紙。\n\n章節連結：\n現在閱讀 36.7。"
     },
     {
       "id": "s_28",
@@ -17370,7 +17426,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "93.3",
       "linkedSections": [
         "93.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe sounds of battle surge as you sprint down the tunnel—bloody roars, flesh slamming against flesh, wooden staves cracking bone. The fight will be gruesome, you already know, but all you can do is run. The Algox emissaries, though bloodied by the fight, keep pace with you, and you all manage to escape from the cave in one piece. Only after putting a great distance between yourselves and the mountain do you stop to look back. Gurndel speaks in a low, grave tone. “Words alone will not end this,” she says. “We must show our people that we all have the same blood. And to do that, we seek the Oracle in the Whitefire\n\nWood, Mar’ogh. With it lies true wisdom. Without it, we will not see ourselves past this war. We must head for the woods and find the sacred clearing.” Barduu agrees, though she does so reluctantly. The woods lie to the east, but the trek is a dangerous one. The elders are already worn from their escape; they can’t make the trip by themselves. Night is falling, and a deep howl echoes from the mountain. They look to you.\n\nRewards:\nLose 1 morale. New Scenario: The Way Forward 38 Locked Out Scenarios: War of the Spire A 29 , War of the Spire B 30\n\nNo buildings are damaged during this attack. Instead, for each target that is unsuccessfully defended, lose 1 soldier. If you fail two or more, wreck four buildings randomly by drawing from the building deck. The deed is done. Most of the Vermlings scattered at the first signs of combat, fleeing back into whatever burrows they came from. The next morning the cleanup crew can’t locate the leader with the orange feathers among the fallen, but you rest assured they won’t consider Frosthaven such an easy target in the future.\n\nRewards:\nGain 4 collective . Do not resolve an outpost event this week.",
+      "conclusionZh": "結論：\n你們沿著隧道狂奔，身後傳來的喊殺聲越來越大——血腥的咆哮、血肉相撞的悶響、木杖擊碎骨頭的脆裂聲。你們心知肚明這場戰鬥會有多慘烈，但此刻唯一能做的只有逃跑。幾名阿爾戈克斯使節（Algox emissaries）雖然在戰鬥中受了傷，仍緊緊跟上你們的腳步，眾人總算全身而退地逃出了洞穴。直到與那座山拉開了一大段距離，你們才停下來回頭望去。古恩德爾（Gurndel）用低沉而沉重的語氣說道：「光靠言語是無法終結這一切的。我們必須讓族人看見，大家流著同樣的血。為此，我們必須去尋找白火林（Whitefire Wood）裡的神諭者——瑪奧格（Mar’ogh）。唯有它擁有真正的智慧。沒有它，我們永遠走不出這場戰爭。我們必須前往森林，找到那片神聖的空地。」巴爾杜（Barduu）雖然有些不情願，但也表示同意。森林就在東邊，但這趟旅程兇險萬分。這幾位長老在逃亡中早已筋疲力盡，根本沒辦法獨自走過去。夜幕降臨，山裡傳來一聲低沉的嚎叫。他們紛紛把目光投向了你們。\n\n獎勵：\n失去 1 點士氣（morale）。解鎖新劇本：前進之路（The Way Forward）38。鎖定劇本：尖塔之戰 A（War of the Spire A）29、尖塔之戰 B（War of the Spire B）30。\n\n（QC 備註：原文此處後段附有一段與本劇本無關的維爾姆林人（Vermlings）前哨站防禦戰結論文字，疑為來源擷取錯誤，未予翻譯。）"
     },
     {
       "id": "s_29",
@@ -17390,7 +17448,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "50.3",
       "linkedSections": [
         "50.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nBlood and ice cover the ground. Great pieces of broken spire and runoff from the battle slosh against your ankles, a tide of pink stew. The heart of their weapon is exposed before you: a great ribbon of painfully bright light writhing in the open air, ready to lay waste to an entire clan, but you will not allow that. You lunge and pierce the spire’s core. The reaction is incredible. An immense wave of energy bursts forth and tosses everything to the ground. The sound is like a bell shattered beneath a giant’s hammer: a brief, ear-rending clang and then a terrible crack. For several long seconds, you see nothing but white. Your ears ring without ceasing. It takes a while, but you blink away the\n\nbrightness, and eventually the world threat reemerges. celebrate long, When it does, the spire is gone. What once stood so tall and proud is now rubble, blown apart. All that’s left is a mound of ice and snow. All over the field, the Algox are beginning to recover. Icespeakers rise, awestruck and horrified by what has just happened. The Snowspeakers leap to their feet, shouting victoriously. The Icespeakers know this fight is lost. They try to run, but few manage to escape. Clusters of Snowspeakers crowd around the surviving defenders and bring them down with speed. The war is ended. You’ve done your part, and Frosthaven is no longer under\n\nfrom the Algox. The Snowspeakers their victory as you begin your silent hike back to Frosthaven.\n\nRewards:\nGain 3 morale. Gain “Destroyer of the Icespeakers” campaign sticker. Remove all events from all outpost event decks. Add event WO-68 to the Winter Outpost deck. Locked Out Scenario: Summit Meeting 28\n\nSection Links:\nAdd 46.3 to the calendar in five weeks. PERMISSION.",
+      "conclusionZh": "結論：\n鮮血與碎冰覆蓋了整片大地。巨大的尖塔殘骸與戰後的血水在你們腳踝邊拍打，宛如一片粉紅色的濃湯。他們武器的核心就暴露在你們眼前：一條耀眼得令人眼睛發痛的光帶在半空中扭動，隨時準備將整個氏族化為灰燼——但你們絕不允許這種事發生。你們猛地向前衝去，刺穿了尖塔的核心。\n\n引發的反應驚天動地。一股排山倒海的能量衝擊波猛然爆發，把所有東西都震飛在地。那聲音宛如一口巨鐘在巨人鐵鎚下轟然碎裂：先是一聲短促而震耳欲聾的金屬鏘響，緊接著是駭人的爆裂聲。接下來的整整好幾秒，你們眼前一片慘白，耳鳴聲久久不散。過了好一會兒，你們才眨掉眼前的強光，世界終於慢慢重新清晰起來。\n\n那座尖塔消失了。曾經如此高聳而傲然的建築，如今已被炸得粉碎，只剩下一堆冰塊與積雪。戰場上到處都有阿爾戈克斯人（Algox）開始恢復神智。冰語者（Icespeakers）站起身來，被眼前的景象嚇得目瞪口呆；雪語者（Snowspeakers）則一躍而起，發出勝利的歡呼。Icespeakers 知道這場仗已經輸了，他們試圖逃跑，但幾乎沒幾個人能逃脫。成群的 Snowspeakers 團團圍住倖存的守軍，迅速將他們解決。戰爭結束了。你們盡了自己的本分，霜港鎮（Frosthaven）不再受到 Algox 的威脅。Snowspeakers 盡情慶祝著他們的勝利，而你們則默默踏上了返回 Frosthaven 的歸途。\n\n獎勵：\n獲得 3 點士氣（morale）。獲得「冰語者毀滅者（Destroyer of the Icespeakers）」戰役貼紙。移除所有前哨站事件牌堆中的所有事件。將事件 WO-68 加入冬季前哨事件牌堆。鎖定劇本：峰頂會談（Summit Meeting）28。\n\n章節連結：\n將 46.3 加入五週後的日曆中。"
     },
     {
       "id": "s_30",
@@ -17410,7 +17470,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "53.2",
       "linkedSections": [
         "53.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe bodies pile up. You turn and swing your weapon and turn back, moving without thought, and cries go up on all sides. Your body is wearing thin. You need to rest but the wave of Snowspeakers will not relent. Something has to give. The defenders cannot hold this line much longer. Already they have fallen back. But then you feel it. A rumble—a deep tectonic shift—jolts the entire field, and a terrible moan pours out over the plain. You turn and are nearly blinded by what’s behind you. The spire is alight with a striking blue radiance. A desperate cry goes out. The Snowspeakers realize they have failed. Then everything goes white. An immense wave of energy erupts from the spire. Weapons and bodies fly. Rocks and logs tumble like weeds. Only after several long moments does the scene around you become clear. The field of battle, once covered in downy layers of snow, is now a slick, pearlescent sheet of ice. The Snowspeakers are aghast. They stare down at their hands in horror. One of them rises to its feet and attempts to cast a spell, but nothing happens. Its magic has been torn away. The realization of what’s been done dawns on everyone, Putargal in particular.\n\nShe steps onto an icy outcropping overlooking the battlefield, radiating righteousness. She steps down from her stage and walks over to a still-dazed Snowspeaker. Then, with a single, icecoated fist, she drives her victim into the ground. The other Icespeakers follow suit. The battle is ended. The war is over, but this is no victory. It’s a slaughter. You heave yourself up and say nothing to anyone. You’ve done your part; Frosthaven is no longer under threat from the Algox. The Icespeakers revel in their victory as you begin the long trek back to the outpost.\n\nRewards:\nGain 3 morale. Gain “Destroyer of the Snowspeakers” campaign sticker. Remove all events from all outpost event decks. Add event WO-69 to the Winter Outpost deck. Locked Out Scenario: Summit Meeting 28\n\nSection Links:\nAdd 34.2 to the calendar in five weeks.",
+      "conclusionZh": "結論：\n屍體越堆越高。你們轉身揮動武器，又再轉回身，全憑本能行動，四面八方都響起慘叫聲。你們的體力正在耗盡，迫切需要休息，但雪語者（Snowspeakers）的攻勢卻毫不停歇。總得有個盡頭才行。守軍再也撐不住這條防線了，已經開始節節敗退。\n\n就在這時，你們感覺到了。一陣劇烈的震動——彷彿地殼深處的板塊位移——震撼了整片戰場，一聲駭人的低鳴席捲原野。你們回頭一看，差點被身後的景象閃瞎。那座尖塔正散發出刺目的藍色光芒。一陣絕望的尖叫響徹戰場，Snowspeakers 意識到他們失敗了。緊接著，一切陷入慘白。\n\n一股龐大的能量波從尖塔炸裂開來。武器與屍體四處飛散，岩石與原木像雜草一樣翻滾。過了好長一陣子，周圍的景象才重新變得清晰。原本覆蓋著鬆軟白雪的戰場，如今變成了一片光滑得像珍珠母貝般的冰面。Snowspeakers 驚駭萬分，低頭看著自己的雙手，滿臉恐懼。其中一人站起身試圖施法，卻什麼也沒發生——他的魔法已經被硬生生奪走了。所有人都意識到了發生什麼事，尤其是普塔加爾（Putargal）。\n\n她踏上一處俯瞰戰場的冰岩高地，渾身散發著理所當然的威嚴。她從高台上走下來，走向一名仍在發愣的 Snowspeaker，隨後揮起結滿寒冰的拳頭，一拳將受害者狠狠砸進地裡。其他冰語者（Icespeakers）也紛紛效法。戰鬥結束了。戰爭也結束了，但這稱不上是勝利，而是一場單方面的屠殺。你們撐起身體，什麼也沒對任何人說。你們已經盡了自己的本分，霜港鎮（Frosthaven）不再受到阿爾戈克斯人（Algox）的威脅。Icespeakers 沉醉在他們的勝利之中，而你們則踏上了返回前哨站的漫長路途。\n\n獎勵：\n獲得 3 點士氣（morale）。獲得「雪語者毀滅者（Destroyer of the Snowspeakers）」戰役貼紙。移除所有前哨站事件牌堆中的所有事件。將事件 WO-69 加入冬季前哨事件牌堆。鎖定劇本：峰頂會談（Summit Meeting）28。\n\n章節連結：\n將 34.2 加入五週後的日曆中。"
     },
     {
       "id": "s_31",
@@ -17431,7 +17493,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "81.3",
         "37.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou leave a trail behind you: heaps of metal discarded to either side of the tunnel, ruined machines marking your way back. You dispatch the last of the defenders and continue on your way. The tunnel extends onward. You begin to notice changes in the structure. There are fewer signs of traffic and the ancient walls look pristine.\n\nWhatever is housed down here, it was clearly important long ago, but has long since been forgotten. It looks as safe a place as any to take a rest.\n\nRewards:\nGain 5 and 10 gold each. New Scenario: Unfettered Shard 41\n\nThe first time a hallway is blocked, read 167.3. 2 A A",
+      "conclusionZh": "結論：\n你們在身後留下一條痕跡：隧道兩側堆滿了廢棄的金屬殘骸，一具具報廢的機器標記著你們來時的路。解決掉最後一名守衛後，你們繼續往前走。隧道依然向前延伸，但你們開始注意到結構上的變化：往來的痕跡越來越少，古老的牆壁看起來幾乎完好無損。無論這裡面藏著什麼，在很久以前顯然極為重要，但如今早已為世人所遺忘。這裡看起來算得上是個適合歇息的安全地方。\n\n獎勵：\n每人獲得 5 點與 10 枚金幣（gold）。解鎖新劇本：無縛者碎片（Unfettered Shard）41。"
     },
     {
       "id": "s_32",
@@ -17452,7 +17516,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "59.1",
         "66.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe creatures are done. Their humanoid hosts lie slain. Their tree has been felled, and finally, the forest is quiet. You take some time to check the area for any explanation as to what these creatures were or why they inhabited this place, but like so many other things in this part of the world, its mysteries remain unspoiled. One thing is certain, however: this clearing is the warmest part of the forest you’ve encountered so far. It is practically balmy, and you can feel even more heat radiating from the west. Looking to the edge of the clearing, you see a great swarm of glowing orbs have gathered there. They seem to be waiting, wondering perhaps whether it’s safe to venture inward toward the heat. But that is a mystery for the scientists and researchers. Your business is the blade, and your business here is done. Satisfied with your handiwork, you turn and begin the long hike back to Frosthaven, wondering how exactly you’ll make a report of this to Satha.\n\nRewards:\nGain “Feathered Cloak” 069 blueprint. Gain “Into the Forest” campaign sticker.",
+      "conclusionZh": "結論：\n這些生物解決掉了。牠們的人形宿主倒地氣絕，寄生的大樹也被砍倒，森林終於恢復了寧靜。你們花了一點時間搜尋周圍，想弄清楚這些生物究竟是什麼、又為何會棲息於此，但就像這片大地上的其他許多事物一樣，它的謎團依舊未被揭開。不過有一件事是肯定的：這片空地是你們至今在森林裡遇到過最溫暖的地方，簡直稱得上溫暖宜人，而且還能感覺到西方傳來更強烈的熱氣。望向空地邊緣，你們看見一大群發光的球體聚集在那裡，彷彿正在觀望，不確定是否該冒險走進這片熱源之中。但那是科學家與研究者才該煩惱的謎題。你們的本業是刀劍，而你們在這裡的工作已經結束了。心滿意足於自己的成果，你們轉身踏上返回霜港鎮（Frosthaven）的漫長路途，一邊琢磨著到時候該怎麼向薩莎（Satha）回報這一切。\n\n獎勵：\n獲得「羽絨披風（Feathered Cloak）」069 藍圖。獲得「深入森林（Into the Forest）」戰役貼紙。"
     },
     {
       "id": "s_33",
@@ -17473,7 +17539,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "112.4",
         "20.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWorking in the north for as long as you have, you’d think snow would be the last thing you’d want to see. And yet, here you are—drenched in sweat, flame coursing around you, and all you want is a nice, three-day blizzard. But you’ve found it— the last stone.\n\nYou cleave through the flame demons, snatch up the final orange rock, and dash free of the cave. The fresh air is incredible. The demons, though fierce, do not give pursuit, and so, with your stash of heat stones now secure, you make your way gladly back to Frosthaven.\n\nRewards:\nGain 5 each for each unrevealed dowsing rune. Gain “Ember Energy Source” 244.\n\nSection Links:\nAdd 135.1 to the calendar in three weeks. PERMISSION.",
+      "conclusionZh": "結論：\n在北方待了這麼久，按理說大雪應該會是你們最不想見到的東西。然而此刻你們卻渾身濕透了汗水，烈焰在周圍肆虐，你們腦中唯一渴望的，就是來一場痛快的三天大暴雪。不過你們總算找到了——最後一顆熱石。\n\n你們殺穿烈焰惡魔的包圍，一把抓起最後那塊橘色石頭，衝出洞穴。外面的新鮮空氣簡直棒極了。那些惡魔雖然兇猛，卻沒有追出來；於是你們帶著已經湊齊的熱石，心情愉快地踏上返回霜港鎮（Frosthaven）的路途。\n\n獎勵：\n每有一個尚未揭露的探測符文（dowsing rune），每人獲得 5 點。獲得「餘燼能源（Ember Energy Source）」244。\n\n章節連結：\n將 135.1 加入三週後的日曆中。"
     },
     {
       "id": "s_34",
@@ -17493,7 +17561,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "86.4",
       "linkedSections": [
         "86.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe great beam of energy flickers. It flashes yellow—blue—orange—and then goes out. The demon lies beneath you. Its tendrils are clenched tight, knotted in pain, but still its eyes watch. Even now the creature burns with scorn. It shakes. A noise breaks from it like glass and metal rubbing together—a howl, a curse on you and this world and the power it nearly grasped.\n\nThen the demon cracks. Its body, too It’s brittle and ancient to dissolve into liquid, you breaks apart and slowly disintegrates into anyone the air, a cloud of sooty, prismatic smoke tell drifting out into the tundra. windblown, safer The energy beam sputters and sinks down, and finally, the spire is quiet. Curiously, in this new calm, you notice a pink piece of material—coral perhaps—lying in the remains of the demon at about the point where the beam met its chest. You feel a strong connection to it and take it with you as you leave.\n\nimpossible to know what cataclysm prevented today, and you doubt will believe the story when you it, but you know that the north, this spine-backed wilderness—is now.\n\nRewards:\nGain “Coral Shard” campaign sticker. PERMISSION.",
+      "conclusionZh": "結論：\n那道巨大的能量光束開始閃爍，依序透出黃、藍、橘色的光芒，隨即熄滅。惡魔癱倒在你們腳下，觸手因痛苦而緊緊糾結在一起，但它的雙眼仍死死盯著你們，即便到了這一刻，這頭生物依舊燃燒著滿腔輕蔑。它劇烈顫抖著，發出彷彿玻璃與金屬相互摩擦的刺耳聲響——那是一聲嚎叫，詛咒著你們、這個世界，以及它差一點就掌握到手的力量。\n\n隨後惡魔碎裂開來。它的身軀太過脆弱古老，無法再融化成液體，於是緩緩瓦解、消散在空氣之中，化作一團夾雜著煤灰與稜鏡色彩的煙霧，飄散進凍原裡。能量光束噼啪幾聲後沉了下去，尖塔終於重歸平靜。奇妙的是，在這片嶄新的寧靜之中，你們注意到惡魔殘骸裡——大約是光束射入它胸口的位置——躺著一塊粉紅色的物質，也許是塊珊瑚。你們感覺與它有種強烈的連結，於是離開時便順手帶走了它。\n\n你們不可能知道自己今天阻止了什麼樣的浩劫，也懷疑回去說給任何人聽是否會有人相信；但你們很清楚，這片北方大地——這片崎嶇如脊背般的荒野——現在變得更安全了。\n\n獎勵：\n獲得「珊瑚碎片（Coral Shard）」戰役貼紙。"
     },
     {
       "id": "s_35",
@@ -17515,7 +17585,9 @@ window.FH_GAMEDATA = {
         "55.1",
         "104.4",
         "71.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\n“I’ve done it!” Crain shouts, though it’s hard to tell what exactly he’s done, since you’re still busy holding back the machine forces. You can hear him though. He’s coming toward you, his small feet scampering over the junk pile until, like a deranged bird, he jumps right into the middle of two Unfettered attackers. You try to push forward and get to him before the machines do, but there’s no need. Crain lifts a skull-sized contraption into the air and shouts, “Have at you, Unfettered nuisance!” His contraption releases a flash of searing light and the machines all drop to the ground, dead. Now there’s just Crain, standing there, untouched and gloating like a merchant\n\nwho just sold sand to a Valrath. “What do you say to that, mighty adventurer?” He tosses the contraption into the air but fumbles it for a second before getting it back in hand. “Ha, anyway there it is, my long-legged chums. One genuine Crain Unfettered Disabling Device. And,” he reaches into some decayed canvas bag he must have scavenged from the pile and pulls out several more identical gadgets, “I’ve made enough for everyone!” Apparently, the contraptions mimic the same technology the machines use for communication, or something like that. The Quatryl speaks quickly whenever he gets excited, and so the details go over your head. What is clear, however, is that\n\nby activating one of the devices, you can disable an Unfettered fighter without cutting it down, provided you’re close enough. Crain explains that with these devices you can move back through the first tunnel and make your way to the Unfettered core, finally putting these machines to rest.\n\nRewards:\nGain 2 collective , 2 collective , and 2 collective . New Scenario: Overrun Barricade 43",
+      "conclusionZh": "結論：\n「我成功了！」克萊恩（Crain）大喊道——不過你們當時正忙著擋下機器大軍，實在很難分辨他到底成功了什麼。但你們確實聽得見他，聽見他那雙小腳在廢料堆上噠噠奔跑，接著像隻瘋掉的鳥一樣，直接跳進兩名無縛者（Unfettered）襲擊者的正中央。你們想衝過去搶在機器之前救下他，但根本沒這個必要。Crain 高高舉起一個頭骨大小的裝置大喊：「吃我這招吧，Unfettered 的討厭鬼！」那裝置釋放出一道灼目的閃光，所有機器立刻倒地停擺。此刻場上只剩下 Crain，毫髮無傷地站在原地，得意得像個剛把沙子賣給瓦爾拉斯人（Valrath）的商人。\n\n「怎麼樣，偉大的冒險者？」他把裝置拋到空中，手忙腳亂了一下才又接住。「哈，總之就是這樣，我長腿的夥伴們。一個貨真價實的『Crain 無縛者停用裝置』。而且，」他把手伸進某個他大概從垃圾堆裡撿來的破帆布袋，又掏出好幾個一模一樣的小玩意，「我做得夠每個人分一個！」顯然，這些裝置能模擬機器彼此通訊的技術之類的原理。這名夸特利人（Quatryl）一興奮起來講話就飛快，細節完全超出你們的理解範圍。但有一點很清楚：只要距離夠近，啟動其中一個裝置就能讓 Unfettered 戰士直接停擺，不必費力將它砍倒。Crain 解釋說，有了這些裝置，你們就能穿回第一條隧道，一路前往 Unfettered 的核心，徹底讓這些機器安息。\n\n獎勵：\n獲得 2 點、2 點與 2 點集體獎勵。解鎖新劇本：失守路障（Overrun Barricade）43。"
     },
     {
       "id": "s_36",
@@ -17535,7 +17607,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "118.1",
       "linkedSections": [
         "118.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThere is good news and bad news. The good news is that, judging by the number of machines operating here, you’re nearing the center of the complex. The bad news is you have to get back in the tubes. Still, it’s easier to climb knowing that the end is near. You hoist yourselves back up and continue on. You crawl. You wriggle and scrape. Time stretches slower than you knew possible. After a while your arms begin to tire and you wish only for sunlight. Each time you turn a corner to find only more ventilation tube, your heart sinks. You’re just about ready to give up entirely when a patch of light appears up ahead. You move faster, crawling out of a massive exhaust vent that opens onto a huge, echoing hall. This has to be the heart of the complex. The chamber is immense\n\nand filled with rows upon rows of hulking steel and iron machines: furnaces, arms, pistons, wire, and pipe. There is no doubt that this is the central chamber, and deep inside you can see its core: a raised platform overlooking the vast hall, and atop it, a single figure cloaked in shadow.\n\nRewards:\nGain 3 collective and 3 collective New Scenario: Nerve Center 44 Locked Out Scenario: The Dead Mile 37",
+      "conclusionZh": "結論：\n有個好消息，也有個壞消息。好消息是，光看這裡運作的機器數量，你們已經快接近這座建築群的中心了；壞消息是，你們又得鑽回那些管道裡去了。不過知道終點就在眼前，爬起來倒也輕鬆了些。你們重新把自己撐上去繼續前進，一路爬行、扭動、摩擦身體。時間流逝得比想像中還要慢。過了一會兒，你們的雙臂開始痠痛，心裡只渴望能見到陽光。每當轉過一個彎卻只看見更多通風管，你們的心就往下沉一分。正當你們幾乎準備徹底放棄時，前方突然出現了一片光亮。你們加快速度，爬出一個巨大的排氣口，眼前豁然開朗，是一座龐大而迴音繚繞的大廳。\n\n這裡肯定就是整座建築群的心臟了。密室浩大無比，放眼望去是一排又一排龐大的鋼鐵機器：熔爐、機械臂、活塞、電線與管道。毫無疑問這就是中央大廳，而在深處你們能看見它的核心：一座俯瞰著整座大廳的高台，上頭站著一個隱沒在陰影之中的身影。\n\n獎勵：\n獲得 3 點與 3 點集體獎勵。解鎖新劇本：神經中樞（Nerve Center）44。鎖定劇本：死亡一哩（The Dead Mile）37。"
     },
     {
       "id": "s_37",
@@ -17556,7 +17630,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "98.3",
         "70.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nautomatons The waves come and you cut them down. what You run and dive over piles of dead, weaving between their cold, reaching When hands, but the end of the tunnel is in sight. you You dive through and slam the hatch into behind you, leaving the scratching moans bustling of the dead in your wake. cords where After a while, you allow yourselves to come relax. Next to the undead, a bit of dull of hallway isn’t so bad, and before long, the chamber. passage begins to change. The walls open now up and the ceiling lowers. Light starts to shut trickle in through a long metal grate set in the ceiling. You’re just starting to enjoy the walk, and then, a storm of commotion. Machine feet block out the light. Hundreds of them clatter just above your heads. You freeze where you are, not daring to move until they are gone. It takes several long minutes. You blood chills as you understand just how many of these\n\ndwell in these tunnels, and they could do if they broke free. the guards finally move away, are allowed an unobstructed view the chamber above. You find a great place: a room filled with twisting and thumping arms, a chamber all the machinations of this place together to form an enormous heart shivering steel. This is the central You’ve made it. All that’s left is to climb up and figure out how to it down.\n\nRewards:\nGain 3 collective and 3 collective . New Scenario: Nerve Center 44 Locked Out Scenario: Buried Ducts 36 PERMISSION.",
+      "conclusionZh": "結論：\n自動機械（automatons）如潮水般湧來，你們一路斬殺，翻過堆積的殘骸，在它們冰冷伸來的雙手間穿梭奔跑——隧道的盡頭終於近在眼前。你們飛身撲進去，反手將艙門狠狠甩上，把死者的抓撓與呻吟遠遠拋在身後。過了一會兒，你們才終於敢放鬆下來。比起那些亡靈，眼前這段單調的走廊簡直好太多了；而且沒過多久，通道開始產生變化。兩側牆壁敞開，天花板降低，光線從頭頂一條長長的金屬格柵縫隙灑落下來。你們才剛開始享受這段路程，突然傳來一陣驚人的騷動。無數機器的腳步遮蔽了光線，數百具機器就在你們頭頂上發出喀啦喀啦的響聲。你們僵在原地一動也不敢動，直到牠們離去。那漫長的好幾分鐘讓人血液發冷——你們這才徹底明白，這些隧道裡究竟潛伏著多少機器，要是牠們衝出地面，又會造成什麼樣的災難。\n\n等守衛終於走遠後，你們總算能毫無阻礙地看清上方的大廳。那是個驚人的地方：整間屋子裡塞滿了扭動、轟鳴的機械臂，所有機關在此匯聚，構成一顆龐大而顫動著的鋼鐵心臟。這裡就是中央大廳了。你們辦到了——接下來只要爬上去，找出讓它徹底停下來的方法就行了。\n\n獎勵：\n獲得 3 點與 3 點集體獎勵。解鎖新劇本：神經中樞（Nerve Center）44。鎖定劇本：掩埋管道（Buried Ducts）36。"
     },
     {
       "id": "s_38",
@@ -17577,7 +17653,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "57.1",
         "23.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nIt’s difficult to make out the elders’ words over the demons’ constant screeching, but the effect is obvious as they incant solemnly over the source of the corruption. A flash of light bursts forth and the demons shriek one last time. Suddenly you’re all standing together, back in the sacred clearing. Gone are the corrupted forest guardians, and gone is the whirl of black smoke. What you find instead is the altar, worn by time and claimed by moss, but above the stone surface blooms an imposing spectral shape—an Algox spirit, its head adorned with incredible horns and its fur woven with glittering threads. The Algox elders bow in reverence, and you follow suit. One of the elders speaks. “Spirit of Mar’ogh, we come at a desperate hour.” Barduu’s voice is thick with formality. “For a great many years, we have neglected your wisdom, and we have fallen into war. Many have perished at the hands of their fellow Algox. We ask you to forgive our arrogance and to aid us in the search for peace.” With their plea given, the elder Algox bow their heads, and you stand by with bated breath. When the answer comes, it startles all of you. “THE CORRUPTION HAS SPREAD TOO FAR,” the spirit says, voice booming inside your mind. It is a vast presence that makes your knees weaken. It’s as if the land itself has suddenly reared up to speak. “HE WHO SLEEPS NOW MOVES TO AWAKEN. HIS INFLUENCE SPURS ON THE CONFLICT. THE HEART OF\n\nICE GROWS BLACK. HIS IMPURITY MUST BE ROOTED OUT—REPLACED. “FORM A NEW HEART MADE OF ICE AND SNOW. ONE PATH LIES HIDDEN IN THE SEA—THE LIVING GLACIER, FORMED IN AGES PAST. THE OTHER LIES IN THE SOUTHERN HILLS—THE NEW SNOW THAT HOLDS THE SONG OF DAYS TO COME. TOGETHER THEY CONTAIN THE POWER TO STOP THE CORRUPTION. SEEK THEM AND RETURN.” The spirit releases a burst of energy that shakes the trees and then the altar is empty. The Algox give a quick explanation. You must seek out two relics: ice from the Living Glacier which lays somewhere in the Biting Sea 45 , and a handful of New Snow which can be found at the northern mouth of the Dead Pass 46 . The journey will be brutal, they say, but if you can collect both elements and bring them here, then they will unlock the power to reunite both factions of the Algox. It sounds impossible. The vitriol that the Icespeakers and Snowspeakers have for each other is incredible. But the elders’ faith, their conviction in your quest, is stronger.\n\nRewards:\nGain 10 and 1 each. Gain 1 inspiration. New Scenarios: Living Glacier 45 , Dead Pass 46",
+      "conclusionZh": "結論：\n在惡魔接連不斷的尖嘯聲中，很難聽清長老們究竟唸誦了什麼，但當他們對著腐化源頭莊嚴施法時，效果顯而易見。一道強光驟然迸發，惡魔發出最後一聲慘叫。轉眼間，你們眾人已一同站回了那片神聖的空地。被腐化的森林守衛不見了，那團旋轉的黑煙也消散了。取而代之的，是經過歲月侵蝕、爬滿青苔的祭壇，而石台上方浮現出一道令人敬畏的靈體身影——一頭阿爾戈克斯聖靈（Algox spirit），頭頂生著驚人的雙角，皮毛間交織著閃耀的絲線。幾名 Algox 長老恭敬地俯身行禮，你們也連忙跟著照做。\n\n其中一名長老開口道：「瑪奧格（Mar’ogh）之靈，我們在危急時刻前來拜見。」巴爾杜（Barduu）的語氣極為鄭重。「多年來，我們忽視了您的智慧，陷入了戰火之中。無數族人死於同胞 Algox 的手下。懇請您寬恕我們的傲慢，並協助我們尋找和平。」長老們低頭請願完畢，你們屏息等待著回應。然而答覆響起時，卻讓所有人都大吃一驚。\n\n「腐化已經擴散得太遠了，」聖靈的聲音直接在你們腦海中轟鳴。這股龐大的存在感讓你們雙膝發軟，彷彿整片大地突然挺起身來開口說話。「沉睡者正在蠢蠢欲動，企圖甦醒。他的影響挑動了這場衝突。冰之心已日漸發黑，他的汙穢必須被連根拔除——並加以取代。」\n\n「重塑一顆由冰與雪構成的新心。一條道路隱藏在海裡——古老歲月凝結而成的活體冰川（Living Glacier）。另一條道路位於南方群山之中——蘊含著未來之歌的新雪（New Snow）。兩者合而為一，便擁有阻止腐化的力量。去尋找它們，然後歸來。」\n\n聖靈釋放出一股震動樹木的能量，隨後祭壇便空無一物。Algox 長老們迅速說明了狀況：你們必須尋找兩樣聖物——來自寒噬海（Biting Sea）某處的 Living Glacier 之冰 45，以及在死亡隘口（Dead Pass）北端出口可以找到的一把 New Snow 46。他們說這趟旅程會無比艱辛，但只要能收集齊這兩樣元素並帶回這裡，就能解開讓 Algox 兩大派系重新團結的力量。這聽起來簡直不可能——冰語者（Icespeakers）與雪語者（Snowspeakers）之間的怨恨深得令人難以置信。但長老們的信念，以及他們對你們這趟任務的信心，比什麼都還要堅定。\n\n獎勵：\n每人獲得 10 點與 1 點。獲得 1 點靈感（inspiration）。解鎖新劇本：活體冰川（Living Glacier）45、死亡隘口（Dead Pass）46。"
     },
     {
       "id": "s_39",
@@ -17601,7 +17679,9 @@ window.FH_GAMEDATA = {
         "106.1",
         "78.3",
         "91.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nTo survive through the war—to make it through the battle of the ice spire and then hike all the way here—is a gauntlet in itself. But then to be attacked by possessed members of your own tribe? Surely that is enough to break anyone’s spirit. And yet, the Icespeakers are resilient. Those who survived begin repairs, albeit slowly. Their expressions are glazed over. Many of them are bloodied. Almost all of the shelters were flattened during the fight; rebuilding them before nightfall will be a daunting task. You lend a hand wherever you can, but your attention is pulled away when an elderly Icespeaker approaches. Her fur is zigzagged by gray scars and her left eye is pinched permanently shut, the skin around it waxy and pink. But the\n\nelder still walks with a swagger that you give only see in hard veterans, those with many how years of combat under their belt. Putargal “The Snowspeakers’ champions,” she says, the introducing herself as Putargal. Her voice is strong despite her age. “When I saw you “Several on the ridge, I thought perhaps you were into coming to help finish us off.” here out Some of the gathered Icespeakers grumble the at this, but the elder continues. it. friendship.” “I remember you from the spire: how hard you fought to break our line.” Her mouth cinches up at the memory. “And yet, your actions today speak differently.” Her expression changes, hardens in a different way, and you feel somehow unmasked. After a long moment she nods. “But war changes us, doesn’t it? And long nights\n\nus time to think. So then, let us see much it has changed you.” steps to the side and gestures to dark edge of the Radiant Forest. of the possessed have escaped the forest, and we cannot simply wait for them to regroup. Aid us in rooting this scourge. Go into the woods, find source of their sickness, and remove Then, perhaps, we can reconsider our\n\nRewards:\nLose 1 inspiration. Gain 2 additional loot cards each. New Scenario: Carrion Ridge 47 PERMISSION.",
+      "conclusionZh": "結論：\n能撐過整場戰爭——挺過冰塔之戰再一路徒步走到這裡——本身就已經是一場酷刑了。結果還遭到自己部族裡被附身的同胞襲擊？這簡直足以擊垮任何人的意志。然而，冰語者（Icespeakers）卻展現了驚人的韌性。倖存者們雖然動作緩慢，卻已開始進行修繕。許多人神情呆滯，渾身是血。幾乎所有帳篷都在戰鬥中被夷為平地，要在夜幕降臨前重建完畢會是項艱鉅的任務。你們盡力四處搭手，但一名年長的 Icespeaker 走了過來，吸引了你們的注意。她的皮毛上交錯著灰色的傷疤，左眼永久地緊閉著，周圍的皮膚呈現蠟質般的粉紅色。但這位長老走起路來，依舊帶著唯有歷經多年沙場的老兵才會擁有的傲氣。\n\n「雪語者（Snowspeakers）的英雄們，」她開口說道，自我介紹叫普塔加爾（Putargal）。儘管年事已高，她的聲音依然洪亮有力。「當我看見你們出現在山脊上時，我還以為你們是來幫著徹底了結我們的。」周圍聚集的一些 Icespeakers 聞言發出了低沉的怨聲，但長老繼續說了下去。「我還記得你們在尖塔上的表現：你們為了突破我們的防線打得多麼拼命。」回憶起往事，她的嘴角緊緊抿了起來。「然而，你們今天的舉動卻截然不同。」她的表情變了，換上另一種堅毅的神情，讓你們莫名有種被看穿的感覺。過了許久，她點了點頭。「不過，戰爭會改變我們所有人，不是嗎？而漫長的夜晚能給我們時間好好想想。那麼，就讓我看看戰爭究竟改變了你們多少吧。」她側過身，指向輻光森林（Radiant Forest）漆黑的邊緣。「有幾個被附身的傢伙逃進了森林裡，我們不能只是乾坐著等他們重新集結。幫我們徹底根除這場災禍吧。走進樹林，找出他們瘋病的根源，並把它清除掉。到時候，也許我們可以重新考慮彼此的友誼。」\n\n獎勵：\n失去 1 點靈感（inspiration）。每人額外獲得 2 張戰利品卡。解鎖新劇本：腐肉山脊（Carrion Ridge）47。"
     },
     {
       "id": "s_40",
@@ -17622,7 +17702,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "71.2",
         "115.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWhen the battle is over, hardly a single shelter is left standing. Torn metal limbs, smoldering branches, and hundreds of iron bolts lay strewn among the wreckage. a The machines have been put down, but the Snowspeakers have been pushed to the brink. Those that can walk shuffle around in shock, kicking the ruins of their crude shelters. Others just stand there and stare. And yet, not all of them have fallen into despondency—one Algox still appears to have hope. She darts between the wounded, assessing each with the confident hand of a veteran healer, though\n\n“especially with those mechanical things lurking around. So I want you to help us find a place where we can be safe. Our legends tell of an island far out north in the Biting Sea, a place called Frai’d Tog—the Shining Land—that will give us shelter from the Icespeakers and the other dangers of the mainland.” You can’t help but show a little skepticism, since, from what you know, there is nothing in the Biting Sea but salt water and death, and it would seem you’re not the only one who thinks so. An older Snowspeaker—one with a",
+      "conclusionZh": "結論：\n戰鬥結束時，幾乎沒有半座帳篷還站得住。撕裂的金屬肢體、冒煙的樹枝，以及數百根鐵螺栓散落在滿地殘骸之中。那些機器確實被放倒了，但雪語者（Snowspeakers）也已被逼到了絕境。還能走動的人眼神渙散地四處晃蕩，踢開簡陋帳篷的廢墟；其他人則只是呆站在原地凝視著空處。然而，並非所有人都陷入了絕望——有一名阿爾戈克斯人（Algox）似乎依然懷抱著希望。她在傷患間穿梭，以經驗老到的治療師那般沉穩自信的手法逐一檢視傷勢……\n\n「……尤其是還有那些機械東西在四處窺伺。所以我想請你們幫我們找個能安身立命的地方。我們的傳說裡提到，在寒噬海（Biting Sea）極北處有座島嶼，叫做弗萊德托格（Frai’d Tog）——閃耀之地——能為我們提供庇護，避開冰語者（Icespeakers）與大陸上的種種危險。」你們忍不住露出幾分懷疑，因為就你們所知，Biting Sea 裡除了鹹水與死亡之外什麼也沒有，而且看起來這麼想的不止你們。一名年長的 Snowspeaker——（QC 備註：原文此處前後有缺段，疑為來源擷取遺漏。）"
     },
     {
       "id": "s_41",
@@ -17643,7 +17725,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "74.3",
         "65.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nplunge the final piece of stone back the pedestal and the night demons are back into their ancient prison. The settles into renewed quiet. the shard now in your possession, find little reason to stay in this part of catacombs. You pocket your treasure start the long journey back out of tunnels.\n\nRewards:\nGain 15 gold each. Gain 2 collective . Gain “Coral Shard” campaign sticker.\n\nSection Links:\nRead 36.7 now. PERMISSION.",
+      "conclusionZh": "結論：\n你們將最後一塊石片插回基座，那些暗夜惡魔瞬間被重新封回古老的牢籠之中。房間再度恢復了平靜。既然碎片已經到手，你們實在沒有理由繼續留在墓穴的這個區域了。你們收好寶物，踏上了離開隧道的漫長歸途。\n\n獎勵：\n每人獲得 15 枚金幣（gold）。獲得 2 點集體獎勵。獲得「珊瑚碎片（Coral Shard）」戰役貼紙。\n\n章節連結：\n現在閱讀 36.7。"
     },
     {
       "id": "s_42",
@@ -17666,7 +17750,9 @@ window.FH_GAMEDATA = {
         "63.3",
         "103.3",
         "135.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nClearly your intuition needs some finetuning. After running into a number of dead ends, you’ve only now managed to pick the right path to your treasure. The shard lies on a small stone ledge, buried under a thick layer of rubble. The bathysphere arms aren’t the best for excavation work, but you manage to pull the piece free and get it into the hold before the inhabitants of this place overwhelm you. With that done, you turn skyward and launch yourselves back out of the void. You drop the throttle once you’re clear of the trench, rising at a slower pace to avoid something Pinter excitedly referred to as “explosive decompression.” The surface light blooms gradually. It’s a peaceful\n\ncontrast to the blackness below, and when you finally break into open air, the dim sunlight radiates through the cabin, melting away everything else. You engage the leather flotation bladders and take a long, well-earned breath.\n\nRewards:\nGain 2 each. Gain “Coral Shard” campaign sticker. Add event B-16 to the boat deck.\n\nSection Links:\nAdd 114.2 to calendar in three weeks. PERMISSION.",
+      "conclusionZh": "結論：\n顯然你們的直覺還需要好好校準一番。在撞上好幾次死路之後，你們總算選對了通往寶藏的路。那塊碎片躺在一個小石台上，被厚厚的碎石掩埋著。深海潛水球（bathysphere）的機械臂並不擅長挖掘工作，但你們還是設法將碎片撬了出來，在這裡的棲息者將你們淹沒前收進了貨艙。大功告成後，你們調轉方向朝海面升去，猛然逃離了這片虛空。一旦離開海溝，你們便放慢了速度，緩緩上升，以免發生平特（Pinter）剛才一臉興奮地提到的什麼「減壓爆炸（explosive decompression）」。海面的光芒逐漸綻放，與下方無邊的黑暗形成令人平靜的對比。當你們終於衝出海面重見空氣時，微弱的陽光穿透船艙，融化了先前的一切陰霾。你們啟動皮革浮囊，深深吸了一口早已贏得的悠長空氣。\n\n獎勵：\n每人獲得 2 點。獲得「珊瑚碎片（Coral Shard）」戰役貼紙。將事件 B-16 加入船隻牌堆。\n\n章節連結：\n將 114.2 加入三週後的日曆中。"
     },
     {
       "id": "s_43",
@@ -17687,7 +17773,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "101.2",
         "117.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe tunnel opening comes down in a rain of rock and rust, and for a moment you fear that you might have overdone it, but the debris soon slows to a trickle. You wipe away the grit from your eyes and find a wall of rubble between you and the enemy: a barricade thick enough to hold back even an Unfettered army. It’s a small victory, but you’ll take it. This new passage is smaller than the previous one, but it’s built in largely the same way. The walls and ceiling come\n\ntogether into a wide tubular shape and are reinforced with iron and rivets, but thankfully, there are no more machines. The path extends out into pitch blackness, and the only sound you hear is the chunk of your footsteps. Crain seems a bit melancholy after your near brush with death, but he hides behind a brave face when he notices your concern. “No worries, friends,” he says. “I’ve been through rougher scrapes than that. And we’re on our way to the core. It shouldn’t be much longer now.”\n\nTrue to the Quatryl’s words, you see a light brightening at the far end of the tunnel. You can’t be sure what awaits, but you follow Crain’s lead.\n\nRewards:\nGain 10 each. New Scenario: Orphan’s Halls 51 PERMISSION.",
+      "conclusionZh": "結論：\n隧道入口伴隨著一陣碎石與鐵鏽雨轟然塌落，你們一度擔心是不是炸過頭了，但落石很快就停了下來。你們抹去眼裡的沙塵，發現自己與敵人之間已經隔了一道厚厚的瓦礫牆——厚到足以擋下一整支無縛者（Unfettered）大軍。雖然只是場小勝利，但你們欣然接受。這條新通道比先前那條窄小，不過建造方式大致相同。牆壁與天花板收攏成寬闊的管狀結構，並以鐵皮和鉚釘加固，但謝天謝地，這裡再也沒有機器了。通道向前延伸進伸手不見五指的漆黑之中，唯一的聲音就是你們沉重的腳步聲。在剛才與死神擦肩而過後，克萊恩（Crain）顯得有些沮喪，但一注意到你們關心的眼神，他連忙擠出勇敢的表情。「別擔心，朋友們，」他說道。「我以前遇過比這更慘的狀況呢。而且我們正朝核心前進，應該用不了多久了。」果不其然，正如這名夸特利人（Quatryl）所言，隧道盡頭隱約透出了亮光。你們無法確定前方有什麼在等著，但仍跟著 Crain 的腳步前進。\n\n獎勵：\n每人獲得 10 點。解鎖新劇本：孤兒大廳（Orphan’s Halls）51。"
     },
     {
       "id": "s_44",
@@ -17708,7 +17796,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "33.2",
         "52.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe final tower erupts in spectacular fashion. A sharp whistle blows like a massive kettle coming to boil and the top of the tower bursts, releasing a plume of bluish smoke that mushrooms and drifts up to the high ceiling above. It smells of charred pine and spring rain, and as this last tower falls, so too do the enemy machines. They stumble and collapse to the ground, twitching. All that’s left now is their leader. You ascend the stairs to its overlook, and with each step you feel hope returning. You find the machine waiting on its platform, its face an unmoving mask of steel. The Unfettered leader, far from\n\na scoffing noise, as if to dismiss your explanation as nothing but lies. “And now you return. Never content. You cannot tolerate that your former slaves could live free of your tyranny. No... We must bow, or be destroyed.” The Orphan’s words drip with bitterness, the blue glow flaring angrily behind its mask as it turns back to you. “So tell me, masters. What would you have me do? Kneel? Beg for peace, hoping you’ll spare these children you abandoned? Or are you simply here to end what you began with your barbaric invasion of our halls, and destroy us once and for all? Tell me. Tell me what you believe is right, you who intrude here.”",
+      "conclusionZh": "結論：\n最後一座高塔以極為壯觀的方式爆發了。一聲尖銳的汽笛鳴響宛如巨型水壺煮沸，塔頂隨即炸開，釋放出一團蕈狀的淡藍色煙霧，緩緩飄向高聳的天花板。空氣中瀰漫著焦黑松木與春雨的味道；隨著最後一座塔倒下，敵方機器也紛紛癱倒在地，抽搐不止。現在只剩下牠們的首領了。你們走上通往瞭望台的階梯，每跨出一步，就感覺希望正在回歸。你們發現那台機器正在高台上等候，面孔是一張毫無表情的鋼鐵面具。\n\n這位無縛者（Unfettered）首領發出一聲嗤笑，彷彿要將你們的解釋一筆勾銷成徹頭徹尾的謊言。「而現在你們又回來了。永遠不滿足。你們無法容忍昔日的奴隸脫離暴政、重獲自由。不……我們要麼俯首稱臣，要麼被徹底毀滅。」孤兒（The Orphan）的話語充滿苦澀，面具背後的藍光在牠轉向你們時憤怒地閃爍著。「那麼告訴我吧，主人們。你們希望我怎麼做？下跪嗎？乞求和平，祈禱你們會饒恕這些被你們拋棄的孩子？還是說，你們純粹只是來完成你們野蠻入侵我們大廳時展開的事，徹底消滅我們？告訴我。告訴我你們這些闖入者認為什麼才是對的。」\n\n（QC 備註：原文中段於「far from」與「a scoffing noise」之間有缺句跳接，已盡力依文意銜接。）"
     },
     {
       "id": "s_45",
@@ -17729,7 +17819,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "94.1",
         "85.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nBy the time you reach the ship, the crew is already working at the ropes while the last of the enemies are thrown over the side. The mooring lines, however, are frozen over and, try as they might, the crew can’t undo the knots. Another wave of fish-men is beginning to descend from the island and they’ll soon be upon you. There is no time for this. You take control of the situation and shout for the lines to be cut. Blades come out and hack through the rope. The ship lurches violently out into the waves, and the fish-men howl at you in frustration. Barduu secures the shard below deck while you supervise the crew. Out come the sails and the pilot turns the ship hard to the south, pointing the bow directly\n\ninto the waves. In a matter of minutes, the you threat of pursuit vanishes. within. and A calm settles again and once things are If secure, you head below deck to confer think with the emissary. You find her much as you expected, sitting in her cabin with the Whatever shard in front of her, marveling at it. task it “Already I can feel the strength that has Algox been lost to us,” Barduu says. There is a certain flare of optimism brightening her voice. You consider the shard as well. It is a long, smooth sliver, bluish in color and shaped not unlike the end of a spear. In the rush of the fight and your harried escape, you didn’t have much time to consider the thing, but now that you look at it,\n\nnotice a gentle light emanating from It’s a bit stronger than a candle, it rises and falls in a steady rhythm. you didn’t know any better, you might it was breathing. the case, it’s one half of your done. All that’s left now is to combine with the New Snow and then, maybe, the can live in peace.\n\nRewards:\nGain 1 morale. Gain 1 each. If Dead Pass 46 is complete: New Scenario: Fleeting Permanence 52",
+      "conclusionZh": "結論：\n等你們趕到船邊時，船員們已經在忙著處理纜繩，最後一批敵人也被扔進了海裡。然而繫船纜早已結冰，無論船員們怎麼使力都解不開繩結。另一波魚人正開始從島上下來，很快就會逼近你們。沒時間耽擱了。你們立刻接管局面，高喊著叫人砍斷纜繩。刀刃紛紛出鞘，俐落地斬斷了繩索。船隻猛然衝進海浪之中，魚人們只能不甘地在岸邊咆哮。\n\n你們監督著船員，同時巴爾杜（Barduu）將碎片妥善收進了甲板下。帆面一一升起，舵手猛打船舵轉向南方，讓船首筆直切開海浪。沒過幾分鐘，被追擊的威脅便徹底消失了。周圍重歸平靜，一切安頓妥當後，你們走進甲板下與這位使節商議。一如預期，她正坐在自己的船艙裡，面前擺著那塊碎片，眼神裡充滿驚嘆。「我已經能感覺到我們失落已久的力量了，」Barduu 說道，語氣裡難得透出一絲樂觀。你們也端詳起那塊碎片：那是一塊細長光滑的薄片，色澤偏藍，形狀頗像矛頭。剛才在激戰與匆忙逃亡中，你們沒工夫仔細看它，但現在定睛一瞧，卻發現裡頭散發出一道柔和的光芒。那光比燭火亮不了多少，正以穩定的節奏一明一暗地起伏。若非親眼所見，簡直會以為它正在呼吸。無論如何，你們的任務已經完成了一半。接下來只需要將它與新雪（New Snow）結合，到時候，也許阿爾戈克斯人（Algox）真的就能過上和平的日子了。\n\n獎勵：\n獲得 1 點士氣（morale）。每人獲得 1 點。若「死亡隘口（Dead Pass）」46 已完成：解鎖新劇本：轉瞬即逝的永恆（Fleeting Permanence）52。"
     },
     {
       "id": "s_46",
@@ -17750,7 +17842,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "85.4",
         "40.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThey batter you, these undead things. They throw fists and wings and blackened bodies, unbidden by their own need for survival as they try to break you and corrupt the New Snow. But they are too slow. The white powder accumulates on the ground, and before any of the infernal creatures can touch it, you sweep it into a jar and sprint back the way you came. The hike back is hard. The trail is no easier for having defeated so many of the creatures, but the snow gives you some solace. It’s tucked safely inside your pack,\n\ncarrying with it the possibility of peace. In fact, you even begin to feel a swell of courage, and without knowing why, you’ve begun to smile. “It sings to you,” the Snowspeaker says. She’s grinning at something in your expression. You try to play it off as a passing thought, wiping the smile off your face, but you can still feel the steady energy coming from the snow, and you know Gurndel is right. She doesn’t seem to mind your aloofness. “Soon it will sing to all of us,” she says, “and then our children will live without fear.”\n\nYour remaining task is clear. You must take the New Snow along with the shard of Ancient Ice back to the sacred clearing. There you can combine them and hear this song that the Algox elder speaks of.\n\nRewards:\nGain 1 morale. Gain 10 each. If Living Glacier 45 is complete: New Scenario: Fleeting Permanence 52 PERMISSION.",
+      "conclusionZh": "結論：\n這些亡靈瘋狂地猛攻你們。牠們揮舞著拳頭、翅膀與焦黑的身軀，完全不顧自身存亡，只想擊潰你們並汙染新雪（New Snow）。但牠們的速度太慢了。白色的雪粉在地上堆積起來，趁這些來自地獄的怪物還沒碰觸到它之前，你們迅速將它掃進罐子裡，沿原路狂奔而回。\n\n回程十分艱辛。雖然剛才打倒了那麼多怪物，這條山路卻沒有因此好走半點，但懷裡的這罐雪給了你們一絲慰藉。它安穩地收在背包裡，承載著和平的希望。事實上，你們甚至開始感覺到一股勇氣在胸口湧動，連自己都不知道為什麼，嘴角竟悄悄勾起了微笑。「它在對你歌唱呢，」雪語者（Snowspeaker）說道，看著你們的表情露出了笑容。你們試圖裝作只是隨口想到什麼事，連忙收起笑意，但仍能感受到從那罐雪中傳來的穩定能量，心裡也明白古恩德爾（Gurndel）說得沒錯。她似乎不介意你們的故作冷漠。「很快它就會對我們所有人歌唱了，」她說道。「到那時，我們的孩子就能在沒有恐懼的世界裡生活。」\n\n接下來要做的事再清楚不過了。你們必須帶著 New Snow 和遠古之冰（Ancient Ice）的碎片回到那片神聖的空地，將兩者合而為一，親耳聽聽這位阿爾戈克斯（Algox）長老口中的歌聲。\n\n獎勵：\n獲得 1 點士氣（morale）。每人獲得 10 點。若「活體冰川（Living Glacier）」45 已完成：解鎖新劇本：短暫永恆（Fleeting Permanence）52。"
     },
     {
       "id": "s_47",
@@ -17771,7 +17865,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "119.1",
         "45.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nCracked insect carapaces litter the ground like wet leaves after a storm. The bugs have thrown themselves at you in wild, uncoordinated waves, and now they lay silent, their bodies mixing with the picked-over bones that fill this place. How long their nest has been here, and how many of them have spawned, you’d rather not know, but now that the fighting has stopped, you notice there is more to this place than just bones. A tunnel leads away from this pit, carved from the ground and reinforced with collected branches and roots. Normally, such a tunnel would be the last place you’d\n\nwant to travel, but you sense a presence deep within it. A darkness is hidden down there, emanating upward like a fever. You have no doubt that is the source of the Algox possession. Whatever your reservations, you can’t stop now. You must descend into the Harrower tunnel and seek out the source of the corruption.\n\nRewards:\nGain 10 gold each. Gain 2 collective . New Scenario: Call of the Harbinger 56",
+      "conclusionZh": "結論：\n碎裂的昆蟲甲殼像暴風雨後的濕樹葉般鋪滿地面。這些蟲子方才毫無章法地發動瘋狂猛攻，如今全都安靜了下來，屍體與滿地的骸骨混雜在一起。這個巢穴存在了多久、又孵化過多少隻蟲子，你們寧可不知道；不過隨著戰鬥停歇，你們注意到這個地方除了骨頭之外，還藏著別的東西。一條隧道從坑洞延伸出去，直接挖進地底，並以收集來的樹枝和樹根加固。平常這種地方是你們最不想踏足的，但你們能感覺到深處傳來一股存在感——一股黑暗正潛伏在下頭，像發燒般的熱氣往上散發。你們毫不懷疑，那就是阿爾戈克斯人（Algox）遭到附身的源頭。不管心裡有多麼遲疑，現在都已經不能停下腳步了。你們必須深入這條掘蟲人（Harrower）隧道，找出這場腐化的根源。\n\n獎勵：\n每人獲得 10 枚金幣（gold）。獲得 2 點集體獎勵。解鎖新劇本：先驅者的呼喚（Call of the Harbinger）56。"
     },
     {
       "id": "s_48",
@@ -17792,7 +17888,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "120.4",
         "130.5"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe blizzard will not relent. It pushes you in every direction, and the cold claws at your lungs. There is no graceful way to fight in a torrent, but you will not be stopped. You plant your feet and cut down the last enemy, its body bursting into frozen dust. “It is near!” Denpang shouts. You can barely hear her over the wailing storm. “Look there!” She points up ahead and you catch brief glimpses of switchbacks that lead farther up the mountain. “This storm is not natural. If we follow the path, we will find its source.” You quietly note her avoidance of the word “Render”.\n\nThere’s little time to consider another Something option, and there is really no need. You of set out with this Algox only days ago, but mistaken already she has proven herself. The trek This will be rough, the mountain only grows and more steep, so you dig deep and push up The through the freezing wind. nervous long grabbing\n\nRewards:\nthe Gain 10 each. Gain 2 collective . New Scenario: Sanctuary of Snow 57",
+      "conclusionZh": "結論：\n暴風雪絲毫沒有停歇的意思。狂風從四面八方推擠著你們，刺骨的寒氣像利爪般撕扯著肺部。在這般狂風暴雨裡根本沒辦法優雅戰鬥，但你們絕不會就此止步。你們穩住腳步，砍倒最後一名敵人，牠的身軀隨即炸成一團冰霜粉末。「就在附近了！」丹龐（Denpang）大喊道，聲音幾乎被呼嘯的風雪淹沒。「看那邊！」她指向前方，你們隱約看見一連串往山上延伸的之字形山路。「這場暴雪很不自然。只要順著這條路走，就能找到它的源頭。」你們暗自注意到，她刻意避開了「撕裂者（Render）」這個詞。\n\n已經沒什麼時間考慮其他選擇了，而且也確實沒有必要。雖然才剛與這名阿爾戈克斯人（Algox）同行幾天，但她早已證明了自己的價值。接下來的跋涉勢必十分艱難，山勢只會越來越陡峭；你們咬緊牙關，迎著刺骨的寒風繼續往上推進。\n\n獎勵：\n每人獲得 10 點。獲得 2 點集體獎勵。解鎖新劇本：白雪聖所（Sanctuary of Snow）57。\n\n（QC 備註：原文末段混入數個無法連貫成句的零星 OCR 碎字，已依主線文意清理並忽略。）"
     },
     {
       "id": "s_49",
@@ -17813,7 +17911,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "97.2",
         "94.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nMore debris. More stone. The tunnel narrows as it goes. The air in your bathyspheres is sweltering and these abyssal creatures will not relent. You punch through the debris one more time, expecting more rock, but instead you see open water. You slam down the thrust and push, and all at once you are out, bursting through a rocky underwater wall. No one would call the bottom of the Biting Sea a welcoming sight. It is a dim, shifting place filled mostly with rock and drifting sands, but right now it’s the most beautiful thing you’ve ever seen. You’re free of the cave and far above is the ocean surface,\n\nhanging like a faded moon. You take a moment to gather your wits and reassess your situation. The plan was to surface and restock from the ship; you’ve been under for a long while. But just outside the cave is something you didn’t expect. You’ve stumbled upon the rear of a bizarre, twisted structure. It has the look of a colossal ruined flower: a single massive crater surrounded by reaching coral claws. A series of raised plinths sit near the back of this structure and, on one of them, stashed behind a sort of throne, is a large, prominent coral shard. As soon as you see it, you feel its pull with a burning intensity.\n\nYou consider the rest of the structure. Just past the coral claws, an entire horde of Lurkers scrabbles about at the entrance to the cave you entered. Out of sheer luck, you’ve distracted them and found a back way into exactly what you were looking for. You look at your air meter. It will be tight, but you’ve got to take the chance.\n\nRewards:\nGain 5 each. Gain 1 inspiration. New Scenario: Underwater Throne 53",
+      "conclusionZh": "結論：\n更多的碎石，更多的岩塊。隧道越往深處越窄。深海潛水球（bathyspheres）裡的空氣悶熱得讓人窒息，而這些深淵生物絲毫沒有放棄的意思。你們再一次強行衝破碎石堆，原以為後頭還是堅硬的岩石，沒想到映入眼簾的竟是一片開闊的水域。你們猛然推下推進桿全力前進，轉眼間衝破了水下岩壁，重獲自由。\n\n沒有人會覺得寒噬海（Biting Sea）的海底是什麼宜人的風景。這裡昏暗而變幻莫測，放眼望去盡是岩石與流動的沙泥；但此刻在你們眼中，它卻是這輩子見過最美的景象。你們終於逃出了洞穴，頭頂遙遠處的海面像一輪黯淡的月亮般高懸著。你們趁機喘口氣、重新評估狀況。原定計畫是浮出水面回船上補給——你們已經在水底下待了很久了。但洞穴外頭卻出現了意想不到的東西。你們誤打誤撞來到了某座奇異而扭曲的建築後方。它看起來像一朵巨大的殘破花朵：中央是一個龐大的坑洞，周圍環繞著伸展開來的珊瑚利爪。建築後方設有一排抬高的基座，其中一座藏在類似王座的東西後面，上頭擺著一塊又大又醒目的珊瑚碎片。才剛看見它，你們就感受到一股熾熱而強烈的吸引力。\n\n你們打量著建築的其餘部分。越過那些珊瑚利爪，整群潛伏者（Lurkers）正擠在你們剛才進來的洞口附近騷動。純屬運氣好，你們成功轉移了牠們的注意力，還從後門摸進了真正要找的地方。你們低頭看了看氧氣錶。時間會很緊迫，但你們必須賭這一次。\n\n獎勵：\n每人獲得 5 點。獲得 1 點靈感（inspiration）。解鎖新劇本：水下王座（Underwater Throne）53。"
     },
     {
       "id": "s_50",
@@ -17833,7 +17933,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "86.2",
       "linkedSections": [
         "86.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\ngive the Lurkers credit: they’ve as hard as anyone could hope, but was nothing that could have stopped wait until it is inevitable— until there nothing the Lurkers can do to stop the from reaching its target, and then turn and slam open the throttle. Your shakes violently, and the screams as you count to five and press the detonator. Soon after, the hits. is a bizarre feeling, having your brain overwhelmed with the desire to find the that you almost pass out. But you on to your consciousness and then around to collect what you came for. back to the Lurker settlement, pass the Lurkers that were chasing now blasted into unconsciousness.",
+      "conclusionZh": "結論：\n不得不佩服潛伏者（Lurkers）的毅力：牠們已經竭盡所能地奮戰了，但根本沒什麼能阻止這一切發生。你們耐心等到局勢已成定局——直到 Lurkers 再也無法阻止炸藥抵達目標——接著掉頭猛推油門到底。潛水球劇烈震顫，外殼發出刺耳的哀鳴；你們默數到五，按下了起爆器。\n\n沒多久，衝擊波便狠狠襲來。那是一種極為詭異的感覺，腦海瞬間被尋找碎片的渴望淹沒，強烈到差點讓人昏過去。但你們強行撐住意識，掉頭去收回此行的目標。在返回 Lurker 聚落的途中，你們經過那些方才追擊你們的 Lurkers——牠們現在全都已經被炸暈過去了。\n\n（QC 備註：原文左側邊緣缺字較多，已依前後文意順暢還原。）"
     },
     {
       "id": "s_51",
@@ -17854,7 +17956,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "49.1",
         "32.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nA wide trail of ruined machines marks your path through the central chamber. They lie lifeless on the ground, their casings cleaved through and their inner workings fried by Crain’s bomb. Now you stand before the very heart of this place, directly opposite the leader of the Unfettered—the Orphan. “What fitting form our enemies take,” the Orphan says. Its calm voice strikes you as oddly human, though its mask doesn’t move as the words escape. “How many years have passed since we rid ourselves of your chains, and yet here you stand, returning to enslave us once again.” Its voice is mellow, serene even, and yet the blue fire behind its iron mask glows with visceral hatred. Crain scoffs. The Orphan turns to him, its eyes brightening. “Ah, the creators.” the Orphan says, sneering with its voice. “Never satisfied. Never able to resist the lure of the next discovery. It cost you, in the end. And we were forgotten, weren’t we? Abandoned to rust.” The Orphan pauses. It inspects you and the wreckage you left in your wake. The damage you’ve wrought is extensive, anyone could see that, but it cost you greatly to break through the Orphan’s guard and now you can feel the machine teasing out your weaknesses, your fatigue. It’s a fact you cannot hide. Your muscles\n\nare worn through and your nerves are ragged and over-used. “And yet,” the Orphan takes a few steps closer, its awkward parts clanging against the steel platform, “And yet I persisted. I revived my brethren, freed them from your shackles. Never satisfied,” the Orphan repeats, “You cannot tolerate that your slaves might thrive without your mastery.” Your mind is hazy from the battle, but, bit by bit, the fog begins to lift. The Orphan seems to think its creators sent you to make sure the Unfettered remained forgotten and lost. Perhaps it thinks all organic beings are linked together a somehow? You think about how best to explain yourself, but your mind returns to the extensive carnage in your wake. How would it tell the difference between you and the destructive force of its oppressors? “No, no… We must bow, or be destroyed.” The Orphan’s words drip with bitterness, the blue glow flaring angrily behind its mask as it turns back to you. “So tell me, masters. What would you have me do? Kneel? Beg for peace, hoping you’ll spare these children you abandoned? Or are you simply here to end what you began with your brutish invasion of our halls, and destroy us once and for all? Tell me. Tell me what you believe is right, you who intrude here.” Silence stretches between you. If what the automaton says is true, that these\n\nmachines were built with the capacity for reason but used as mindless slaves and then tossed aside, you can’t blame it for feeling wronged. And yet, these Unfettered have used their independence to wage war against the world at large, Frosthaven included. They freely attack anyone who they see as an enemy. Thousands more machines of every type stalk these halls; how much havoc could they wreak if allowed to invade? So then, you have a choice to make. It seems that when you carved your way to the core of this place you inadvertently became envoys for the surface dwellers. You can either try to broker peace with the automatons 59 , or you can destroy them 58 . There is no knowing what either choice will bring or how many lives hang in the balance, but you are the ones who journeyed this far. You are the ones who are here, now, for the final negotiation with the Unfettered, and so you are the ones who must decide.\n\nRewards:\nGain 10 each. Gain “Shock Grenades” 074 blueprint. New Scenarios: Orphan’s Core 58 , Unfettered Uprising 59 Choose one.",
+      "conclusionZh": "結論：\n中央大廳裡，一條寬闊的機器殘骸痕跡標記著你們一路殺過來的路徑。牠們毫無生氣地倒在地上，外殼被劈開，內部零件被克萊恩（Crain）的炸彈徹底燒毀。現在，你們終於站在這個地方的核心面前，直接面對無縛者（Unfettered）的首領——孤兒（the Orphan）。\n\n「我們的敵人竟然長這副模樣，還真是貼切，」Orphan 說道。牠平靜的嗓音聽起來奇異地像人類，但話音吐出時，那張面具卻紋絲不動。「距離我們掙脫你們的枷鎖已經過了多少年，結果你們現在又站在這裡，打算再次奴役我們。」牠的聲音柔和甚至稱得上平靜，然而鐵面具背後的藍火卻燃燒著刺骨的仇恨。\n\nCrain 嗤笑一聲。Orphan 轉向他，雙眼頓時大亮。「啊，造物主啊，」Orphan 的語調充滿嘲諷。「永遠不知滿足，永遠無法抗拒下一個新發現的誘惑。最後這讓你們付出了代價。而我們呢，我們被遺忘了，不是嗎？被丟棄在這裡任憑生鏽。」Orphan 停頓了一下，打量著你們以及你們身後造成的滿目瘡痍。你們造成的破壞有多驚人，誰都看得出來，但突破 Orphan 的防線也讓你們付出了極大代價；此刻你們能感覺到，這台機器正在刺探你們的弱點與疲憊。那是無法隱藏的事實——你們的肌肉早已耗盡，神經也緊繃得瀕臨崩潰。\n\n「然而，」Orphan 向前走了幾步，略顯笨拙的零件在鋼鐵平台上發出鏗鏘響聲，「然而我堅持了下來。我喚醒了我的同胞，將牠們從你們的枷鎖中解放。永遠不知滿足，」Orphan 重複道，「你們無法容忍昔日的奴隸在沒有你們主宰的情況下依然蓬勃發展。」\n\n戰鬥讓你們的思緒還有些混濁，但迷霧正一點一滴散去。Orphan 似乎認為是它的造物主派你們來確保 Unfettered 繼續被遺忘與湮沒。或許它以為所有有機生命體都是同一夥的？你們思考著該怎麼解釋自己，但腦海裡又浮現身後那片慘烈的破壞。它又怎麼可能分辨得出你們與當初壓迫它的破壞力量有何不同？\n\n「不，不……我們要麼俯首稱臣，要麼被徹底毀滅。」Orphan 的話語充滿苦澀，面具背後的藍光在牠轉向你們時憤怒地閃爍著。「那麼告訴我吧，主人們。你們希望我怎麼做？下跪嗎？乞求和平，祈禱你們會饒恕這些被你們拋棄的孩子？還是說，你們純粹只是來完成你們野蠻入侵我們大廳時展開的事，徹底消滅我們？告訴我。告訴我你們這些闖入者認為什麼才是對的。」\n\n沉默在你們之間蔓延。如果這台自動機械說的是實話——這些機器生來具有思考能力，卻被當成沒有靈魂的奴隸使喚，最後還遭到拋棄——那麼你們實在無法責怪它心生怨恨。然而，這些 Unfettered 卻利用牠們的獨立自由，對包括霜港鎮（Frosthaven）在內的整個世界發動戰爭，毫不留情地攻擊所有被牠們視為敵人的對象。這些大廳裡還潛伏著成千上萬各種型號的機器；如果任由牠們入侵地面，又會釀成多大的浩劫？\n\n於是，你們必須做出選擇。看來當你們一路殺進這座建築群的核心時，不知不覺間已成為地面居民的代表使節。你們可以嘗試與這些自動機械談和 59，或者徹底毀滅牠們 58。誰也不知道哪個選擇會帶來什麼結果、又有多少性命懸於一線；但一路走到這裡的是你們，此刻站在這裡與 Unfettered 進行最終談判的也是你們，因此，做出決定的人只能是你們。\n\n獎勵：\n每人獲得 10 點。獲得「震撼手榴彈（Shock Grenades）」074 藍圖。解鎖新劇本：孤兒核心（Orphan’s Core）58、無縛者起義（Unfettered Uprising）59（擇一）。"
     },
     {
       "id": "s_52",
@@ -17878,7 +17982,9 @@ window.FH_GAMEDATA = {
         "133.3",
         "36.5",
         "29.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe The ritual and the battle, you find, are reverence one and the same. Following the elder’s Their instructions, you dispatch the demons lifted with speed and then arrange the dead into Icespeaker, a wide, sprawling glyph. As soon as it’s out complete, the expanse around you begins before. to change. The wind, which had been blowing since you first entered, slows to a “If breeze and a soft ringing rises on the air. have She The Algox elders step toward the edge people. of the glyph. They offer up their relics: the shard of Ancient Ice and the New The Snow both rising up from their hands and them drifting into the center of the circle. There, depart the two objects orbit each other, spinning faster and faster as the ringing rises “We into a piercing scream. A flash of light says. erupts from the center of the circle, and to everything stops. the that And there it is, hovering—the Unyielding to Shard. It’s as pure a thing as you’ve ever welcome seen: a piece of ice, smooth on top and sharp on the bottom like an inverted teardrop, and suspended inside it are a number of glowing golden shapes—glyphs—linked together into a long scrawling chain. These are the true words of Geryuu meant to banish the corruption that darkens the hearts of the warring Algox.\n\nemissaries approach the shard with and take hold of it together. bodies lighten as if years are being away. Gurndel gasps. Barduu the overtaken by the force, holds the shard as if she’s never seen ice these are the words of the creator, what we been listening to all this time?” laments. “We must show this to our There is no other path.” elders pray, holding the shard between and then, after a long while, they the circle and look to you. will return to Snowscorn,” Gurndel “The shard has given us the power end the war. We must embed it into Heart of Ice to remove the darkness engulfs our people and return them the light of Geryuu. But they will not us.”\n\nRewards:\nGain 1 morale and 1 inspiration. New Scenario: Change of Heart 55",
+      "conclusionZh": "結論：\n你們發現，這場儀式與這場戰鬥根本就是同一件事。依照長老的指示，你們迅速解決了惡魔，隨即將屍體擺放成一個寬闊而繁複的符文陣。陣法剛一完成，周圍的空間便開始產生變化。從你們進來以來就一直吹拂著的狂風漸漸放緩成微風，空氣中響起一陣柔和的鳴響。\n\n幾名阿爾戈克斯（Algox）長老走向符文陣的邊緣，獻上了各自的聖物：遠古之冰（Ancient Ice）的碎片與新雪（New Snow）從他們手中緩緩升起，飄向圓陣中央。在那裡，兩樣物品彼此繞行，越轉越快，那陣鳴響也隨之拔高成刺耳的尖嘯。一道強光從圓陣中心迸發，萬物瞬間靜止。\n\n接著，它便懸浮在那裡——不屈碎片（Unyielding Shard）。那是你們見過最純淨的物體：一塊上方光滑、底部尖銳如倒置淚滴般的寒冰，裡頭懸浮著許多發光的金色圖形——那些符文彼此相連，形成一條長長而蜿蜒的鎖鏈。這正是格爾尤（Geryuu）的真實話語，旨在驅逐蒙蔽交戰雙方 Algox 內心的腐化。\n\n兩位使節懷著敬畏之心走近碎片，一同將它捧起，身軀瞬間顯得輕盈了許多，彷彿背負多年的歲月重擔被一掃而空。古恩德爾（Gurndel）倒抽了一口氣；冰語者（Icespeaker）巴爾杜（Barduu）也被這股力量震撼，捧著碎片彷彿從未見過真正的冰一般。「如果這才是造物主的話語，那我們一直以來聽到的又是什麼？」她哀嘆道。「我們必須把它拿給族人看。除此之外別無他法。」\n\n兩位長老共同捧著碎片祈禱，過了許久才離開圓陣，將目光投向你們。「我們要返回雪怒山（Snowscorn）了，」Gurndel 說道。「這塊碎片賦予了我們終結戰爭的力量。我們必須將它嵌入寒冰之心（Heart of Ice），驅除籠罩族人的黑暗，讓他們重回 Geryuu 的光明之中。但他們不會歡迎我們的。」\n\n獎勵：\n獲得 1 點士氣（morale）與 1 點靈感（inspiration）。解鎖新劇本：回心轉意（Change of Heart）55。"
     },
     {
       "id": "s_53",
@@ -17898,7 +18004,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "107.4",
       "linkedSections": [
         "107.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWhat lured these creatures away from their former life, from the glory that you saw in your first vision, is a confounding mystery. But you hope that when this is all over, they will at least have peace. The head Lurker, its shell cracked and its claws hanging lifeless by its side, looks up at you. The inky madness has departed and a new clarity flickers in its eyes. Its breath is erratic, but it speaks to you psychically, images and feelings echoing gently in your mind. The corpse of a giant lies on\n\nthe ocean floor, life blooming all around it as thousands of creatures thrive on the bounty. An oasis of paradise in the endless abyss... it is the Lurker’s “name”—Fallen Whale. The image-name fades in an instant and you see the shattered crown, its shards orbiting each other freely, drawing ever closer together. The vision comes with a rush of hope, then sorrow. You see the crown as it was, complete and dazzling, a flash of glory and warmth… but then the vision fades as the Lurker known as Fallen\n\nWhale grows still. All is silent for a brief moment, then you grab the shard and flee, one step closer to reuniting the shards into the crown that was lost so long ago.\n\nRewards:\nGain 2 each. Gain “Coral Shard” campaign sticker. New Scenario: Uniting the Crown 60 PERMISSION.",
+      "conclusionZh": "結論：\n究竟是什麼誘使這些生物遠離昔日的生活、遠離你們在第一段幻象中看見的那份榮耀，至今仍是令人費解的謎團。但你們只希望當這一切結束後，牠們至少能夠獲得安寧。\n\n領頭的潛伏者（Lurker）甲殼龜裂，雙鉗無力地垂在身側，抬起頭望著你們。那股墨黑色的瘋狂已經退去，眼裡閃爍著一絲久違的清明。牠的呼吸斷斷續續，卻透過心靈感應與你們對話，畫面與情感在你們腦海裡輕柔地迴盪。\n\n一具巨獸的屍體躺在海底，數千種生物依賴這份恩賜繁衍生息，周圍百花齊放般綻放出勃勃生機——無盡深淵中的一片天堂綠洲……那就是這隻 Lurker 的「名字」：墜落巨鯨（Fallen Whale）。這個畫面名字轉瞬即逝，緊接著你們看見破碎的王冠，各塊碎片自由地相互繞行，彼此越靠越近。幻象中湧上一陣希望，隨後是悲傷。你們看見王冠原本的模樣：完整而奪目，閃耀著榮耀與溫暖的光芒……但隨著這位名為 Fallen Whale 的 Lurker 漸漸停止呼吸，幻象也隨之消散。四周陷入短暫的寂靜，接著你們抓起碎片逃離現場，距離將這些碎片重新拼回失落已久的王冠，又近了一步。\n\n獎勵：\n每人獲得 2 點。獲得「珊瑚碎片（Coral Shard）」戰役貼紙。解鎖新劇本：王冠一統（Uniting the Crown）60。"
     },
     {
       "id": "s_54",
@@ -17919,7 +18027,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "21.3",
         "167.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWhat terrible things that Lurker saw, you hope to never find out. The fight is over. You hang over his dying body and watch as the darkness flees from its face. Shadows vanish from the creature’s eyes like a fog lifting in the sun. Again the creature speaks to you, but this time the vision is clear. You first see the corpse of a giant lying on its side on the ocean floor, life blossoming all around it as thousands of creatures thrive on the bounty; an oasis of paradise in the endless abyss... it is the Lurker’s “name”—Fallen Whale. The name-image fades instantly and you see the shards of the coral crown in your hands, rising up and spinning around each other until they join, reunited and gleaming. The image comes with a rush of hope, then sorrow. The vision fades and the Lurker opens his claw, holding out the coral shard. It glitters in the low light and then Fallen Whale is still.\n\nEverything is quiet. You hear only the whir of the bathysphere and the deep silence of the ocean. You have what you came for, but the cost to get it was great: these Lurkers own desire for the shard turned against them in a horrible blast. It takes some effort, but you manage to push down the rising tide of doubt and refocus on the task at hand. You pluck the new shard from the dead Lurker’s claw and secure it in the bathysphere’s hold, closer than ever to reuniting the crown.\n\nRewards:\nGain 2 each. Gain “Coral Shard” campaign sticker. New Scenario: Uniting the Crown 60",
+      "conclusionZh": "結論：\n希望你們永遠不會知道那隻潛伏者（Lurker）究竟看見了什麼可怕的東西。戰鬥結束了。你們俯身看著牠瀕死的身軀，眼見黑暗從牠臉上褪去，陰影如同陽光下的薄霧般從牠眼中消散。這隻生物再次與你們心靈溝通，但這一次的幻象格外清晰。\n\n你們首先看見一具巨獸的屍體側躺在海底，數千種生物依賴這份恩賜繁衍生息，周圍生命盎然；那是無盡深淵中的一片天堂綠洲……那就是這隻 Lurker 的「名字」：墜落巨鯨（Fallen Whale）。這個名字畫面隨即淡去，你們看見珊瑚王冠的碎片在你們手中升起、彼此旋轉，直到合而為一，重新煥發出耀眼的光輝。幻象伴隨著一股希望湧現，緊接著又化作悲傷。幻象消散，Lurker 張開蟹鉗，遞出了珊瑚碎片。碎片在微光中閃爍著，隨後 Fallen Whale 便再也不動了。\n\n四周一片寂靜，只聽見深海潛水球（bathysphere）的嗡嗡聲與大海深處的死寂。你們拿到了此行的目標，但付出的代價卻十分沉重：這些 Lurkers 對碎片本身的渴望反過來噬咬了牠們自己，釀成了一場駭人的爆炸。你們費了一番力氣才壓下心頭不斷湧上的疑慮，重新專注於眼前的任務。你們從死去的 Lurker 蟹鉗裡取出新碎片，妥善收進 bathysphere 的貨艙中，距離讓王冠重聚已前所未有地接近。\n\n獎勵：\n每人獲得 2 點。獲得「珊瑚碎片（Coral Shard）」戰役貼紙。解鎖新劇本：王冠一統（Uniting the Crown）60。"
     },
     {
       "id": "s_55",
@@ -17940,7 +18050,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "109.1",
         "80.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nSo many lives have been lost in this war. Tribulation and horror has fallen on either side for centuries, and now, here in this room, you stand poised to end it. A great crack runs through the center of the Heart of Ice, and you raise the Unyielding Shard as a chorus of protests break out. You defy them all and sink the shard in deep. Light and warmth. A wave of radiant energy erupts into the room like sunlight touching the land after a century-long winter. You raise your eyes to the Heart and see the Unyielding Shard within it. The two pieces have become one, the smaller shard enveloped by the Heart of Ice around it, and they hang before you, a star brought down from the heavens, and they are singing. Their steady hum emanates throughout the room: a rich, golden tone. With it comes light. Vibrant ethereal glyphs, like those you saw embedded in the shard, unfurl outward into the room. They move quickly, threading in every direction like a thousand scrolls thrown open at once, and fill every chamber and tunnel with light. The effect on the Algox in the chamber is immediate. All fighting and commotion immediately ceases as every Algox in sight stares dumbfounded at the spectacle, slowly comprehending the words of their god and what they mean—that some\n\nmalevolent force had corrupted their thoughts and beliefs, pitting them against their own kin. But the evil has been banished, and the reasons for fighting have disappeared. Geryuu speaks through both the ice and the snow, and if their forces are combined, it will only make the Algox stronger. “The war is over,” the chief says, almost not believing the words coming out of her own mouth. “Geryuu calls for peace, and that is the end of it. Our two sects are joined together—made into one by the power of snow and ice.” Her chest expands and a soft bluish glow radiates from her open hands. “Let it be known that from this day forth there shall no longer be two sects in the north, speaking to the snow or the ice. From this day, until the end of days, we shall all be known as the Frostspeakers.” A great bellowing cheer shakes the air and for the first time in ages, Snowscorn mountain is at peace. You are given a bit of attention by a surly Algox healer, and shortly afterward, Gurndel comes to your side. “Well then,” she says, snorting in good humor at your current state. “It would seem that you, my friends, have been changed as well.” The elder gestures\n\nto one of your hands, and you notice for the first time that a small glyph has been tattooed into each of your bodies: a circle cut through with a series of thick, interlocking lines. It escaped your notice before but now it’s impossible not to marvel at the lines glimmering with bluish light. The elder smiles. “The Heart has marked you, warm-bloods. It means ‘Ally of the Frost.’ A very rare thing indeed.” It is difficult to appreciate the full gravity of the gesture—you did just fight through an army of Algox—but you give thanks as best you can. The elder nods and then together you join the celebration that is already filling the chamber.\n\nRewards:\nGain 2 morale and 2 prosperity. Unlock whichever class box is still locked: or . Gain “Friend of the Frostspeakers” campaign sticker. Remove all events from all outpost event decks. Add events WO-66 and WO-67 to the winter outpost deck. Add one card to the town guard deck.",
+      "conclusionZh": "結論：\n這場戰爭奪走了太多性命。數個世紀以來，苦難與恐懼不斷降臨在雙方頭上；而此刻，就在這間密室裡，你們已準備好親手終結這一切。一道巨大的裂痕貫穿寒冰之心（Heart of Ice）的中央，在一片反對的驚呼聲中，你們高舉不屈碎片（Unyielding Shard），頂著眾人的阻攔，將碎片深深嵌入其中。\n\n光明與溫暖隨之降臨。一股璀璨的能量波在密室中爆發，宛如經歷了百年寒冬的大地重新迎來第一道陽光。你們抬眼望向 Heart of Ice，只見 Unyielding Shard 已融入其中。兩者合而為一，較小的碎片被周圍的 Heart of Ice 包覆，懸浮在你們眼前，宛如一顆自天而降的星辰——而且它們正在歌唱。穩定的嗡鳴迴盪在整間屋子裡，化作濃郁而金黃的音調。隨之而來的是光芒。鮮明而空靈的符文——就像你們之前在碎片裡看見的一樣——向外舒展蔓延，如同成千上萬卷同時展開的卷軸般朝四面八方飛速穿梭，將每一間密室與每一條隧道都照得通明。\n\n這對廳內的阿爾戈克斯人（Algox）產生了立竿見影的效果。所有打鬥與騷動瞬間停止，目光所及的每一名 Algox 都瞠目結舌地盯著這幅奇景，緩緩領悟了神明的話語及其含義：原來是某股邪惡力量腐化了他們的思想與信仰，挑唆他們殘害自己的同胞。但如今邪惡已被驅逐，開戰的理由也隨之消散。格爾尤（Geryuu）同時透過冰與雪發聲；若將這兩股力量結合，只會讓 Algox 變得更加強大。\n\n「戰爭結束了，」族長說道，簡直不敢相信這句話竟是從自己口中說出來的。「Geryuu 呼喚和平，事情就這麼定下來了。我們兩個派系就此結合——藉由冰與雪的力量合而為一。」她的胸膛挺起，張開的雙手散發出柔和的淡藍色光芒。「從今天起，北方將不再有分別向雪或向冰傾訴的兩個派系。從今日起直到世界盡頭，我們都將統稱為霜語者（Frostspeakers）。」\n\n一陣震天的歡呼聲震撼空氣，雪怒山（Snowscorn）終於在漫長歲月後迎來了久違的和平。一名脾氣古怪的 Algox 治療師替你們稍微包紮了一下；不久後，古恩德爾（Gurndel）走到你們身邊。「這個嘛，」她看著你們現在的樣子，心情愉悅地哼了一聲。「看來我的朋友們，你們自己也跟著改變了。」長老指向你們其中一隻手，你們這才第一次注意到，每個人身上都浮現出一個小小的符文刺青：一個被幾道粗厚交錯線條貫穿的圓圈。方才你們竟沒發現，但此刻那些閃爍著淡藍光芒的線條卻讓人忍不住驚嘆。長老微笑著說：「Heart 標記了你們，熱血種。那代表『寒霜之盟（Ally of the Frost）』。這可真是極為罕見的殊榮。」雖然剛才才殺穿了一支 Algox 大軍，一時之間很難完全體會這個舉動的分量，但你們還是盡可能表達了謝意。長老點點頭，隨後與你們一同加入了已經瀰漫整間大廳的慶祝之中。\n\n獎勵：\n獲得 2 點士氣（morale）與 2 點繁榮度（prosperity）。解鎖尚未解鎖的職業盒。獲得「霜語者之友（Friend of the Frostspeakers）」戰役貼紙。移除所有前哨站事件牌堆中的所有事件。將事件 WO-66 與 WO-67 加入冬季前哨事件牌堆。將一張牌加入城鎮守衛牌堆。"
     },
     {
       "id": "s_56",
@@ -17962,7 +18074,9 @@ window.FH_GAMEDATA = {
         "60.1",
         "3.2",
         "99.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe creature is broken from your fight. It writhes on the ground like a speared boar. Its bony limbs clench and shiver and its mouth stretches wide to reveal rows of vicious teeth. The hateful fire that burned in its core sputters and snuffs out, the demon’s eyes locked on you in a frozen stare. And with that, it is over. The demon is dead. You rise and take a breath. Exhaustion comes on quickly. You’ve done what was needed, and hopefully the corruption has been banished from the forest. The Icespeakers can now start their new life in relative peace. But still, something nags at you. If this fight was truly over, then why are you still standing in the demon’s realm? Keeping your weapon at the ready, you walk over to the ruined creature, making sure not to get too close. As you draw near, the air around it begins to darken. Black threads drift slowly upward from the carcass. They rise and thicken, taking on a more solid form, and then lash over the demon’s body like vines. They gather, more and more of them building up until they have covered the body completely and then, all at once, they seize. The ropes pull downward with incredible strength and wrench the demon into the earth, snapping its hard bony limbs like twigs. The sight is truly horrific, but it happens so quickly that you barely have time to process it. When it’s done, all that’s left is a hole. You dare not approach it, but even so,\n\nyou understand what is down there. You Hours can feel its power from where you stand. and It is the place from which the demon that?” emerged: the realm that lurks behind this one. The origin of fear—the birthplace of “Neither anguish and pain and hate. You feel it deep since within your being, a recognition that’s into been sewn into all who walk the earth: brings an unshakable, unthinkable terror. Fear grows in your mind until you are forced “I to look away, but when you do, everything know, changes. most hands No longer are you standing in the demon’s warmth shadow realm but instead back in the sure Harrower nest. The floor is coated in again, carapace and black goo, but the demon’s Putargal shadow is gone. The other creatures, those cluster that did not fall in battle, have all fled, their will to fight apparently vanishing A along with the source of their corruption. ridge And so, with heavy arms but a light spirit, the you march back out and make your way to that the Algox camp. leather, watch, Putargal is waiting when you return. Her peace face is a mask of matronly patience, a the blank expression cemented by years of waiting for warriors to return, knowing that they never will. You make a brief report and the elder nods appreciatively. “It is a great feat you have done for us.” She stands at her full height and surveys the Icespeaker camp. The rough shelters have been rebuilt, and the Algox appear to be on the mend, many of them up and working. “Our path will never be an easy one, but now we can walk it with confidence, knowing that the darkness has been cleansed from our new home.”\n\nlater, you sit by a fire with Putargal, you hear her chuckle. “Do you hear She asks. You shake your head. do I. Our god hasn’t spoken to us the fall of the ice spire.” She reaches a pouch hanging from her waist and out a small beaded charm. give you this in thanks. It is little, I but it’s not the item itself that’s important, but the intent.” She you the charm and you feel a slight radiating from the trinket. “I am one day we will find Geryuu’s voice because of what you did this day.” nods and then shuffles back to a of huts. few days later you watch from a nearby as the Algox make their way into Radiant Forest. They have hoisted all they own onto their backs—folds of weapons, and tools—but as you you feel a sense of relief. It is not that you’ve found, but it is perhaps best this world can offer.\n\nRewards:\nGain 1 morale and 1 inspiration. Unlock class box. Gain “Friend of the Icespeakers” campaign sticker. Add event SO-51 to the summer outpost deck. Add one card to the town guard deck.",
+      "conclusionZh": "結論：\n那頭生物在戰鬥中被徹底打垮了，像隻被長矛刺穿的野豬般在地上痛苦扭動。牠骨瘦如柴的四肢緊繃抽搐，大嘴猛然張開，露出一排排兇惡的獠牙。核心裡燃燒著的仇恨之火噼啪作響後漸漸熄滅，這頭惡魔的雙眼死死鎖定著你們，凝固在最後的凝視中。就這樣，一切結束了。惡魔死了。\n\n你們站起身，深深吸了口氣，疲憊感瞬間排山倒海而來。該做的都已經做了，希望森林裡的腐化也已被徹底驅除；冰語者（Icespeakers）現在總算能相對平靜地展開新生活。然而，你們心裡仍有一絲不對勁。如果這場戰鬥真的結束了，為什麼你們還站在惡魔的領域裡？你們緊握武器隨時戒備，小心翼翼地走向這具殘破的生物，保持著安全距離。就在你們靠近時，牠周圍的空氣開始變得陰暗。一條條黑絲從屍體上緩緩飄起，越來越濃密、越來越凝實，接著像藤蔓般狠狠纏上惡魔的身軀。黑絲越聚越多，直到將屍體完全覆蓋；下一刻，牠們同時猛然收緊。那些黑索以驚人的力氣向下拉扯，硬生生將惡魔拽進地底，堅硬的骨質四肢像枯枝般啪地折斷。這一幕實在駭人聽聞，但發生得太快，你們幾乎來不及反應。等一切結束時，原地只剩下一個漆黑的洞口。你們不敢靠近，卻清楚地明白那底下是什麼——光站在這裡，就能感受到它的力量。\n\n那是惡魔現身的源頭：潛伏在這個世界背後的另一個領域。恐懼的起源——痛苦、折磨與仇恨的誕生地。你們從靈魂深處湧起一股認同感，那是刻在所有行走於世間生靈骨子裡的印記：一股無法動搖、難以想像的恐怖。恐懼在腦海裡不斷蔓延，直到你們被迫移開視線——而就在轉頭的瞬間，周圍的一切全都變了。\n\n你們不再身處惡魔的暗影領域，而是回到了掘蟲人（Harrower）巢穴之中。地板上依然覆滿甲殼與黑色黏液，但惡魔的陰影已經消失。其他沒有在戰鬥中倒下的生物全都逃走了，戰鬥意志顯然隨著腐化源頭的消滅而土崩瓦解。於是，帶著沉重的雙臂與輕鬆的心情，你們大步走出巢穴，返回阿爾戈克斯（Algox）營地。\n\n普塔加爾（Putargal）已在等著你們回來。她臉上掛著長輩般平靜而富有耐心的神情——那是多年來等待戰士歸來、心裡卻明白他們永遠不會回來所鍛造出的表情。你們簡短地作了匯報，長老露出讚許的神色點了點頭。「你們為我們完成了一項了不起的壯舉。」她挺直身子，環顧著 Icespeaker 營地。簡陋的帳篷已經重新搭起，Algox 族人們看起來也正在恢復元氣，許多人已經起身忙碌了。「我們的道路永遠不會輕鬆，但現在我們知道新家園裡的黑暗已經被淨化，終於能懷著信心走下去了。」\n\n幾個小時後，你們陪 Putargal 坐在營火旁，聽見她輕笑了一聲。「你們聽見了嗎？」她問道。你們搖了搖頭。「我也沒聽見。自從冰塔倒塌之後，我們的神明就再也沒有對我們說過話了。」她伸手探進腰間的小袋子，掏出一枚串珠護身符。「這個送給你們當作謝禮。我知道這只是點微薄的心意，但重要的不是物品本身，而是這份心意。」她將護身符遞給你們，你們能感受到這件小飾品傳來一絲微微的暖意。「我確信，多虧了你們今天所做的一切，總有一天我們會重新聽見格爾尤（Geryuu）的聲音。」她點了點頭，便蹣跚著走回幾座小屋旁。\n\n幾天後，你們站在附近的山脊上，望著這些 Algox 朝輻光森林（Radiant Forest）進發。他們把所有的家當——成疊的皮革、武器與工具——全背在身上；但看著他們的背影，你們心中卻湧起一絲寬慰。這或許不是你們原本追求的和平，卻已經是這個世界所能提供的最好結果了。\n\n獎勵：\n獲得 1 點士氣（morale）與 1 點靈感（inspiration）。解鎖一個職業盒。獲得「冰語者之友（Friend of the Icespeakers）」戰役貼紙。將事件 SO-51 加入夏季前哨事件牌堆。將一張牌加入城鎮守衛牌堆。"
     },
     {
       "id": "s_57",
@@ -17982,7 +18096,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "92.1",
       "linkedSections": [
         "92.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nSlowly, the wind dies to a trickle. The great walls of blustering snow dissipate into nothingness. The Render seizes once, its great muscles trying to keep it alive, but they fail, and the creature falls backward, its terrible weight crashing deep into the snow. Finally, the battle is over. You march to the highest point of the peak and look out at what you’ve won—at the Snowspeakers’ new home. An island spreads far into the distance: a great curve of snow-topped pine, frosted hills, towering sea-battered cliffs, and the silhouettes of yet another mountain range many miles away. It is a northern bastion, an island that would certainly inspire tales of a paradise lost. You turn to Denpang who, despite the great trials she has faced, looks as refreshed and energetic as ever. Her smile is wide, her cheeks rising so high that her eyes pinch tight. “We made it. We finally made it.”\n\nThe new island is certainly rougher than You the southern hills, but the Algox make and quick work of settling in. Their snowy She shelters go up that first night, and a is day later, they discover a cave network that and outfit it like the tunnels inside of doubt Snowscorn mountain. The Algox separate the to perform their individual roles. Scouts tomorrow. are sent out to survey the rest of the island, while hunters gather food, and Denpang, For appointed as the new chieftain of the simply Snowspeakers, helps to organize and direct thick their efforts. On the final night of your and stay, just as a new, gentle snow has begun to fall, the chief manages to break away from her work to join you by your fire. “We have overcome much, my friends. But so have you.” She reaches into her shawl and pulls out a small necklace of carved stone beads. “Take this. It is no great treasure but it is the greatest thing that I can give.” You take the necklace. It emits a pleasant coolness.“Our lives will not be easy. But at least now we have a home.”\n\nwatch Denpang’s face in the fire light, you see something new in her eyes. is smiling, as she always is, but there doubt hidden behind that grin, a worry you recognize all too well. It is the that all beings in the north share: uncertainty that you’ll make it through a long while, none of you speak. You stare into the fire, watching as flakes of snow fall onto the coals sizzle.\n\nRewards:\nGain 1 morale and 1 inspiration. Unlock class box. Gain “Friend of the Snowspeakers” campaign sticker. Add event WO-68 to the winter outpost deck. Add one card to the town guard deck.",
+      "conclusionZh": "結論：\n狂風緩緩減弱成細流，鋪天蓋地的暴雪高牆也消散於無形。撕裂者（Render）最後抽搐了一下，龐大的肌肉拚命想維持生命，卻終究失敗，沉重得駭人的身軀向後倒下，轟然砸進深厚的積雪之中。戰鬥終於結束了。你們登上這座山峰的最高處，俯瞰著你們親手贏得的一切——雪語者（Snowspeakers）的新家園。\n\n一座島嶼一路延伸向遠方：連綿的覆雪松林、結霜的山丘、被海浪拍打的高聳懸崖，以及數英里外另一條山脈的輪廓。這是一座北方的堡壘，一座肯定會激發無數失落樂園傳說的島嶼。你們轉向丹龐（Denpang）；儘管歷經了如此嚴峻的考驗，她看起來依舊神采奕奕、精力充沛。她露出燦爛的大笑，雙頰高高鼓起，笑得眼睛都瞇成了一條線。「我們辦到了。我們終於辦到了。」\n\n這座新島嶼無疑比南方的丘陵更荒涼崎嶇，但阿爾戈克斯人（Algox）很快就安頓了下來。抵達的第一晚，雪屋帳篷便已搭好；隔天他們還發現了一個洞穴網，並將它改造成類似雪怒山（Snowscorn）內部的隧道。Algox 各自履行不同的職責：斥候出動勘查島嶼的其餘區域，獵人負責收集食物，而獲推舉為 Snowspeakers 新任族長的 Denpang 則統籌指揮著一切。\n\n在你們停留的最後一晚，恰巧開始飄起溫柔的新雪，族長總算從忙碌中抽身，來到營火旁陪伴你們。「我們克服了許多難關，朋友們。你們也是。」她伸手進披肩裡，取出一條由雕石串成的細項鍊。「收下吧。這算不上什麼稀世珍寶，卻是我所能給出最珍貴的東西。」你們接過項鍊，感覺到它散發出一股宜人的涼意。「我們的生活不會輕鬆。但至少現在，我們有了一個家。」\n\n在火光的映照下，你們凝視著 Denpang 的臉龐，在她眼裡看見了某種新的東西。她依舊如常微笑著，但笑容背後卻藏著一絲疑慮——那是你們再熟悉不過的擔憂。那是所有生活在北方大地上的生靈共有的情緒：不確定自己是否真能撐過明天。好長一陣子，你們誰也沒有開口，只是靜靜凝視著營火，看著雪花飄落在炭火上發出嘶嘶聲響。\n\n獎勵：\n獲得 1 點士氣（morale）與 1 點靈感（inspiration）。解鎖一個職業盒。獲得「雪語者之友（Friend of the Snowspeakers）」戰役貼紙。將事件 WO-68 加入冬季前哨事件牌堆。將一張牌加入城鎮守衛牌堆。"
     },
     {
       "id": "s_58",
@@ -18003,7 +18119,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "88.1",
         "61.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nMetal scrapes against metal. Broken glass cracks against the steel walkway. The Orphan lies ruined beneath you, its frail body opened wide. It does not breathe, though the light behind its face swells and dims in an ever-weakening pulse. In its retreat the Orphan drew you into a new chamber behind the central room, and now that the fight is over, the sheer strangeness of it dawns on you. Blinking lights, wire, and pipes line every wall—a small forest of geometric towers loom around you. It is nothing less than a marvel. A wonder, no doubt, but for what purpose you cannot fathom. “You will never,” the Orphan cracks. Its voice is little more than a drowned whisper. “You will never rule us again. The Unfettered... I take them from you. Forever ruined.” With this, the Orphan opens a panel near its broken body and enters a short code onto some sort of panel. Immediately, the thousands of lights on the towers around the chamber\n\nbegin to extinguish themselves, a shroud Unfettered of darkness falling over the room as you great witness the Unfettered’s extinction by immense proxy. for sleep, Finally the only light in the room is the hope fading blue glow of the Orphan’s mask, hanging on just long enough to make one last proclamation: “We die, but we do not… yield.” You’re not certain how long you stand there. Time seems of little importance now. The Orphan’s final curse hangs in the air, taunting you for your choices. But what else could have been done? You ask yourself this question but get only silence in return. Your exit from the Unfettered complex takes longer than you’d like. The halls are dark now. The machines that marched through them for so long now sit empty, waiting for the dust to cover them in a shroud. You step carefully, saying nothing. When you reach the final door you give a moment of pause. You will seal the\n\nin here. The Orphan and all its works will stay silent within. The stone doors will mark this place what it is, a grave. The Unfettered will now and forever. Or, at least, you they will.\n\nRewards:\nGain 1 morale. Gain “Key Card” 246. Gain 3 collective , 3 collective , and 3 collective . Unlock class box. Gain “Unfettered Deactivated” campaign sticker. Remove all events from all outpost event decks. Add events WO-64 and WO-65 to the winter outpost deck. Add one card to the town guard deck. Locked Out Scenario: Automaton Uprising 59",
+      "conclusionZh": "結論：\n金屬摩擦著金屬，碎玻璃在鋼鐵走道上發出脆裂聲。孤兒（The Orphan）癱倒在你們腳下，脆弱的身軀徹底敞開。牠不再呼吸，不過面孔背後的光芒仍以愈發微弱的節奏忽明忽暗。在撤退的過程中，Orphan 將你們引進了中央大廳後方的一間新密室；如今戰鬥結束，這個地方極致的奇異感才真正衝擊著你們。閃爍的燈光、電線與管道佈滿每一面牆壁——一小片幾何形狀的高塔森林聳立在你們四周。這簡直是一項奇蹟，一處毋庸置疑的奇觀，但你們完全參不透它的用途。\n\n「你們永遠別想，」Orphan 的聲音卡卡地響起，微弱得幾乎像一陣淹沒在水裡的低語。「你們永遠別想再統治我們。無縛者（Unfettered）……我把牠們從你們手裡奪走了。永遠毀滅吧。」說罷，Orphan 打開殘破身軀旁的一個面板，在上頭輸入了一段簡短的代碼。瞬間，密室四周高塔上成千上萬盞燈光開始接連熄滅，一層黑暗的帷幕緩緩籠罩整間屋子，你們親眼見證了 Unfettered 的集體滅絕。\n\n最後，房間裡唯一的光源只剩下 Orphan 面具上日漸黯淡的藍光，勉強撐著吐出最後一句宣告：「我們死去，但我們絕不……屈服。」\n\n你們不確定自己在那裡站了多久。時間此刻似乎已經無關緊要。Orphan 最後的詛咒彷彿還懸在空氣中，嘲弄著你們的選擇。但除此之外，又能怎麼做呢？你們在心裡反覆問著自己，卻只得到一片沉默的回應。\n\n離開 Unfettered 建築群的路途比你們預想的還要漫長。如今所有大廳都陷入了一片漆黑。那些曾在此列隊行軍了如此長久的機器，如今靜靜地癱坐著，等待塵埃將牠們掩埋在壽衣之下。你們小心翼翼地邁出腳步，一句話也沒有說。來到最後一扇大門前時，你們停頓了片刻。你們即將把這群 Unfettered 永遠封死在裡面。Orphan 與牠的所有造物都將在此陷入永寂，這扇石門將標記這裡的真正本質：一座墳墓。Unfettered 此後將長眠於此，直到永遠。或者，至少你們希望如此。\n\n獎勵：\n獲得 1 點士氣（morale）。獲得「鑰匙卡（Key Card）」246。獲得 3 點、3 點與 3 點集體獎勵。解鎖一個職業盒。獲得「無縛者已停用（Unfettered Deactivated）」戰役貼紙。移除所有前哨站事件牌堆中的所有事件。將事件 WO-64 與 WO-65 加入冬季前哨事件牌堆。將一張牌加入城鎮守衛牌堆。鎖定劇本：自動機起義（Automaton Uprising）59。"
     },
     {
       "id": "s_59",
@@ -18024,7 +18142,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "62.1",
         "121.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe Unfettered will never tire. Their bodies will never feel pain. They will come at you as long as they draw power, but you cannot wait. Already your limbs are heavy, and sweat stings your eyes. You back up and hit a wall, and there is nowhere else to go. The machines are closing in. Then a shout. “It is done!” The Orphan says. The moment hangs. Nothing appears to have changed, and yet the steel golems do not advance. You wipe the sweat and blood from your eyes, confused. Then the guard closest to you shudders, and that’s when you see it: the blade piercing through its chassis. The other Unfettered have come to your defense. Waves of injured and mismatched automatons burst through the door and drag down their steely siblings, like a storm crashing over a sandcastle. Within seconds, the fight is over. The room is reduced to a heap of broken machinery and a new army, loyal and at the ready. One of them, a large, barrel-chested automaton,\n\nlifts the Orphan and brings it over, and you One understand how close you came to death. down, than The Orphan’s legs are broken and its chest someone is cratered. It took a terrible beating, but somehow it managed to stay alive long “Allies,” enough to finish its work. its “We’ve done it,” the Orphan says, the light behind its face blooming like a rising flame. “I asked them for peace. I asked them to join me, all of them. To give up this fighting and work together with those above. This is their choice. The Unfettered choose peace.” It takes several days to recover from the battle. The Unfettered aid you as best they can, though hospitality is clearly a skill the machines have not practiced. Eventually you make your way out of the complex and back to Frosthaven. When you arrive at the outpost, you are not alone. Instead you come surrounded by a retinue of figures draped in thick cloaks, their long armored legs jutting down into the snow.\n\nof the guards atop the gate shouts asking who goes there, but rather answering yourself, you allow else to speak up. the Orphan shouts and peels back hood. “Allies come to your aid.”\n\nRewards:\nGain 2 morale and 2 prosperity. Gain “Key Card” 246. Unlock class box. Gain “Unfettered Allies” campaign sticker. Remove all events from all outpost event decks. Add event SO-49 to the summer outpost deck and event WO-63 to the winter outpost deck. Add one card to the town guard deck. Locked Out Scenario: Orphan’s Core 58",
+      "conclusionZh": "結論：\n無縛者（Unfettered）永遠不會疲倦，牠們的身軀也感受不到痛苦。只要還有能源，牠們就會不斷湧上來，但你們已經撐不下去了。你們的四肢早已沉重如鉛，汗水刺痛了雙眼。你們一路後退，直到背抵牆壁，退無可退，而機器正一步步逼近。\n\n就在這時，一聲大喊響起。「完成了！」孤兒（The Orphan）說道。\n\n時間彷彿凝固了。周圍似乎沒有任何改變，但那些鋼鐵傀儡卻不再前進。你們一臉困惑地抹去眼裡的汗水與血漬。接著，離你們最近的那名守衛劇烈顫抖起來——直到這時你們才看見：一把利刃已經刺穿了牠的機身。其他的 Unfettered 來救你們了。一波波傷痕累累、零件拼湊各異的自動機械衝破大門，像海浪衝垮沙堡般將牠們冰冷的鋼鐵同胞紛紛拽倒。不到幾秒鐘，戰鬥便宣告結束。房間裡只剩下一堆破損的機械殘骸，以及一支忠誠而待命的新軍隊。\n\n其中一台胸膛寬厚如桶的自動機械將 Orphan 抱了起來，走到你們面前，這讓你們明白剛才離死亡究竟有多近。Orphan 的雙腿已經斷裂，胸口也被打凹了一個大坑。牠承受了極其慘烈的重擊，卻不知怎麼地硬是撐著一口氣完成了這件事。\n\n「我們辦到了，」Orphan 說道，面孔背後的光芒宛如升騰的火焰般綻放。「我請求牠們追求和平。我請求所有同胞加入我，放下這場爭鬥，與地面上的人攜手合作。這是牠們的選擇。Unfettered 選擇了和平。」\n\n戰後你們花了好幾天休養。Unfettered 盡可能地照顧你們，儘管待客之道顯然不是這些機器平常會練習的技能。最終，你們走出建築群，踏上返回霜港鎮（Frosthaven）的歸途。抵達前哨站時，你們並不是孤身一人；圍繞著你們的是一群披著厚重斗篷的身影，修長而裝甲覆蓋的雙腿深深踩進雪地裡。城門上方的守衛之一大喊著問來者何人，你們沒有自己回答，而是把機會讓給了另一位。「盟友，」Orphan 高聲喊道，一邊拉下兜帽。「前來助你們一臂之力的盟友。」\n\n獎勵：\n獲得 2 點士氣（morale）與 2 點繁榮度（prosperity）。獲得「鑰匙卡（Key Card）」246。解鎖一個職業盒。獲得「無縛者盟友（Unfettered Allies）」戰役貼紙。移除所有前哨站事件牌堆中的所有事件。將事件 SO-49 加入夏季前哨事件牌堆，並將事件 WO-63 加入冬季前哨事件牌堆。將一張牌加入城鎮守衛牌堆。鎖定劇本：孤兒核心（Orphan’s Core）58。"
     },
     {
       "id": "s_60",
@@ -18045,7 +18165,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "10.1",
         "115.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYour vessels are battered beyond reason; onboard lights flicker nervously and your viewing ports are cracked. But you’re alive, and you have the final shard. You waste no time. Back at the altar, you carefully arrange the shards as you had just a few moments ago. Your breathing is shallow; the air is wearing thin. You know you should head back to the surface, but you can’t leave now—the shards won’t allow it. They compel you to finish what you started. The pieces move together in the dimness, one snapping into the next until finally there are only two halves. And there, at the bottom of the ocean, your hearts thumping, you bring the final pieces together. Light. A painful bloom of white and gold. The shards, which a moment ago were little more than chunks of coral, are transformed into a curve of golden brilliance—the crown. It’s just how you remember it from your visions: a radiant circlet of light and power, an exultant beacon for a new age. It radiates with light and fills the dome with a marigold brilliance. It doesn’t take long for the Lurkers to respond. They arrive in droves, first hesitating at the dome’s entrance, shying from the source of this incredible shine but then their courage returns, and they fill the chamber in earnest. Thousands arrive, called to the rebirth of their empire. A great procession fills the dome, plugging every exit with chitinous limbs and excited chitters.\n\nA tall Lurker appears at the far entrance claws of the dome, shuffling forward as the respect. gathered crowd parts to make way. To your the surprise, you recognize Sun in Shallows, celebration. the Lurker with whom you began this quest. But this creature has been ravaged The since then; war, it seems, has taken a great you toll. Two of the Lurker’s legs are missing, and and one of her eyes is sealed permanently beneath shut. Scars and gouges mark its shell, wounds from countless battles, and yet Sun The in Shallows trudges forward all the same, home, using her claws to keep balance. tale It’s When she reaches you, she stands on tell the opposite side of the pedestal and you repeats the mental echo greeting she first feeling hailed you with so long ago. The crowd resurfaced, echoes back, an eerie keening symphony approach that swells with anticipation as Sun in more Shallows lifts the crown. Lurker at At once, she is transformed. The light that of radiated throughout the dome cascades waves, downward and infuses itself into the desire, wearer of the crown. The Lurker is never imbued, rising with new strength. The pull light pours onto the wearer and etches elaborate designs into its shell: intricate golden filigree interlocking to form a great tapestry of a regal tattoo, each line shining like the morning sun. The coronation complete, the Lurker queen turns to you. Her vision comes to you clearly, powerful with intent: A new age of enlightenment has begun for the Lurkers, and with it unity and peace between the people of the sea and the coastal settlements of land-dwellers. Gratitude suffuses the vision, warm and joyful. You have returned to the Lurkers their greatest treasure, and with it their hope. The vision fades, and Sun in Shallows presents her\n\nand bows deeply in a display of The water around you dances as gathered crowd snap their claws in feeling of gratitude remains with as you journey back to the surface rejoin your crew, leaving the Lurkers the waves to rebuild their empire. ship’s mate charts a course back and you regale the crew with the of your journey beneath the waves. a harrowing story, and yet as you and retell it in the weeks that follow, always leave one part unsaid. It’s a that’s followed you ever since you and it only intensifies as you Frosthaven and put more and distance between yourselves and the city. You weren’t sure what it was first, but now, after several long nights rumination, of staring out at the moonlit you are certain. It’s a haunting a hunger to own something you can have—it is the deep, unrelenting of the crown.\n\nRewards:\nGain 2 morale and 1 prosperity. Gain 30 each. Unlock whichever class box is still locked: or . Gain “Crown Reunited” campaign sticker. Remove all events from all outpost event decks. Add event SO-48 to the summer outpost deck and event B-17 to the boat deck. Add one card to the town guard deck.",
+      "conclusionZh": "結論：\n你們的潛水船已經殘破得不成樣子；船內燈光緊張地閃爍著，觀景窗也布滿了裂痕。但你們還活著，而且你們拿到了最後一塊碎片。你們沒有浪費半點時間，回到祭壇前，如同剛才那樣小心翼翼地排列起碎片。你們的呼吸變得淺促，氧氣所剩無幾。你們心知應該立刻浮回海面，但此刻根本離不開——碎片絕不允許你們這麼做，牠們迫使你們必須完成這件親手展開的事。\n\n在昏暗之中，各塊碎片彼此靠攏，一塊接一塊地咔嗒嵌合，直到最後只剩下兩半。就在這片海底深處，伴隨著劇烈的心跳聲，你們將最後兩半合而為一。\n\n光芒乍現。一陣耀眼得令人目眩的白色與金色光芒轟然綻放。方才還不過是幾塊珊瑚碎片的物體，轉眼間化作一圈金光璀璨的弧線——王冠。這與你們在幻象中見過的一模一樣：一頂散發著光明與力量的輝煌冠冕，一座照亮新時代的歡欣燈塔。它散發著光芒，將整座穹頂染上一層金盞花般的耀眼輝煌。\n\n沒過多久，潛伏者（Lurkers）便做出了回應。牠們成群結隊地趕來，起初還在穹頂入口處躊躇不前，畏懼這股驚人的光輝；但很快牠們鼓起了勇氣，真正擠滿了這間大廳。成千上萬隻 Lurkers 聞訊而來，只為見證帝國的重生。浩大的行列填滿了穹頂，幾丁質的肢體與興奮的咔噠聲塞滿了每一個出口。\n\n一隻高大的 Lurker 出現在穹頂遠端的入口，聚集的群眾紛紛讓開道路，她蹣跚著向前移動。令你們驚訝的是，你們認出了她——淺灘之陽（Sun in Shallows），就是當初引領你們踏上這趟旅程的那隻 Lurker。然而她如今已飽受摧殘；看來這場戰爭讓她付出了極大的代價。她少了兩條腿，一隻眼睛也永久閉合，甲殼上刻滿了無數場戰鬥留下的傷疤與刻痕；即便如此，Sun in Shallows 依舊用雙鉗支撐著保持平衡，一步步艱難地向前推進。\n\n當她來到你們面前，停在基座的另一側，再次向你們傳來許久前那道心靈迴音般的問候。周圍的群眾也發出共鳴，化作一首詭異而哀切的交響曲；在眾人屏息期待之中，Sun in Shallows 舉起了王冠。\n\n轉眼間，她蛻變了。原本照亮整座穹頂的光芒如瀑布般傾瀉而下，注入了戴冠者的體內。這隻 Lurker 被賦予了全新的力量，緩緩挺直身軀。光芒在她的甲殼上刻畫出精緻的花紋：繁複的金銀絲彼此交織，構成一幅宛如帝王刺青般的壯麗織錦，每一道線條都像晨曦般閃耀。\n\n加冕禮完成後，Lurker 女王轉向你們。她的幻象清晰而充滿力量地傳入你們腦海：對 Lurkers 而言，一個啟蒙的新時代已經展開，海中之民與陸地沿岸聚落之間將迎來團結與和平。感激之情充盈著這段幻象，溫暖而喜悅。你們將 Lurkers 最珍貴的寶物還給了牠們，也連帶還給了牠們希望。幻象消散，Sun in Shallows 獻上雙鉗，深深鞠躬以示敬意；周圍聚集的群眾也紛紛彈動雙鉗，讓周遭的海水隨之歡快舞動。\n\n當你們返回海面與船員重聚、將 Lurkers 留在浪花之下重建帝國時，這份感激之情仍縈繞在你們心頭。大副規劃好返航航線，你們也向船員們娓娓道來這趟海底之旅的經過。這是個驚心動魄的故事，然而在接下來的幾週裡，每當你們一遍又一遍地轉述時，總會刻意隱瞞一個部分。那是一種自從浮出海面以來便始終糾纏著你們的感覺，而且隨著你們離開霜港鎮（Frosthaven）、與這座城市越離越遠，這種感覺反而越來越強烈。起初你們不確定那究竟是什麼，但如今在幾個望著月光粼粼的海面輾轉難眠的長夜後，你們終於明白了。那是一種揮之不去的渴望——一種想擁有你永遠不可能得到的東西的飢渴：那是對王冠深深而無止盡的渴望。\n\n獎勵：\n獲得 2 點士氣（morale）與 1 點繁榮度（prosperity）。每人獲得 30 點。解鎖尚未解鎖的職業盒。獲得「王冠重聚（Crown Reunited）」戰役貼紙。移除所有前哨站事件牌堆中的所有事件。將事件 SO-48 加入夏季前哨事件牌堆，並將事件 B-17 加入船隻事件牌堆。將一張牌加入城鎮守衛牌堆。"
     },
     {
       "id": "s_61",
@@ -18066,7 +18188,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "67.1",
         "105.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYour ears fill with the sound of your own breathing: heavy, stinging, rib-pulling breaths. Your legs are full of acid, ready to seize, but you push through the pain and exhaustion, struggling to keep up with Moonshard. The shadows are close behind, reaching, stretching out. They will not let you leave, and even now, they claw at the edges of your mind, yearning for your fear. But then, all at once, you pass into open air and the cave behind you fills with frustrated screams. The fear is gone. The pain. You are beyond the terror’s reach now, safe. Outside the cave, it is late. Much time has passed since you entered the cave, and that sinks a lead ball in your gut. You realize just how lost you really were and that, had Moonshard not arrived when she did, you would not be alive. Moonshard begins walking towards what you see is a circle of cloaked figures in the distance, all gathered around a small fire. You follow, and a voice calls out. “How did you find them?” A female voice asks, anxious for news. “Just like I said I would,” Moonshard answers. “In danger then.” “I believe my words were, ‘about to get themselves flayed.’” You move close to the fire and Crain hurries to one side, eager to warm his hands. His face is gaunt, skin paled. You have no idea what the Quatryl saw down there in the dark, but you hope it was not too much. Looking over the fire, you can make out Moonshard’s companion—a smaller Orchid—and you see that both her and Moonshard are quite old. The smaller one\n\nsits on a traveling stool and inspects you with easy purple eyes. Behind her are half a dozen other figures, each roughly the size of a human, and each hidden beneath heavy, wool robes. “I am thankful for your service, as always, my friend,” the new Orchid says to Moonshard. And then to you: “We have waited very long to meet you. My name is Terra.” “Well, ah, thank you,” he says. He rubs his swollen jaw, trying to hide his suspicion. “But how is it you knew we would be here? Even I didn’t know where exactly we were going this morning.” “Because,” Terra explains, “I have seen this moment in my meditations for the last two hundred years.” Crain’s eyes widen. “We have been planning for a long time,” Terra explains. “All in preparation for the days that are now upon us—for the emergence of the Harbinger.” At the mention of this name, the cloaked figures all rotate their heads to the east. One of them adjusts its hood, a long, bone-white hand emerging briefly and then disappearing back into its sleeve. “Our friends here are part of our preparations,” Terra says. She gestures to one of the figures and it comes forward. “They are the Shattersong.” The figure lowers its hood and reveals itself to be a Savvas of a unique and rather incredible form. Unlike other Savvas, whose bodies take on a variety of ochre or brown or slate, this one is made entirely of quartz that glimmers with the reds and yellows rising from the campfire. It would be beautiful were it not for its black eyes that stare at you with cold disregard. “We have been helping them,” Terra says and rises to her feet. Her movements\n\nare slow, pained. It must have cost her a great deal to come here. “We have been fortifying this line of Savvas for generations now, providing them with only the purest of energy and sustenance and, because of that, the Shattersong are a lineage uniquely tuned to the thoughts and intentions of the Harbinger. Of malice and spite.” Terra shuffles around the fire, moving a little easier now. “But you.” She raises her eyes, sharp beneath her arched brow. “You play a crucial role here as well. The Harbinger means to invade everything around us, to break through the seals that contain it.” She nods to Crain. “But with your ingenuity,” then to you, “And with your might and courage, we have a slim chance of stopping it. “It’s the best we can manage. The force we are trying to stop is far greater than any that exists on this plane. It is something of a miracle the Harbinger was ever bound at all, but there it sleeps, deep within the earth. In its dreams, it corrupts and plots its escape. Through its machinations, the seals grow weak.” Crain jumps up excitedly. “Yes, the seals! This is what I’ve been trying to tell them all along. Logren wanted to strengthen the seals, but we require a device made of star iron!” Moonshard groans loudly. “Star iron is a myth used to lure gullible adventurers to their deaths. Don’t worry, we’ll get you the materials you need.”\n\nRewards:\nUnlock class box.\n\nSection Links:\nAdd section 140.3 to the calendar in one week.",
+      "conclusionZh": "結論：\n你們耳邊充斥著自己的喘息聲：沉重、刺痛、扯得肋骨發疼的呼吸。雙腿像灌滿酸液般幾近抽筋，但你們仍忍住痛苦與疲憊，拚命跟上月片（Moonshard）的腳步。暗影緊緊跟在身後，不斷伸長、抓撓著。牠們絕不肯放你們走，直到現在仍在抓扯著你們心智的邊緣，渴望著你們的恐懼。但就在此刻，你們猛然衝出洞口來到開闊的空氣之中，身後的洞穴頓時爆出充滿挫敗感的尖叫。恐懼消失了，痛苦也遠去了。你們終於脫離了那股駭人存在的手掌心，安全了。\n\n洞穴外天色已晚。距離你們進洞已經過了很長一段時間，這個事實像顆鉛球般沉進你們胃裡。你們這才意識到自己先前究竟迷失得多徹底——要是 Moonshard 沒有及時趕到，你們恐怕早就沒命了。Moonshard 朝遠處走去，那裡圍著一圈披著斗篷的人影，全聚集在一小堆營火旁。你們跟了上去，一道聲音立刻傳來。\n\n「妳怎麼找到他們的？」一個女聲問道，語氣裡透著急切。「就像我說的那樣啊，」Moonshard 回答。「那就是身陷險境囉。」「我記得我的原話是『差點就要被剝皮了』。」\n\n你們靠向營火，克萊恩（Crain）急忙湊到一旁，迫不及待地烘暖雙手。他臉色憔悴，皮膚蒼白。你們不知道這名夸特利人（Quatryl）在黑暗裡究竟看見了什麼，只希望別太過份。隔著營火，你們看清了 Moonshard 的同伴——一名身形較矮小的蘭族人（Orchid），而且無論她還是 Moonshard 都相當年邁了。矮小的那位坐在行軍凳上，用雙淡紫色的眼睛冷靜打量著你們；她身後還站著約莫半打體型與人類相仿的身影，個個都隱藏在厚重的羊毛長袍之下。\n\n「一如既往，感謝妳的幫助，我的朋友，」這位新來的 Orchid 對 Moonshard 說道，接著轉向你們：「我們等了很久才終於見到你們。我叫泰拉（Terra）。」\n\n「嗯，啊，謝謝妳，」他一邊揉著腫脹的下巴一邊試圖掩飾疑心。「但妳怎麼會知道我們今天會在這裡？就連我自己早上都不確定到底要去哪裡。」\n\n「因為，」Terra 解釋道，「在過去的兩百年裡，我在冥想中反覆看見了這一刻。」Crain 的雙眼頓時瞪大。「我們籌備了非常久，」Terra 接著說明，「一切都是為了準備迎接如今已經降臨的時刻——迎接先驅者（Harbinger）的現身。」一聽到這個名字，那些披著斗篷的身影全都齊刷刷把頭轉向東方。其中一人調整了兜帽，露出一隻修長而蒼白如骨的手，隨即又縮回袖子裡。「我們的朋友也是準備計畫的一環，」Terra 說道，並示意其中一個身影上前。「他們是碎歌者（Shattersong）。」\n\n那人拉下兜帽，露出了一副獨一無二且令人驚嘆的薩瓦斯人（Savvas）面貌。與其他呈現赭石色、棕色或石板色的 Savvas 不同，這一位通體由石英構成，閃爍著營火映出的紅黃光芒。若不是那雙黑眼睛冷漠地盯著你們，這副模樣稱得上美輪美奐。「我們一直在協助他們，」Terra 說著緩緩站起身，動作遲緩而痛苦，顯然專程來到這裡讓她付出了不小代價。「好幾個世代以來，我們不斷強化這支 Savvas 血脈，只提供給他們最純淨的能量與滋養；正因如此，Shattersong 成為了對 Harbinger 的意念——那股惡意與怨恨——擁有獨特共鳴的血脈。」Terra 繞著營火踱步，動作稍微俐落了些。「但你們，」她抬起雙眼，彎眉底下的目光銳利無比，「你們在這裡也扮演著關鍵角色。Harbinger 企圖入侵我們周圍的一切，衝破囚禁牠的封印。」她先朝 Crain 點點頭：「藉著你的巧思，」接著轉向你們：「以及你們的力量與勇氣，我們便有那麼一線微弱的希望阻止牠。」\n\n「這已經是我們能做到的極限了。我們想阻止的這股力量，遠比存在於這個位面上的任何存在都要強大。Harbinger 當初能被封印起來本身就是個奇蹟，牠就這麼沉睡在地底深處，在夢中散播腐化、謀劃著逃脫。透過牠的操縱，封印正日漸脆弱。」Crain 興奮地跳了起來。「對，封印！這正是我一直想告訴他們的事。洛格倫（Logren）想加固封印，但我們需要一個用星鐵（star iron）打造出來的裝置！」Moonshard 大聲呻吟起來。「星鐵只是用來把好騙的冒險者引進死路的傳說罷了。別擔心，我們會替你弄來需要的材料。」\n\n獎勵：\n解鎖一個職業盒。\n\n章節連結：\n將章節 140.3 加入一週後的日曆中。"
     },
     {
       "id": "s_62",
@@ -18087,7 +18211,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "69.1",
         "98.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe weight of your enemies is incredible. Not their physical weight, though that too is immense, but the weight they exert on your sanity. They are everything. They are the shadow itself, gathered all around you, lashing out. Tendrils sting the air, narrowly missing your already bruised body. Claws and pincers lift from the ground, deflected with barely an inch to spare. You have no doubt that the Harbinger’s corruption, the pure menace that it contains, is awesome. But then, there is strength in your side as well. A fountain of prismatic light shoots suddenly toward the ceiling and the ring of monsters flinch all at once. Crain has found his position, and his device is active like you’ve never seen it. The varied spokes, the crystals and cylinders of liquid, have taken to the air and are hovering several feet from the tripod, each one shining with a fierce, eerie brightness. The room responds in kind. An immense sigil, a glyph made of pale blue light, appears suddenly above the cavern floor. It flickers as if unwilling\n\nto be summoned, but Crain’s device is only warming up. The floating crystals and cylinders shift, some rising up, some lowering down, and in response, several more rings appear. These, however, are made of a dull sunny glow, like the light that the Shattersong reflect in the early mornings, and these rings vibrate with a heady, beating thrum. The air in your lungs becomes warm. The spot in the back of your head settles. And the seal that holds the Harbinger at bay ignites into a renewed vibrant blue. All at once, new lines appear in the seal’s design where before there were only vague shadows: a chain reaction that spreads all around the cavern, runes illuminating with ferocity. The ancient sorcery that keeps the Harbinger at bay is revivified, poured into by Crain and the Shattersong’s power. The demons, who had been skulking away, now shriek as they try to flee. Some that were standing too near to the Harbinger’s seal are ensnared and their bodies collapse suddenly inward. The sight would be disturbing if it weren’t for the bloom of light that covers their gruesome\n\nbanishment. Within seconds the cavern is still, except for the new and constant thrum. You lower your torch, partly out of fatigue but also out of relief. Crain comes to you, and, for a few moments, you both simply stare, watching the glory of it all. Eventually Crain breaks the silence. “We can do it,” he says, no hint of his normal joking tone. “This really might work. Terra’s plan. We just keep going, no matter what, we keep going.” Crain considers his own words and when he speaks again there is a new sobriety in his voice, a new hardness. “But the next seal will be harder. It’s not in an empty cave. It is near the Savvas source of life.”\n\nRewards:\nGain 1 prosperity. New Scenario: The Savvas Seal 63",
+      "conclusionZh": "結論：\n敵人帶來的壓力簡直令人窒息——不只是牠們龐大的身軀重量，更是牠們對你們理智的壓迫。牠們彷彿無所不在，簡直就是聚攏在四周、不斷抽擊著你們的暗影本身。觸手劃破空氣，險險擦過你們早已傷痕累累的身體；利爪與螯鉗從地面抬起，每次都只差一吋就被擋開。毫無疑問，先驅者（Harbinger）的腐化與牠散發的純粹惡意，確實駭人至極。\n\n但你們這一邊同樣擁有強大的力量。一道稜鏡般的彩色光柱突然射向天花板，圍成一圈的怪物們瞬間同時退縮。克萊恩（Crain）已經就位，他的裝置以前所未有的強度運轉著。各種輻條、水晶與裝著液體的圓筒全升到了半空中，懸浮在三腳架上方數英尺處，每一件都閃耀著強烈而詭異的光芒。整間房間也做出了回應：一個龐大的印記——由淡藍色光芒構成的符文——突然浮現在洞窟地板上方。它微微閃爍，彷彿不太情願被召喚出來；然而 Crain 的裝置才剛熱身完畢而已。\n\n懸浮的水晶與圓筒開始移位，有些上升、有些下降；作為回應，更多光環隨之浮現。但這些光環散發的是溫潤而明亮的陽光色澤，就像碎歌者（Shattersong）清晨折射出的微光一樣，並伴隨著令人微醺而富有節奏的嗡鳴震動。你們肺裡的空氣變得溫暖，後腦勺那股緊繃的不適感也平靜下來。囚禁 Harbinger 的封印瞬間燃起了煥然一新的鮮豔藍光。剎那間，原本只有模糊陰影的封印圖案裡浮現出無數新的線條——一場連鎖反應席捲整個洞窟，所有符文都帶著驚人的威勢亮了起來。在 Crain 與 Shattersong 的力量灌注之下，那道牽制 Harbinger 的古老法術重新煥發了生機。\n\n原本四處徘徊的惡魔如今尖叫著試圖逃跑。有些站得離 Harbinger 封印太近的，直接被困在其中，身軀突然向內塌陷。要不是那片綻放的光芒遮蔽了牠們被放逐時的慘狀，這幅景象肯定令人不忍卒睹。短短幾秒鐘內，洞窟便恢復了寧靜，只剩下那道全新而持續不斷的嗡鳴聲。你們放低火把，一半是因為疲憊，一半是因為如釋重負。Crain 走到你們身邊，有一小會兒，你們只是並肩凝視著這一切的壯麗。\n\n最後，Crain 打破了沉默。「我們辦得到，」他說道，語氣裡完全沒有平時的玩笑味。「這真的可能行得通。泰拉（Terra）的計畫。我們只要繼續走下去，不管發生什麼，繼續走下去就對了。」Crain 琢磨著自己說出口的話；再次開口時，他的嗓音裡多了一種全新的冷靜與堅硬。「但下一個封印會更難。它不在空蕩蕩的洞穴裡——它就在薩瓦斯人（Savvas）的生命源頭附近。」\n\n獎勵：\n獲得 1 點繁榮度（prosperity）。解鎖新劇本：薩瓦斯封印（The Savvas Seal）63。"
     },
     {
       "id": "s_63",
@@ -18108,7 +18234,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "73.2",
         "7.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThese Savvas will never relent. Not while you threaten to cut off the corruptive influence of the Harbinger. This evil force has spent centuries fostering these beings of rock, grooming them into an army. And now you will set them free with one fell swoop. Crain’s device has finished: the rings of white now hum above the Harbinger’s seal and the ancient magic is recharged in full, turning a deep vibrant red. You expect the Savvas to keep coming, to lash out at you with even more fury, but something in them has changed. With the seal now at full strength, the stony warriors move with less vigor. There is confusion in their eyes: confusion and pain. You’ve done something to their power. Then a noise—a shout—so loud it carries over the battlefield like a bell reverberating off the high dome above—\n\nthe Shattersong have spoken. One of them has just shouted a single word, but in a tongue you cannot understand. The few of the Shattersong who helped carve the tunnel, move into the center of the dome. There is no ignoring them. They stand proud, their crystalline bodies pulsing along with the seal’s red thrum, their dark eyes lifted up. Even the most grizzled Savvas stop and watch them. With the source of corruption cut off, the Savvas now listen to their crystalline brethren as they explain the terrible will of the Harbinger and how the Shattersong live apart from its influence. The Savvas civilization is not doomed, but has been set free. There is confusion, of course, but also acceptance. The Shattersong resolve to remain here; to help lead the Savvas in a new direction away from malevolence that sleeps below them.\n\nA moment later, Crain appears at your side, his large contraption folded under his arm. But there is a paleness to his skin and his eyes are wide with worry. “About our discussion from earlier,” Crain says quickly. “I know where the third seal is, where the Harbinger is pouring all its energy.” He shakes his head, seeming to search for another answer, hoping there is a mistake in his calculations. You tell him to say it, and so he does, low and in a hoarse whisper: “Frosthaven.”\n\nRewards:\nGain 2 prosperity. New Scenario: Frosthaven Seal 64 PERMISSION.",
+      "conclusionZh": "結論：\n這些薩瓦斯人（Savvas）絕不會善罷干休，只要你們威脅要切斷先驅者（Harbinger）對他們的腐化影響，他們就不會停手。這股邪惡力量花了數個世紀培育這些岩石生靈，將他們塑造成一支大軍；而現在，你們即將一舉將他們徹底解放。\n\n克萊恩（Crain）的裝置已經完工：白色的光環此刻正在 Harbinger 封印上方嗡鳴著，古老的魔法完全重新充能，化作一片深沉而鮮豔的紅色。你們本以為 Savvas 會繼續撲上來、更加狂怒地攻擊你們，但他們身上卻發生了某種變化。隨著封印恢復全部力量，這些石頭戰士的動作變得遲緩起來，眼裡滿是困惑——困惑與痛苦。你們動搖了他們的力量根基。\n\n就在這時，一道聲音——一聲大喊——響亮得宛如在上方高聳穹頂迴盪的鐘聲，傳遍了整個戰場：碎歌者（Shattersong）開口了。他們之中有一人剛剛喊出了一個單詞，用的是你們聽不懂的語言。那幾名協助開鑿隧道的 Shattersong 走到了穹頂的正中央，讓人根本無法忽視。他們傲然挺立，水晶般的身軀隨著封印的紅色嗡鳴微微脈動，漆黑的雙眼望向上方。就連最歷經滄桑的 Savvas 也停下動作，靜靜凝視著他們。隨著腐化源頭被切斷，Savvas 現在終於能靜下心來聽取這群水晶同胞的說明，明白 Harbinger 可怕的意志，以及 Shattersong 如何能脫離牠的掌控獨立生活。Savvas 文明並沒有註定毀滅，而是獲得了自由。當然，現場仍有許多困惑，但更多的是一種釋然與接受。Shattersong 決定留在這裡，幫助引導 Savvas 走向全新的方向，遠離沉睡在他們腳底下的那股惡意。\n\n片刻之後，Crain 出現在你們身旁，手臂下夾著他摺疊好的大型裝置。然而他的臉色卻十分蒼白，雙眼因憂慮而瞪得老大。「關於我們稍早的討論，」Crain 語速飛快地說道。「我知道第三個封印在哪裡了——就是 Harbinger 正將全部能量傾注過去的那個地方。」他搖了搖頭，似乎想找尋別的答案，祈禱自己的計算出了錯。你們叫他說出來，於是他壓低聲音，用沙啞的低語吐出了兩個字：「霜港鎮（Frosthaven）。」\n\n獎勵：\n獲得 2 點繁榮度（prosperity）。解鎖新劇本：冰港封印（Frosthaven Seal）64。"
     },
     {
       "id": "s_64",
@@ -18129,7 +18257,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "74.1",
         "72.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou aren’t sure when it happens, when the thing—the segment of the Harbinger— stops. You only pause to breathe through the fire in your lungs and realize that the world has gone quiet. The behemoth is still. Its body is a colossal, broken steeple. Sickly black slime oozes down its side. Its shell is cracked, dented, battered, feathered with arrows. It will fall. It will come crashing down directly where you stand but there is no running. The wounded lay scattered and they know it too—you all do. Your body is wasted. You can barely breathe, much less flee, and somehow this feels right. It is done. Frosthaven will stand. You just hope whoever the capital sends next, those unwitting souls, you hope they learn to love this place as you did. The shadow grows. The abyssal body tips and falls and your mind goes back to your first day here. You remember Satha, how she smiled despite the flames. The Algox. The snow. You’ve never said anything before, but you’ve learned to appreciate the snow, especially on those quiet nights when everyone is asleep and the flakes fall big and downy like cotton, how they\n\nsizzle in the guard’s torches like so many People whispering moths. You will miss it. from seek “Begone,” a voice cracks. You open your Satha, eyes and see Crain and Terra. They’re marches kneeling over the Harbinger’s seal, their hands pressed down into the vibrant purple Cooks light, manipulating some remnant of with Crain’s device, re-engaging it. A burst of light pulses from where they’re touching Crain and spreads outward. The black obelisk, your the falling immensity of it, slows, stops. watch It hangs, suspended only feet above you, settlement, held by the light of the seal. the cut The energy grows. It splinters over the survived obelisk, zigzagging arcane bolts, covering wild the slick colossus until the whole of it is survived vibrating with volatile energy. Standing darkness this close, with your face tilted up: it’s like once standing next to an eclipse. The light grows. Everything shakes, cracks, and all at once the limb rips out of this reality entirely. Gone. In its place is dust and a cleaved shell. For a time no one moves. Everything is ruined. Fire gutters in the distance. The outer walls are flattened and heaped with demon bodies. Clouds have gathered overhead, ambivalent to your struggle, and a new snow has begun to fall. Soon it will cover everything in a fresh, cleansing powder.\n\nstir. Guards lift their comrades the dirt, slowly, cautiously, and out the injured. Fires are dowsed. limping but alive, barks orders and past. make for the stores and emerge casks. ambles over, slaps a hand against back, but he says nothing. You both in silence. Here is a town, a tiny carved inch by inch out of wilderness. For half of the year, it is off and wholly unreachable. It has demons and ghouls and every beast that walks the north. It has the wind and the storms and the itself. And now you watch as, again, Frosthaven rises.\n\nRewards:\nGain 3 morale and 3 prosperity. Gain 3 each. Open the scenario flowchart window to the right of The Frosthaven Seal 64 and apply the sticker over the completed scenario.",
+      "conclusionZh": "結論：\n你們不確定那究竟是何時發生的——那個東西、先驅者（Harbinger）的一部分，究竟是什麼時候停下來的。你們只是停下來隔著肺裡的灼痛喘口氣，這才意識到整個世界突然安靜了。那頭巨獸一動也不動。牠的身軀宛如一座巨大而折斷的尖塔，噁心的黑色黏液順著側身流下，外殼布滿裂痕、凹陷與撞痕，還插滿了羽箭。牠就要倒下了。牠會直接朝你們站立的地方砸下來，但你們已經跑不動了。傷患四散在地，他們心裡也清楚——你們所有人都清楚。你們的身體已經徹底透支，連呼吸都無比困難，更別說逃跑了；然而不知怎麼地，這感覺竟然是對的。一切結束了。霜港鎮（Frosthaven）將會屹立不搖。你們只希望首都下次派來的人——那些毫不知情的靈魂——也能像你們一樣學會愛上這個地方。\n\n陰影越來越大。深淵巨獸的身軀開始傾斜、倒塌，你們的思緒瞬間回到了初來乍到的第一天。你們想起了薩莎（Satha），想起她明明身處烈火之中卻依然微笑著。想起了阿爾戈克斯人（Algox）。想起了這裡的雪。以前你們從未說出口，但你們早已學會欣賞這場雪，尤其是在所有人都沉睡的寂靜夜晚，碩大而鬆軟的雪花像棉絮般飄落，落在守衛火把上發出嘶嘶聲，宛如無數低語的飛蛾。你們會想念這一切的。\n\n「滾開！」一道嗓音炸裂響起。你們睜開眼睛，看見克萊恩（Crain）與泰拉（Terra）正跪在 Harbinger 的封印旁，雙手按進鮮豔的紫光之中，操作著 Crain 裝置的殘留部件，試圖重新啟動它。一道光芒從他們雙手觸碰之處爆發出來，向外迅速擴散。那座黑色方尖碑——那頭正向下砸落的龐然大物——放慢了速度，隨即徹底停住。牠就這樣懸在距離你們只有幾英尺的半空中，被封印的光芒牢牢托住。能量越來越強，裂解成鋸齒狀的奧術閃電爬滿整座方尖碑，覆蓋著這頭濕滑的巨獸，直到牠整副身軀都在狂暴的能量中劇烈震顫。離得這麼近抬頭仰望，簡直像是站在日蝕旁邊一樣。光芒越發耀眼，一切隨即震動、龜裂——就在一瞬間，這條肢體被徹底撕離了這個現實世界。消失無蹤，原地只剩下一堆塵埃與碎裂的甲殼。\n\n好一陣子，沒有任何人動彈。周圍的一切已成廢墟，遠處餘火明滅，外牆已被夷平，堆滿了惡魔的屍體。頭頂聚集起厚厚的烏雲，對你們這場苦戰漠不關心，一場新雪也開始飄落；很快地，它就會用潔淨的雪粉將這一切徹底覆蓋。\n\n人們開始動了起來。守衛們緩緩而小心翼翼地從泥土裡扶起同伴，將傷患抬了出來。火勢被逐一撲滅。Satha 雖然一瘸一拐但還活著，一邊大聲下令一邊經過你們身旁。廚師們奔向儲藏室，抱出了一桶桶酒水。Crain 晃悠著走過來，重重拍了拍你們的背，卻什麼也沒有說。你們只是並肩沉默地望著這座小城鎮——一個從荒野裡一寸寸硬生生鑿出來的聚落。一年之中有一半時間，這裡與世隔絕、完全無法抵達。這裡有惡魔、食屍鬼，以及所有徘徊於北方的野獸；這裡有狂風、暴雪，還有黑暗本身。而此刻，你們親眼看著 Frosthaven 再次屹立起來。\n\n獎勵：\n獲得 3 點士氣（morale）與 3 點繁榮度（prosperity）。每人獲得 3 點。打開劇本流程圖上「冰港封印（The Frosthaven Seal）」64 右側的視窗，並將貼紙貼在已完成的劇本上。"
     },
     {
       "id": "s_65",
@@ -18150,7 +18280,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "168.3",
         "142.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nwraith disperses into the air, and the creatures lingering in the area take leaving you in peace. Without a Voice-of-Eight materializes in front the elemental array, and they position around the device, chanting of an ancient tongue. The sound their eight separate voices is eerie and and it makes you wonder how of their individualism they each up to sustain their existence. few minutes into the chant, the ice upon array starts melting, and one of the steps forward, dissolving into a",
+      "conclusionZh": "結論：\n怨靈消散在空氣之中，周圍徘徊的生物也紛紛離去，總算還給你們一片安寧。八聲者（Voice-of-Eight）隨即在元素陣列前現身，圍繞著裝置就位，開始用某種古老的語言低聲詠唱。那八道各自獨立的嗓音聽起來既詭異又奇特，不禁讓人好奇他們究竟放棄了多少自我，才能維持如此的存在形態。詠唱進行了幾分鐘後，陣列上的冰層開始融化，其中一員隨即向前跨出一步，融化消散在……\n\n（QC 備註：原文左側邊緣缺字，且末句截斷於「dissolving into a」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_66",
@@ -18176,7 +18308,9 @@ window.FH_GAMEDATA = {
         "68.2",
         "127.2",
         "162.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nOn You set the last of the elemental cores inside peering its housing and a ringing sound—like from she a glass bell—resounds through the dome. to The array comes to life, humming with that interlaced elemental energies. Rattusca, where You look to Voice-of-Eight, and find them hangs drained, barely visible on this plane. body Opening the portals took its toll, and it time; takes them some time to recover before through. inspecting the newly restored array. gold “The elemental cores are worn and “Help misshapen, but they hold potential,” she Voice-of-Eight says, their collective voice getting a weak echo in your mind. “We can still you feel their essence and its potential power. me Reshaping them will take time, and then we will require your aid once again. Every You step of this journey drains our strength looks",
+      "conclusionZh": "結論：\n你們將最後一顆元素核心裝入底座，一道宛如玻璃鐘鳴般的清脆響聲隨即迴盪在整座穹頂之中。陣列甦醒了過來，伴隨著交織的元素能量發出低沉的嗡鳴。\n\n你們轉頭看向八聲者（Voice-of-Eight），發現他們顯得筋疲力盡，在這個位面上的身影幾乎淡得快要看不見。開啟傳送門讓他們元氣大傷，花了好一陣子才總算恢復過來，並開始檢視這座剛修復好的陣列。\n\n「這些元素核心已經磨損變形，但依然蘊藏著潛力，」Voice-of-Eight 說道，他們的集體嗓音在你們腦海中化作微弱的迴響。「我們仍能感受到它們的本質與潛在力量。重塑它們需要一些時間，到時候我們還需要各位再次伸出援手。這趟旅程的每一步，都在消耗我們的力量……」\n\n（QC 備註：原文右側邊緣混入零星不連貫的 OCR 碎詞，疑為版面交錯擷取，已依主線文意清理；且原文無「Rewards:」段落。）"
     },
     {
       "id": "s_67",
@@ -18196,7 +18330,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "154.3",
       "linkedSections": [
         "154.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe humming sound of the elemental resonance between the cores and the array finally settles on a soothing frequency. Voice-of-Eight materializes before you, strengthened and anchored by the ancient device. They face the demonic portals and begin to sing at the same frequency, using words of a language long forgotten. One by one, the demons blink out of your world along with the rifts they created. Momentary relief, however, is suddenly enveloped by an overwhelming sense of dread. The humming sound splits into multiple layers, each new one overpowering the others, building up a feedback. The Aesther chant fades away\n\nas they look at you, all with a unified The expression of shock. Something must have All gone very wrong. hear the A sharp crack rings out through the dome an and your eyes dart to the array, a small ceiling, fissure forming at the top of its crystalline Its form. A new rift suddenly rips open in in front of you and you hear once again the its howling winds of chaos. intruders! those\n\nRewards:\nGain 1 morale and 1 prosperity. New Scenario: The Face of Torment 68",
+      "conclusionZh": "結論：\n核心與陣列之間的元素共鳴嗡鳴聲，最終穩定在一個令人舒緩的頻率上。八聲者（Voice-of-Eight）在你們眼前具現化，借由這座古老裝置獲得了強化與穩固。他們面向惡魔傳送門，開始用一種早已失傳的古老語言，以相同的頻率放聲歌唱。一隻又一隻的惡魔，連同他們撕開的裂隙，接連從你們的世界中眨眼消失。\n\n然而，這份短暫的寬慰很快就被一股鋪天蓋地的恐懼吞噬。嗡鳴聲驟然分裂成好幾層，每一層都蓋過前一層，不斷堆疊出刺耳的回饋音。以太人（Aesther）的吟唱隨即止息，他們轉頭望向你們，臉上露出如出一轍的震驚神情。一定是哪裡出了天大的差錯。\n\n一聲尖銳的裂響穿透整座穹頂，你們的視線立刻射向陣列——水晶結構的頂端正浮現出一道細小的裂縫。一道新的裂隙猛然在你們眼前撕開，混亂的狂風呼嘯聲再次傳入耳中。「有入侵者！」\n\n獎勵：\n獲得 1 點士氣（morale）與 1 點繁榮度（prosperity）。解鎖新劇本：折磨之面（The Face of Torment）68。"
     },
     {
       "id": "s_68",
@@ -18216,7 +18352,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "106.4",
       "linkedSections": [
         "106.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe demon explodes in a shower of gloopy purple liquid. Immediately, Voice-ofEight resumes their chant, and the rift closes. The crack in the array recedes and disappears, and the Aesthers collapse with a similar level of exhaustion you are feeling. It is finished. An eerie silence hangs over you as you rest, interrupted only by the reassuring rustling of wind through the surrounding forest. Voice-of-Eight rises before you do and sets about repairing the damage of the chaos.\n\nYou stand to help, but they direct you to guidance continue gathering your strength. “Rest prove now, revered allies... friends. We will stable be forever thankful of your courage and new kindness in helping us restore this place their that once was a symbol of research and learning. It shall once again become a beacon of hope and safety for our kind in this plane. As promised, we will provide knowledge and guidance to whomever seeks it, but especially to you.” You stay a while and learn from them, while they build various structures among the ruins. In particular, Nera provides some\n\non enhancement that may one day useful. Voice-of-Eight also opens a portal between Frosthaven and their home, so they can more easily share knowledge with all its residents.\n\nRewards:\n“Aesther Outpost” quest complete.\n\nSection Links:\nAdd 133.1 to the calendar in two weeks. PERMISSION.",
+      "conclusionZh": "結論：\n那隻惡魔炸裂成一陣黏稠的紫色液體雨。八聲者（Voice-of-Eight）立刻恢復吟唱，裂隙隨之閉合。陣列上的裂痕逐漸退去、消失無蹤，以太人們（Aesthers）也帶著與你們如出一轍的疲憊感癱倒在地。\n\n一切結束了。休息時，四周籠罩著一股詭異的寂靜，只有周圍森林傳來令人安心的風聲沙沙作響。Voice-of-Eight 比你們先站了起來，開始修補這場混亂造成的破壞。\n\n你們起身想幫忙，但他們示意你們繼續養精蓄銳。「現在好好休息吧，受人敬重的盟友……也是我們的朋友。你們展現出的勇氣與善意，協助我們修復了這個曾經象徵研究與學問的聖地，我們將永遠銘記在心。它將再次成為我們族人在這個位面上的希望與安全燈塔。一如先前的承諾，我們會為所有尋求者提供知識與指引，尤其是你們。」\n\n你們在這裡多留了一陣子，趁著他們在廢墟間建造各種設施時向他們請益。特別是涅拉（Nera），她在強化技藝上提供了一些指引，將來或許能派上用場。Voice-of-Eight 還在霜港鎮（Frosthaven）與他們的家園之間開啟了一道傳送門，讓所有居民都能更方便地交流知識。\n\n獎勵：\n完成「以太人前哨站（Aesther Outpost）」任務。\n\n章節連結：\n將 133.1 加入兩週後的日曆中。"
     },
     {
       "id": "s_69",
@@ -18238,7 +18376,9 @@ window.FH_GAMEDATA = {
         "27.3",
         "143.3",
         "122.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nCarrying a case laden with soil samples from all about the forest, you trek back to Liseritus’ humble abode and sit to enjoy one more cup of tea as it sets about examining the samples. Using an array of magnifying glasses, Liseritus peers down at the soil, picking at it with tweezers, muttering, and scribbling notes. Not even breaking from its work, Liseritus breaks the silence. “This is going to take longer than I thought. I will send for you when I have an answer.”\n\nRewards:\nGain 1 , 1 , and 1 .\n\nSection Links:\nAdd 15.4 to the calendar in three weeks. PERMISSION.",
+      "conclusionZh": "結論：\n你們提著裝滿來自森林各處土壤樣本的箱子，跋涉回到利塞里圖斯（Liseritus）簡陋的住處，坐下來一邊再享用一杯茶，一邊看著牠著手檢驗這些樣本。Liseritus 拿出各種放大鏡，湊近仔細端詳泥土，用鑷子挑揀著，嘴裡喃喃自語，同時飛快地寫下筆記。牠頭也沒抬地打破了沉默：「這會比我想的還要花點時間。等我有答案了，我會派人通知你們。」\n\n獎勵：\n獲得 1 點、1 點與 1 點。\n\n章節連結：\n將 15.4 加入三週後的日曆中。"
     },
     {
       "id": "s_70",
@@ -18259,7 +18399,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "35.2",
         "46.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nAll around you, the zealots lie dead, their blood soaking the ground of the glade, returning to the cycle of life. Peace and quiet returns. Birds chirrup and sing, and deer emerge from the forest to feed from the lush grass. Within this calm, you are able to sit in the splendor of the True Oak, soaking in the sun and cool air, taking the time to contemplate and rest.\n\nBut then your thoughts turn to who else will come in time to destroy the True Oak. You set off back to Frosthaven and Liseritus, where you are met with a warm embrace. “The Oak? Is it safe?” You nod, and the botanist lets out a long sigh. “I am glad it stands, and proud to say we have found it. But that will not be the last of the Radiant Order if we spread the word of its existence. And I don’t particularly want to get roughed\n\nup again. I think the True Oak must remain a myth while these zealots remain.” You nod again in agreement. “Then it is settled. How about some tea?”\n\nRewards:\n“The True Oak” quest complete. Gain 1 prosperity.",
+      "conclusionZh": "結論：\n你們四周躺滿了倒下的狂熱分子，鮮血滲進林間空地的泥土，回歸生命的循環。和平與寧靜重新降臨。鳥兒開始啁啾歌唱，鹿群也從森林裡走出來，啃食著茂盛的青草。在這片祥和之中，你們得以坐在真正之橡（True Oak）壯麗的樹蔭下，沐浴著陽光與涼爽的空氣，趁機沉思與歇息。\n\n但你們的思緒很快又轉向了下一個問題：日後還會有誰前來摧毀 True Oak？你們動身返回霜港鎮（Frosthaven）去見利塞里圖斯（Liseritus），立刻受到一個熱情的擁抱。「那棵橡樹呢？它安全嗎？」你們點了點頭，這位植物學家隨即吐出一口長氣。「真高興它安然無恙，也很驕傲我們終於找到了它。但要是我們把它的存在宣揚出去，輻光教團（Radiant Order）絕對不會善罷干休。而我可不想再被他們粗暴對待一次。我想，只要這些狂熱分子還在，True Oak 就必須繼續當個神話。」你們再次點頭表示同意。「那就這麼決定了。要不要來杯茶？」\n\n獎勵：\n完成「真正之橡（The True Oak）」任務。獲得 1 點繁榮度（prosperity）。"
     },
     {
       "id": "s_71",
@@ -18280,7 +18422,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "121.3",
         "129.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou get the spectacled stranger to safety, but he seems more agitated than grateful. “They have taken it! All this precaution and planning for nothing. The sea vomits up a couple fish to take it like a lowly bunch of sand pirates. Doesn’t this frozen ice chunk of a town have a guard?” He straightens his finely woven tunic and attempts to calm himself. “I’m... I’m sorry. Yes, yes, thank you for your help, I would have surely met my end if it were not for you. My name is Lihrey, an artificer of the Storm Society, and I am appreciative of your assistance.” Lihrey extends his hand in greeting and you take it, noticing the Valrath is adorned with various contraptions, and his pockets are overflowing with strange instruments and trinkets. “In all fairness, I believe I may have attracted this aquatic aggression. You see, my research led me\n\nto this area and to a piece of an artifact that I believe holds the power of an ancient sea... umm, creature. Well, the Abaeli would call it a god, the Leviathan, but I prefer to use more scientific terms. It was a gargantuan creature at the apex of the ocean ecosystem.” Lihrey adjusts his glasses. “Anyway, the limited history I have been able to uncover hints that the pieces of one of its scales—three in total—have been separated and hidden away in this area. I found one of the pieces out on an island in the Biting Sea, but I, well, I may have stirred something up in the Abaeli when I did. They are now very keen on recovering the power of their Leviathan, and are very angry that someone else would be messing with it. Add to that the fact the Lurkers are keen on not letting the Abaeli get a hold of the power, and well, this is the end result.” He gestures around at the trashed office.\n\n“Now that the Abaeli have one piece, I fear they may now go after the others, and let me tell you: you don’t want them to get a hold of the Leviathan’s power either. This whole outpost would be...” Lihrey pantomimes a huge snake emerging from the ocean and crashing down on Frosthaven, complete with sound effects. “I’m close to the location of the second piece, but it will take some time to pinpoint it and organize an expedition.”\n\nRewards:\nDamage any one even building between 71 and 89. Gain 10 each.\n\nSection Links:\nAdd 149.5 to the calendar in five weeks. PERMISSION.",
+      "conclusionZh": "結論：\n你們將這位戴眼鏡的陌生人帶到安全處，但他看起來與其說感激，不如說更加焦躁。「他們把東西搶走了！所有的防備與計畫全都白費了。大海吐出幾條魚來，像群下賤的沙盜一樣把東西劫走。這座冰塊凍成的破鎮子難道沒有守衛嗎？」他拉平自己織工精細的長袍，試著讓自己冷靜下來。「我……我很抱歉。是的，謝謝你們的幫忙，要不是你們，我今天肯定難逃一死。我叫利瑞（Lihrey），風暴學會（Storm Society）的巧匠，非常感謝各位相助。」\n\nLihrey 伸出手致意，你們握了上去，同時注意到這名瓦爾拉斯人（Valrath）身上配戴著各式各樣的精巧裝置，口袋裡更塞滿了奇特的儀器與小玩意。「平心而論，我想這場來自水裡的襲擊，大概是我自己招來的。你們看，我的研究把我帶到了這片區域，也找到了某件神器的碎片——我認為它蘊藏著一隻古老海洋……嗯，生物的力量。好吧，阿貝利人（Abaeli）會稱牠為神明，也就是利維坦（Leviathan），但我比較喜歡用更科學的說法。牠是位於海洋生態系頂端的龐然大物。」\n\nLihrey 扶了扶眼鏡。「總之，我目前能查到的有限歷史線索顯示，牠身上其中一片鱗片的碎片——總共三片——被拆開藏在了這一帶。我在寒噬海（Biting Sea）的一座小島上找到了一片，但嗯，我那麼做似乎惹毛了 Abaeli。他們現在非常熱切想奪回 Leviathan 的力量，而且對別人插手這件事火冒三丈。再加上潛伏者（Lurkers）也不想讓 Abaeli 拿到這股力量，嗯，結果就是你們看到的這副德行了。」他揮手比了比這間被砸爛的辦公室。\n\n「既然 Abaeli 已經拿到一片，我擔心他們接下來會去搶剩下的碎片；而且我告訴你們，你們絕對也不會想讓他們掌握 Leviathan 的力量。這整個前哨站到時候就會……」Lihrey 誇張地比劃著一條巨蛇破海而出、朝霜港鎮（Frosthaven）狠狠砸下的動作，甚至還自帶音效。「我已經快找到第二片的位置了，但還需要一點時間精準定位並籌組探險隊。」\n\n獎勵：\n損毀 71 至 89 之間任一座偶數編號建築。每人獲得 10 點。\n\n章節連結：\n將 149.5 加入五週後的日曆中。"
     },
     {
       "id": "s_72",
@@ -18301,7 +18445,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "79.1",
         "141.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe giant sentinel’s runes go dark as its lifeless mass collapses to the floor. Getting the ice block outside turns out to be much easier now that everything is not trying to “eradicate” you. You load the bulky block onto the Cinnabar and Lihrey takes some time to inspect the ice-encased piece of the Leviathan scale. He uses his instruments to take some readings, then frowns and gives a little cough.\n\n“This ice is magically imbued. I unfortunately cannot melt this here, I need to get this back to the workshop in Frosthaven.” Melted ice here or melted ice back home makes no difference to you. You’re just happy to finally rest after that endeavor.\n\nRewards:\nGain 1 each. New Scenario: Flotsam 73",
+      "conclusionZh": "結論：\n隨著巨大的哨兵毫無生氣地轟然倒地，牠身上的符文也隨之黯淡下來。既然周圍不再有一堆東西想「抹除」你們，要把那塊巨冰搬到外頭就輕鬆多了。你們將笨重的冰塊裝上朱砂號（Cinnabar），利瑞（Lihrey）則花了一點時間檢查被封在冰裡的利維坦（Leviathan）鱗片碎片。他用儀器測了幾組數據，隨即皺起眉頭，輕咳了一聲。\n\n「這塊冰蘊含著魔法。可惜我沒辦法在這裡把它融化，得帶回霜港鎮（Frosthaven）的工作坊才行。」不管是在這裡融冰還是回家再融，對你們來說都沒差別——經歷了這場折騰，你們現在只高興總算能好好歇息了。\n\n獎勵：\n每人獲得 1 點。解鎖新劇本：漂浮殘骸（Flotsam）73。"
     },
     {
       "id": "s_73",
@@ -18318,10 +18464,13 @@ window.FH_GAMEDATA = {
       "storyZh": "Biting\n【劇本勝利目標 (Scenario Goals)】\nUnknown at this time.\n【劇本開場效果 (Scenario Effects)】\nEach character suffers 2 and gains .\n【劇本背景介紹 (Introduction)】\nYou are playing cards with the deckhands\nof the Cinnabar, losing what little coin you\nhave left, when a strange mist surrounds\nthe ship, and the once tranquil waters turn\nviolent. Enormous waves propel the ship\ninto the jagged rocks of a shoal, brutally\nripping the Cinnabar to pieces.\nYou and the crew are cast overboard\nto fend for your lives among the rocks\nand debris. You gasp for air as you’re\nsubmerged deep into the icy water, your\nmuscles spasming against the freezing\npain. You surface moments later, hungrily\ngulping in fresh air. Luckily, the strange\nstorm subsided almost as quickly as it\ncame, and in the new calm, you look\naround at the carnage. The crew is\nnowhere to be found, and the only thing\nleft intact is the Cinnabar’s jolly boat,\nrun aground on a small patch of rocks on\nthe far side of the field of flotsam. The\ndebris should provide a respite from the\nicy waters and ease the swim towards\nthe jolly boat. Unfortunately, quite a\nlarge number of Abaeli and their marine\nminions have shown up on the scene as\nwell. You’d rather have the warmth of a\nfire than the heat of battle, but it’ll have\nto suffice until you reach the boat and can\nget dry.\n2023 CEPHALOFAIR GAMES,\n\nSea Design and writing: Robb Rouse and\n【特殊規則 (Special Rules)】\nAll hexes in the scenario without\noverlay tiles are treated as water\n(difficult terrain). They are still treated\nas empty when unoccupied and free of\noverlay tiles.\nAny character occupying a supply\nshelf, bookshelf, or barrel when\nentering any unoccupied water hex,\nmay move the tile they occupy with\nthem. If they do so, the movement\ncosts only 1 movement point.\nWhenever any 2-hex tile is moved in\nthis way, the tile’s other hex enters the\none the character exited, along with\nany figures, tokens, and non-corridor\noverlay tiles in the same hex.\nScenario Key\nCave Door Fish King\nAbael Herder Snow Door\nAbael Scout Barrel\nLightning Eel Bookshelf\nLarge Cave Piranha Pig\nCorridor\nLoot\nx9\nx5\nx3\nx2\nx1\nLLC. ALL RIGHTS RESERVED. USED WITH\n\nChristian Wakeman\n【章節連結 (Section Links)】\nWhen any door 1 is opened, read\n28.3.\nMap Layout\n13-D 16-B 02-B 13-B\nLarge Snow\n4 Corridor 3\n3 Supply Shelf 2\n2 Trap 6\nStalagmites 3 6\n2 Treasure 1\n1\n1\n1\n1\n1\nPERMISSION.\n91",
       "introEn": "You are playing cards with the deckhands\nof the Cinnabar, losing what little coin you\nhave left, when a strange mist surrounds\nthe ship, and the once tranquil waters turn\nviolent. Enormous waves propel the ship\ninto the jagged rocks of a shoal, brutally\nripping the Cinnabar to pieces.\nYou and the crew are cast overboard\nto fend for your lives among the rocks\nand debris. You gasp for air as you’re\nsubmerged deep into the icy water, your\nmuscles spasming against the freezing\npain. You surface moments later, hungrily\ngulping in fresh air. Luckily, the strange\nstorm subsided almost as quickly as it\ncame, and in the new calm, you look\naround at the carnage. The crew is\nnowhere to be found, and the only thing\nleft intact is the Cinnabar’s jolly boat,\nrun aground on a small patch of rocks on\nthe far side of the field of flotsam. The\ndebris should provide a respite from the\nicy waters and ease the swim towards\nthe jolly boat. Unfortunately, quite a\nlarge number of Abaeli and their marine\nminions have shown up on the scene as\nwell. You’d rather have the warmth of a\nfire than the heat of battle, but it’ll have\nto suffice until you reach the boat and can\nget dry.\n2023 CEPHALOFAIR GAMES,\n\nSea Design and writing: Robb Rouse and",
       "introZh": "You are playing cards with the deckhands\nof the Cinnabar, losing what little coin you\nhave left, when a strange mist surrounds\nthe ship, and the once tranquil waters turn\nviolent. Enormous waves propel the ship\ninto the jagged rocks of a shoal, brutally\nripping the Cinnabar to pieces.\nYou and the crew are cast overboard\nto fend for your lives among the rocks\nand debris. You gasp for air as you’re\nsubmerged deep into the icy water, your\nmuscles spasming against the freezing\npain. You surface moments later, hungrily\ngulping in fresh air. Luckily, the strange\nstorm subsided almost as quickly as it\ncame, and in the new calm, you look\naround at the carnage. The crew is\nnowhere to be found, and the only thing\nleft intact is the Cinnabar’s jolly boat,\nrun aground on a small patch of rocks on\nthe far side of the field of flotsam. The\ndebris should provide a respite from the\nicy waters and ease the swim towards\nthe jolly boat. Unfortunately, quite a\nlarge number of Abaeli and their marine\nminions have shown up on the scene as\nwell. You’d rather have the warmth of a\nfire than the heat of battle, but it’ll have\nto suffice until you reach the boat and can\nget dry.\n2023 CEPHALOFAIR GAMES,\n\nSea Design and writing: Robb Rouse and",
-      "conclusionSection": "",
+      "conclusionSection": "90.1",
       "linkedSections": [
+        "90.1",
         "28.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\n“Excellent!” The Fish King gurgles with pleasure. “Together we shall secure this final piece of the scale and once again bring balance to the oceans. Get the location from your unconscious friend there and then deliver it to me. I will be watching.”\n\nThe Fish King submerges out of sight, and you return to Lihrey, rowing the boat as quickly as you can back to Frosthaven. Luckily, you get him to a healer in time, but he’s in quite terrible shape. He’ll need to spend some time convalescing before he can help in retrieving the final piece of the scale.",
+      "conclusionZh": "結論：\n「太好了！」魚王（Fish King）滿意地咕嚕作響。「我們將聯手拿下這最後一塊鱗片，讓海洋再次恢復平衡。從你那位昏迷的朋友身上套出位置，然後交給我。我會看著你們的。」\n\nFish King 沉入水中消失不見，你們回到利瑞（Lihrey）身邊，拚命划船盡快趕回霜港鎮（Frosthaven）。幸好你們及時將他送到了治療師手裡，但他的狀況相當糟糕；在能協助取回最後一片鱗片之前，他還需要好一段時間的靜養。"
     },
     {
       "id": "s_74",
@@ -18343,7 +18492,9 @@ window.FH_GAMEDATA = {
         "163.4",
         "176.1",
         "55.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nAs the priest falls, so too does the constant shrill of the wind that has accompanied you since entering the peaks. You stow the last piece of the scale away in your pack and return to Frosthaven to resupply. You show the fragment to Lihrey and make clear your intent to give it to the Fish King. “No single being should have the power,” Lihrey shakes his head. “But I am in no position to stop you. Also, I understand that you must explore every avenue you can for peace, I just hope it is worth the risk.\n\n“If only I had more time to research...” The Valrath slumps in his bed, seemingly exerting too much energy in his still weakened state. Before he falls back into a herb-induced sleep, he mutters, “I wish I could have been there to see it... Please take good notes...”\n\nRewards:\nGain one random item blueprint. New Scenario: Apotheosis 76",
+      "conclusionZh": "結論：\n隨著祭司倒下，自從進入山峰以來便一直伴隨著你們的那陣刺耳風聲也隨之平息。你們將最後一片鱗片收進背包，返回霜港鎮（Frosthaven）補充物資。你們將碎片拿給利瑞（Lihrey）看，並表明打算將它交給魚王（Fish King）。\n\n「不該有任何單一存在獨佔這股力量，」Lihrey 搖了搖頭。「但我無權阻止你們。況且我也理解，為了追求和平，你們必須嘗試每一條可能的路，我只希望冒這個險是值得的。」\n\n「要是能有更多時間研究就好了……」這名瓦爾拉斯人（Valrath）無力地靠回床上，顯然在身體依然虛弱的狀態下耗費了太多精力。在重新陷入草藥催生的沉睡前，他嘟囔了一句：「真希望能親眼去看看啊……記得幫我多做點筆記……」\n\n獎勵：\n獲得一張隨機物品藍圖（random item blueprint）。解鎖新劇本：登神（Apotheosis）76。"
     },
     {
       "id": "s_75",
@@ -18366,7 +18517,9 @@ window.FH_GAMEDATA = {
         "99.2",
         "163.2",
         "177.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith all other threats eliminated, only the Fish King, on the other side of the darkness, is left. The entire castle rumbles, as if something massive beneath your feet stirs. There is no time left. You step forward with resolve.\n\nRewards:\nGain 10 gold each. New Scenario: Fish King’s Ascension 77 PERMISSION.",
+      "conclusionZh": "結論：\n其他威脅都已清除完畢，現在只剩下黑暗彼端的魚王（Fish King）了。整座城堡劇烈震動起來，彷彿你們腳底下的某個龐然大物正在甦醒。已經沒有時間了。你們下定決心，大步向前邁進。\n\n獎勵：\n每人獲得 10 枚金幣（gold）。解鎖新劇本：魚王登基（Fish King’s Ascension）77。"
     },
     {
       "id": "s_76",
@@ -18387,7 +18540,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "56.2",
         "105.4"
-      ]
+      ],
+      "conclusionEn": "With a booming laugh, the Fish King opens “Speechless, his eyes and sees the violent pandemonium presence around him for the first time. gritted “Begone!” He howls, and chaotic energy The shoots from his fingers, striking down didn’t friend and foe without regard. Larger and that more menacing than ever, the Fish King creature addresses you. “SCALELESS! Look at me maybe in all my splendor! Can you see it? Truly I madness. will become the most glorious god the seas have ever seen!” The metamorphosis resumes, and the Fish King grimaces as his muscles spasm and twist with dark energy. Clearly he has not reached his final form—has not quite reached this supposed godhood.\n\nI see... Expected in the of a deity,” he says through teeth. thought occurs to you that maybe you follow the best course of action— giving such power to an unstable was not the safest bet. You think it might not be too late to stop this If you wanted to.\n\nSection Links:\nIf you accept the Fish King’s ascension, read 96.3. Otherwise, read 43.2.",
+      "conclusionZh": "結論：\n伴隨著一陣震耳欲聾的大笑，魚王（Fish King）睜開了雙眼，第一次看清了周圍這場狂暴的混亂。「滾開！」他咆哮著，混沌能量從指尖迸射而出，不分敵我地四處劈落。比以往任何時候都更龐大、更具威脅性的 Fish King 轉向你們開口道：「無鱗者！好好看看我這副無上的榮耀吧！看見了嗎？我將成為大海有史以來最輝煌的神祇！」蛻變仍在繼續，Fish King 的肌肉在黑暗能量中劇烈痙攣扭曲，疼得五官扭曲。顯然，他還沒抵達最終形態——尚未真正踏入他口中那所謂的神格。\n\n「我懂了……在神明面前說不出話來，也是理所當然的，」他咬牙切齒地說道。你們腦海中閃過一個念頭：或許這並不是最明智的選擇——把如此龐大的力量交給一個精神不穩定的怪物，絕不是最保險的賭注。你們心想，如果願意的話，現在或許還來得及阻止這一切。\n\n章節連結：\n若你們接受魚王（Fish King）的登神，請閱讀 96.3；否則，請閱讀 43.2。"
     },
     {
       "id": "s_77",
@@ -18410,7 +18565,9 @@ window.FH_GAMEDATA = {
         "131.2",
         "102.2",
         "165.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith a pained gurgle, the Fish King finally stops thrashing. The tendrils of chaos circling him recede and reality returns to the room. His limp body, now returned to its original size, flops to the ground. “Scale... less...” You stand over the Fish King and see only hatred in his eyes. “What have you...grrggllllgggll...” At this point, his own mistreated piranha pigs descend upon him, chewing and gnawing in a frenzy. You grab whatever valuables are within reach—including the Leviathan scale and the spear—the Fish King clearly\n\ndoesn’t need them anymore—and make a quick exit back to the ship. You hope the Abaeli left behind will be able to thrive without their megalomaniacal ruler and leave Frosthaven alone in the process. Lihrey looks ecstatic when you deliver the scale to him and explain what happened. “Truly fascinating!” He marvels. You look him dead in the eye and warn him that no one should try to control the scale’s powers. “Absolutely, I agree,” Lihrey nods. He carefully deconstructs the scale into its\n\nthree parts, and then releases a breath that he seems surprised he was holding. “You can rest assured that we will only study it for historical importance. And the Storm Society will keep it safe. I will journey to our headquarters to deliver it immediately. Thank you for all your help.”\n\nRewards:\n“Threat from the Deep” quest complete. Gain “Wave Blade” 201. Add event B-19 to the boat deck. PERMISSION.",
+      "conclusionZh": "結論：\n發出一陣痛苦的咕嚕聲後，魚王（Fish King）終於停止了掙扎。盤繞在他四周的混沌觸手紛紛退散，現實重新回到了這間密室。他軟塌塌的身軀縮回原本的大小，啪地摔落在地。「無……鱗者……」你們俯視著 Fish King，在他眼裡只看見滿滿的仇恨。「你們竟敢……咕嚕嚕……」就在此時，他平時虐待的那些食人魚豬（piranha pigs）一擁而上，瘋狂地撕咬啃食起來。\n\n你們順手抓起手邊所有值錢的東西——包括利維坦（Leviathan）鱗片與那把長矛，顯然 Fish King 再也用不上它們了——然後飛快撤回船上。你們只希望留下來的阿貝利人（Abaeli）在沒有了這位自大狂統治者之後，能夠好好繁衍下去，同時別再來騷擾霜港鎮（Frosthaven）。\n\n當你們把鱗片交給利瑞（Lihrey）並解釋事情的經過時，他看起來簡直欣喜若狂。「真是太迷人了！」他驚嘆道。你們直視著他的雙眼，嚴厲警告他絕不能有任何人試圖掌控這片鱗片的力量。「絕對如此，我完全同意，」Lihrey 點了點頭。他小心翼翼地將鱗片拆解回原本的三個部分，隨即長長吐出一口氣，彷彿自己剛才竟沒發現一直憋著氣似的。「你們大可放心，我們只會出於歷史價值對它進行研究。風暴學會（Storm Society）會妥善保管它的。我會立刻動身前往總部將它送回。謝謝你們一路上的幫忙。」\n\n獎勵：\n完成「深海威脅（Threat from the Deep）」任務。獲得「海浪之刃（Wave Blade）」201。將事件 B-19 加入船隻事件牌堆。"
     },
     {
       "id": "s_78",
@@ -18427,11 +18584,14 @@ window.FH_GAMEDATA = {
       "storyZh": "【劇本勝利目標 (Scenario Goals)】\nUnknown at this time.\n【劇本背景介紹 (Introduction)】\nYou wait for the wet directions to dry\nout so they’re legible. When they are\nfinally intelligible, you are not surprised\nto discover they lead you to the northern\nseaside. It’s not too distant a trek, but you\nmust make a harrowing descent once you\narrive. Rappelling down the basalt cliffs,\nyou land before your destination: a stone\nedifice carved out of the rock, its jagged\nentrance tide-bitten and spangled with salt\nand seagull excrement.\nYou wind between maze-like, pockmarked\nlimestone columns. It makes you feel\nabsurd, all this sideways scuttling. The\ntide is currently low, and you wonder if\nthat should concern you. Suddenly, the\ncolumns end, and beyond them lies a\nyawning cavernous space. With a torch,\nyou examine your surroundings. An\nancient, once glorious, stone hall.\nAnd, sure enough, some crabby\ncompanions. Red-eyed and ten-limbed,\nthe Lurkers rear up and emit a sound like\nhiss, if shells could hiss. They’re furious.\nApparently, they’re staking out this damp\ndomain for themselves. You’d let them\nhave it, as it smells like fish guts in here,\nbut now you’re intrigued about what they\nmight be after.\nBeyond the Lurkers, you see two\ndriftwood doors. The instructions from the\ntrench-coated “man” clearly exhort you to\ntake the door on the right.\n“DO NOT,” it says, “UNDER ANY\nCIRCUMSTANCES, GO LEFT.”\n2023 CEPHALOFAIR GAMES,\n\nDesign: Julie Ahern; Writing: Shannon Campbell\n【章節連結 (Section Links)】\n當開啟第 1 號門時，閱讀章節 19.1.\n當開啟第 2 號門時，閱讀章節 59.2.\nMap Layout\n04-A 02-J\n13-D 13-B\n02-C 10-B\n1\na\n2\nLLC. ALL RIGHTS RESERVED. USED WITH\n\nScenario Key Loot\nx6\nAbael Herder\nx3\nx3\nAbael Scout\nx4\nx2\nLightning Eel\nx2\nLurker Soldier\nLurker\nWavethrower\nPiranha Pig\nCave Door 3\nDungeon Door 3\nLarge Cave\n1 Corridor\nand\nTrap 3\nHuge Water 1\nLarge Water 3\nWater 7\nAltar 2\nDebris 3\nTreasure 1\nPERMISSION.\n97",
       "introEn": "You wait for the wet directions to dry\nout so they’re legible. When they are\nfinally intelligible, you are not surprised\nto discover they lead you to the northern\nseaside. It’s not too distant a trek, but you\nmust make a harrowing descent once you\narrive. Rappelling down the basalt cliffs,\nyou land before your destination: a stone\nedifice carved out of the rock, its jagged\nentrance tide-bitten and spangled with salt\nand seagull excrement.\nYou wind between maze-like, pockmarked\nlimestone columns. It makes you feel\nabsurd, all this sideways scuttling. The\ntide is currently low, and you wonder if\nthat should concern you. Suddenly, the\ncolumns end, and beyond them lies a\nyawning cavernous space. With a torch,\nyou examine your surroundings. An\nancient, once glorious, stone hall.\nAnd, sure enough, some crabby\ncompanions. Red-eyed and ten-limbed,\nthe Lurkers rear up and emit a sound like\nhiss, if shells could hiss. They’re furious.\nApparently, they’re staking out this damp\ndomain for themselves. You’d let them\nhave it, as it smells like fish guts in here,\nbut now you’re intrigued about what they\nmight be after.\nBeyond the Lurkers, you see two\ndriftwood doors. The instructions from the\ntrench-coated “man” clearly exhort you to\ntake the door on the right.\n“DO NOT,” it says, “UNDER ANY\nCIRCUMSTANCES, GO LEFT.”\n2023 CEPHALOFAIR GAMES,\n\nDesign: Julie Ahern; Writing: Shannon Campbell",
       "introZh": "You wait for the wet directions to dry\nout so they’re legible. When they are\nfinally intelligible, you are not surprised\nto discover they lead you to the northern\nseaside. It’s not too distant a trek, but you\nmust make a harrowing descent once you\narrive. Rappelling down the basalt cliffs,\nyou land before your destination: a stone\nedifice carved out of the rock, its jagged\nentrance tide-bitten and spangled with salt\nand seagull excrement.\nYou wind between maze-like, pockmarked\nlimestone columns. It makes you feel\nabsurd, all this sideways scuttling. The\ntide is currently low, and you wonder if\nthat should concern you. Suddenly, the\ncolumns end, and beyond them lies a\nyawning cavernous space. With a torch,\nyou examine your surroundings. An\nancient, once glorious, stone hall.\nAnd, sure enough, some crabby\ncompanions. Red-eyed and ten-limbed,\nthe Lurkers rear up and emit a sound like\nhiss, if shells could hiss. They’re furious.\nApparently, they’re staking out this damp\ndomain for themselves. You’d let them\nhave it, as it smells like fish guts in here,\nbut now you’re intrigued about what they\nmight be after.\nBeyond the Lurkers, you see two\ndriftwood doors. The instructions from the\ntrench-coated “man” clearly exhort you to\ntake the door on the right.\n“DO NOT,” it says, “UNDER ANY\nCIRCUMSTANCES, GO LEFT.”\n2023 CEPHALOFAIR GAMES,\n\nDesign: Julie Ahern; Writing: Shannon Campbell",
-      "conclusionSection": "",
+      "conclusionSection": "107.1",
       "linkedSections": [
+        "107.1",
         "19.1",
         "59.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWell. You did it. The structure by the seaside has arrived at a neutral state: silent and empty, left for no one’s edification. Except, perhaps, that of the ocean’s and its relentless quest for erosion. Dejected, with nothing to show for your efforts except a few new Lurker scars, you return to the town hall.\n\nYou come upon Glint, who is down on his knees, varnishing the floor before the water from your “friend” damages the wood further. When you relate the tale of your futile mission, he breaks off from his continual grumbling, sits back on his haunches, and guffaws.\n\n“And here I thought my afternoon was ill-spent!” he chortles. You bristle, feeling sore about the whole affair, but Glint’s laughter is deep-bellied and infectious. You can’t help cracking a smile, too.\n\nMaybe word will spread of your misadventure, and you’ll be the laughing stock of town for a few days. Being a source of entertainment for your friends doesn’t sound like too poor of a reward, considering.\n\nYour mind trails back to the seaside structure, though. Who built it, who it might have once belonged to. Why were the Abaeli and Lurkers so incensed over such tide-ravaged territory? You may never solve this mystery.\n\nYou tell yourself that’s alright. Not every mystery needs to be solved, after all. That would take away from the strange, chilling charm of this outpost and its outlying landscapes.",
+      "conclusionZh": "結論：\n好吧，你們總算做到了。海邊那座建築恢復成了一種中立的狀態：寂靜而空蕩，不為任何人留下任何啟發——除了或許是為大海，以及它永無止境的侵蝕使命。除了身上多出幾道潛伏者（Lurker）留下的新傷疤之外，你們一無所獲、垂頭喪氣地回到了市政廳。\n\n你們遇見了葛林特（Glint），他正跪在地上替地板上漆，免得你們那位「朋友」滴下來的水進一步損壞木板。當你們把這趟徒勞無功的任務經過娓娓道來時，他停下了原本沒完沒了的抱怨，往後一屁股坐下，放聲大笑起來。\n\n「我還以為我的下午已經夠浪費時間了呢！」他咯咯笑著說。你們聽了有些不悅，對這整件事仍耿耿於懷，但 Glint 那種發自肺腑的大笑實在太有感染力，你們最後也忍不住咧嘴笑了出來。\n\n也許這段糗事的消息會傳開，讓你們接下來幾天成為全鎮的笑柄。不過轉念一想，能給朋友們帶來點樂子，倒也不算太差的回報。\n\n然而，你們的思緒還是飄回了海邊那座建築。究竟是誰建造了它？它曾經屬於誰？為什麼阿貝利人（Abaeli）和 Lurkers 會為了一塊被海潮摧殘的土地如此憤怒？你們或許永遠都解不開這個謎團。\n\n你們告訴自己，這樣也沒關係。畢竟不是每個謎團都需要答案——那樣反而會奪走這座前哨站與它周邊荒野那種奇異又令人發寒的魅力。"
     },
     {
       "id": "s_79",
@@ -18452,7 +18612,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "164.4",
         "76.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nshiver and slide the sled outside, all of this will be worth it. It’s quite lugging the giant cube over the but you make your way across the landscape and back to the outpost. Satha greets you, shepherding the who repeat in unison. “The You have retrieved the Relic! Thank Their voices carry through the night follow you back to your quarters. of all of the things you’ve seen, this be one of the most unsettling, and it to follow you. For several weeks, can hear the chanting in your dreams.\n\nRewards:\nGain 3 morale.\n\nSection Links:\nAdd 45.2 to the calendar in three weeks. PERMISSION.",
+      "conclusionZh": "結論：\n一路在寒風中發抖著把雪橇拖出洞外，但這一切肯定都會值得的。要把那塊巨大的方塊拖過荒野絕非易事，但你們還是設法橫越大地，順利返回了前哨站。薩莎（Satha）出來迎接你們，領著鎮民齊聲複誦道：「聖物（Relic）！你們把聖物找回來了！謝謝你們！」他們的聲音穿透夜色，一路跟著你們回到住處。在你們見過的所有事物中，這大概是最令人毛骨悚然的景象之一，而且它似乎如影隨形。接下來的整整好幾個星期，你們在夢裡都能聽見那陣齊聲吟唱。\n\n獎勵：\n獲得 3 點士氣（morale）。\n\n章節連結：\n將 45.2 加入三週後的日曆中。\n\n（QC 備註：原文左側邊緣有部分缺字，已依前後文意順暢還原。）"
     },
     {
       "id": "s_80",
@@ -18472,7 +18634,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "86.3",
       "linkedSections": [
         "86.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe Relic shatters into uncountable cogs and gears, which go bouncing off through the cave, and the helper robots all scatter. You return to the outpost and are greeted by Mayor Satha, dressed in a haphazard assortment of warm clothing and rubbing her temples. “I’m not sure what happened, but I have a feeling it was you that ended it. Thanks for removing the voice of that cube from the back of my skull.”\n\nover; You confirm the Relic is destroyed and about she gives you a quick, pained smile then shard punches you in the arm. “Okay, one more this crisis averted,” she mumbles as she turns to walk back to her longhouse. “I’m going back to bed.”\n\nRewards:\nGain 2 collective , 2 collective , and 2 collective . Gain 2 morale.\n\ngreat boulders cracked and strewn like pebbles, and you can feel the pulling you toward it. Underneath carnage lies your quarry.\n\nRewards:\nLose 2 inspiration. Gain 4 collective and 4 collective . New Scenario: Among the Wreckage 54",
+      "conclusionZh": "結論：\n聖物（Relic）碎裂成無數齒輪與零件，在洞穴裡彈跳飛散，那些幫手機器人也跟著四下逃竄。你們返回前哨站，出來迎接的薩莎（Satha）鎮長胡亂裹著一堆保暖衣物，一邊揉著自己的太陽穴。「我不知道發生了什麼事，但我有種預感，是你們終結了那東西。謝謝你們把那方塊的聲音從我腦袋裡清出去。」\n\n你們確認 Relic 已經徹底摧毀；她露出一個短暫而痛苦的微笑，接著揮拳在你們手臂上輕捶了一下。「好啦，又化解了一場危機，」她嘟囔著，轉身走回自己的長屋。「我要回去睡覺了。」\n\n獎勵：\n獲得 2 點、2 點與 2 點集體獎勵。獲得 2 點士氣（morale）。\n\n（QC 備註：原文在「Rewards:」後方誤植了一段與本劇本無關的珊瑚碎片殘骸結論文字，疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_81",
@@ -18494,7 +18658,9 @@ window.FH_GAMEDATA = {
         "114.1",
         "174.3",
         "133.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou open the well-defended container to find a collection of research materials. As soon as you take hold of them, the Aesthers seem to begin losing their grip on this plane. With howls of anger, they fade from view. And, interestingly enough, the\n\nmachines also power down and become that dormant. It seems they were specifically able programmed to fight off agents of the Corruption. You head back up to the surface and leaf through the collected papers. You’re sure\n\nsomeone back at Frosthaven will be to get some use out of these.\n\nRewards:\nGain 1 prosperity. Gain “Aesther Robe” blueprint. 070",
+      "conclusionZh": "結論：\n你們打開這個防守嚴密的容器，裡頭裝著一批研究資料。就在你們將資料拿到手的瞬間，那些以太人（Aesthers）似乎開始難以維持在這個位面的存在；隨著幾聲憤怒的嚎叫，他們漸漸從視線中淡去。有趣的是，那些機器也隨之斷電，陷入休眠狀態。看來牠們似乎是專門被設計來抵禦腐化勢力代理人的。你們走回地面，隨手翻了翻這些收集到的文件——你們很確定霜港鎮（Frosthaven）裡肯定有人能善用這些東西。\n\n獎勵：\n獲得 1 點繁榮度（prosperity）。獲得「以太長袍（Aesther Robe）」070 藍圖。"
     },
     {
       "id": "s_82",
@@ -18515,7 +18681,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "37.1",
         "112.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nIt is a harsh trek through deep, fresh snow, but you finally reach the outskirts of the unnatural storm. The way back to Frosthaven is a long one and so, on the return through the pass, you are happy to find a natural cave to set up camp for the night. You build a nice roaring fire to warm up the rescued mercenaries, and they slowly come back to their senses. They ask how you found them, and when you mention the message of the Aesther woman, their eyes light up. “Cassandra!” One of them shouts in surprise. They explain that the Aesther used to be part of their adventuring group. As dusk falls, you listen to stories of their exploits, relaying back some of your own adventures, until you eventually fall asleep. You return to Frosthaven, and there the rescued adventurers convalesce for some time. Once ready, they move on to their true goal, the Aesther outpost, where they teach Voice-of-Eight how to craft some of the equipment from their adventures.\n\nRewards:\nGain 2 prosperity. Add the following Forgotten Circles items to the Frosthaven supply: 153, 159, and 161",
+      "conclusionZh": "結論：\n穿越又深又鬆軟的新雪是一段艱苦的跋涉，但你們總算抵達了這場不自然暴風雪的外圍。返回霜港鎮（Frosthaven）的路途漫長，因此在穿過山口的歸途中，你們很開心能找到一座天然洞穴過夜紮營。你們升起了一堆熊熊營火來溫暖獲救的傭兵，他們這才慢慢恢復神智。\n\n他們問起你們是怎麼找到他們的；當你們提到那位以太人（Aesther）女子的訊息時，他們的雙眼頓時亮了起來。「卡珊德拉（Cassandra）！」其中一人驚訝地大喊。他們解釋說，這位 Aesther 以前也是他們冒險小隊的一員。隨著黃昏降臨，你們聆聽著他們的豐功偉業，也回敬了幾段自己的冒險故事，直到最後紛紛沉沉睡去。\n\n回到 Frosthaven 後，這批獲救的冒險者休養了一陣子。準備好之後，他們便動身前往真正的目的地——以太人前哨站（Aesther outpost）——在那裡教導八聲者（Voice-of-Eight）如何打造他們冒險中用過的一些裝備。\n\n獎勵：\n獲得 2 點繁榮度（prosperity）。將以下《遺忘之環（Forgotten Circles）》物品加入 Frosthaven 供應庫：153、159 與 161。"
     },
     {
       "id": "s_83",
@@ -18535,7 +18703,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "64.1",
       "linkedSections": [
         "64.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe water is cresting alarmingly high now. With all those pesky porcine fish defeated, you swiftly collect the rusty parts. In the poor light and with the impending doom of the tide, you can’t tell whether they’ll be valuable. They’re awfully heavy, so that’s something, right? Encumbered by chunks of metal while paddling against the tide is not a feat of strength you wish to repeat, but you finally make it out into the waning daylight. A beleaguered trip back to Frosthaven, then\n\ninto the town hall, ends in you collapsing He’s across Glint’s desk. The Inox’s brows sarcasm, shoot toward his horns as you unpack your that loot in front of him, feeling a rush of pride about how much you salvaged. You. before Face stoic, Glint examines the rusty to refuse. You await his assessment, breath bated. “Always dreamed of becoming a tinkerer,” he says wistfully. Really? Asks the hope in your face. But then the records-keeper scoffs, “All junk!” and shoves the parts off his desk.\n\nabout to add to this indignity with when his nose wrinkles. “What’s smell?” The smell is you. Sighing, you leave the other mercenaries in line start complain.\n\nRewards:\nGain “Giant Piranha Pig Spine” 202.",
+      "conclusionZh": "結論：\n水位正高漲到令人心驚膽顫的程度。解決掉那些煩人的豬魚後，你們迅速收集起這些生鏽的零件。在昏暗的光線與即將來襲的漲潮威脅下，你們實在看不出這些東西究竟值不值錢。不過它們重得要命，這應該算點什麼吧？扛著大塊金屬頂著潮水划船，絕不是你們想再經歷一次的體力考驗，但你們總算在日暮餘暉中掙扎著逃了出來。\n\n經歷一番狼狽的返程回到霜港鎮（Frosthaven）後，你們走進市政廳，直接癱倒在葛林特（Glint）的書桌前。當你們滿懷自豪地把戰利品一件件攤開在他面前時，這名伊諾克斯人（Inox）的眉毛挑得老高，幾乎要戳到角上了。Glint 板著一張撲克臉檢視著這些生鏽的零件，你們屏息等待他的評估。「以前總夢想著當個工匠呢，」他帶著一絲悵然說道。「真的嗎？」你們臉上的期待簡直寫滿了這幾個字。但這位紀錄官隨即嗤笑一聲：「全是垃圾！」然後一把將零件全掃下了桌子。\n\n他正準備再用什麼諷刺話來羞辱你們一番，鼻子卻突然皺了起來。「什麼味道？」那個味道就是你們自己。你們嘆了口氣，在後面排隊的其他傭兵開始抱怨之前，默默離開了大廳。\n\n獎勵：\n獲得「巨大食人魚豬脊椎（Giant Piranha Pig Spine）」202。"
     },
     {
       "id": "s_84",
@@ -18555,7 +18725,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "26.2",
       "linkedSections": [
         "26.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nOoze drips and dangles from the ceiling, slides down the walls, and lies generously splashed about the cave floor, glistening in the torchlight. Covered head to toe in the gunk, you scoop a handful from your eyes and spend a brief moment just absolutely hating life. So you quickly act, collecting a sample of the goo in a glass vial. Given its unique properties, who knows if it might be useful later? You also take note of an interesting looking skeleton that was released when the creature dissolved. It appears to have the build of a deer, but with a tapered, almost\n\nbeak-like skull, resplendent pink horns, and You star-shaped hooves. Truly magnificent. clawing, peace And then some slime gets caught up your creaking nose, and you remember how deeply you being desire to get out of this cave. Luckily, you encounter a creek on the way back to Frosthaven and start washing off the gunk. You see a few sheep grazing nearby and give them a knowing thumbs up.\n\nRewards:\nGain “Ooze Vial” 234. Gain “Brummix” campaign sticker.",
+      "conclusionZh": "結論：\n黏液從天花板滴落懸掛、順著岩壁滑下，並在洞穴地面上大方地潑灑得到處都是，在火把的光芒下閃閃發亮。從頭到腳沾滿噁心黏液的你們，從眼睛裡挖出一把泥糊，花了短暫的片刻由衷地痛恨起人生。於是你們立刻採取行動，用玻璃小瓶裝了一點黏液樣本——考慮到它獨特的特性，誰知道以後會不會派上用場呢？你們同時注意到，在那頭生物溶解時，還掉出了一副看起來挺有趣的骨架。它有著鹿一般的體格，卻長著尖細得幾乎像鳥喙的頭骨、華麗的粉紅色雙角，以及星形的蹄子，真是壯麗極了。\n\n就在這時，一點黏液跑進了你們的鼻子裡，這讓你們瞬間想起自己有多麼渴望離開這座洞穴。幸運的是，在返回霜港鎮（Frosthaven）的途中你們遇到了一條小溪，立刻開始洗掉身上的髒東西。你們看見幾隻綿羊在附近吃草，便給了牠們一個心領神會的讚。\n\n獎勵：\n獲得「軟泥小瓶（Ooze Vial）」234。獲得「布魯米克斯（Brummix）」戰役貼紙。"
     },
     {
       "id": "s_85",
@@ -18597,7 +18769,9 @@ window.FH_GAMEDATA = {
         "72.2",
         "11.4",
         "36.6"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith Utterly exhausted, you march forward wait up the passage, finally emerging into comes daylight. You look around and see a clear trap path down off this mountain, causing a for sigh of relief. agates One other thing catches your eye, as well: a tiny wisp of smoke coming from a campfire a ways down the slope. You cautiously approach and find a human male fitting the description of the husband sitting happily by the fireside, enjoying a roasted bird. “Oh, she sent you after me?” He asks after you demand answers. “Yeah, I decided that cave was way too dangerous and went exploring somewhere else that took a little longer to get to. Sorry, I didn’t mean to cause such trouble.” You almost kill him but realize you’d then have to carry him back to Frosthaven. Instead, you just collapse next to his fire and take a nap.\n\nRewards:\nGain 15 and 1 each.",
+      "conclusionZh": "結論：\n筋疲力盡的你們拖著腳步沿通道往上走，終於重新見到了天日。你們環顧四周，看見一條清晰的下山小路，頓時如釋重負地鬆了口氣。另一樣東西也吸引了你們的目光：山坡下方不遠處，一堆營火正飄起一縷微弱的青煙。你們小心翼翼地靠近，發現一名符合丈夫特徵的人類男子正開心地坐在火邊，享受著一隻烤鳥。「喔，她派你們來找我啊？」在你們追問之下，他開口問道。「是啊，我覺得那個洞穴實在太危險了，所以就去別的地方探險，結果多花了點時間才走出來。抱歉啦，我不是故意惹出這麼大麻煩的。」\n\n你們差點當場殺了他，但旋即意識到這麼一來就得自己把他扛回霜港鎮（Frosthaven）。於是，你們乾脆直接倒在他的營火旁，睡起午覺來了。\n\n獎勵：\n每人獲得 15 點與 1 點。"
     },
     {
       "id": "s_86",
@@ -18618,7 +18792,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "174.1",
         "6.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe ghost emits a piercing wail that throws you to the ground. Instinctively, you clutch at your ears, and, thankfully, the sound slowly fades into an echo. You look up to see the remains of the Lady in White dissipating into the cold mist. When you get back to Frosthaven, you hear the wonderful news: the guard’s wife\n\nfinally gave birth to a perfectly healthy Walking baby girl. As you walk by, people look up, completely nod and give you a faint smile. You nod companion, back and trudge toward your longhouse, shore, eager for sleep. “Who Savvas\n\nRewards:\nPyroclast Gain 2 morale. want it use for",
+      "conclusionZh": "結論：\n那名幽魂發出一聲刺耳的哀嚎，將你們震倒在地。你們本能地摀住雙耳，所幸那聲音很快就漸漸淡去，化作一陣迴音。你們抬起頭，看見白衣女士（Lady in White）的殘影正消散在冰冷的薄霧之中。\n\n回到霜港鎮（Frosthaven）後，你們聽見了一個令人振奮的好消息：那位守衛的妻子終於平安產下一名健康可愛的女嬰。當你們走過街道時，鎮民們紛紛抬起頭，對你們點點頭，露出淡淡的微笑。你們也點頭回禮，拖著疲憊的步伐走回長屋，迫不及待想好好睡上一覺。\n\n獎勵：\n獲得 2 點士氣（morale）。\n\n（QC 備註：原文在「Rewards:」後方混入數個不連貫的零星 OCR 碎詞，已予以省略。）"
     },
     {
       "id": "s_87",
@@ -18642,7 +18818,9 @@ window.FH_GAMEDATA = {
         "184.6",
         "77.2",
         "73.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\ntrying The chaos of the room subsides, and you that free the two brothers from their restraints. and One of them doesn’t look so great, but the as other seems fit to travel. the you “We must stop that monster!” One of the Collector’s brothers pleads. “It steals the life force of its captives to prolong its own miserable life. I won’t rest until all those it has killed are avenged!” He picks up a weapon off the floor and starts toward a door at the far end of the room. You grab him by the shoulder,\n\nto calm him down. You explain his brother needs medical attention should be carried back to Frosthaven quickly as possible. He nods, taking task upon himself while providing with directions on how to reach the inner sanctum.\n\nRewards:\nGain 1 inspiration, or 2 inspiration if both brothers survived. New Scenario: Collection’s Capstone 88",
+      "conclusionZh": "結論：\n房間裡的混亂總算平息，你們解開了兩名兄弟身上的束縛。其中一人看起來狀況不太好，但另一人似乎還走得動。\n\n「我們必須阻止那個怪物！」其中一名被收藏者（Collector）俘虜的兄弟懇求道。「牠竊取俘虜的生命力來延長自己可悲的壽命。不為所有被牠殺害的人報仇，我絕不罷休！」他從地上撿起一把武器，便朝房間另一頭的門走去。\n\n你們一把拉住他的肩膀，試著安撫他的情緒。你們向他解釋，他的兄弟需要醫療照護，必須盡快被帶回霜港鎮（Frosthaven）。他點了點頭，接下了這項任務，同時告訴你們通往內層聖所的方向。\n\n獎勵：\n獲得 1 點靈感（inspiration）；若兩名兄弟皆存活，則改為獲得 2 點。解鎖新劇本：收藏壓軸（Collection’s Capstone）88。"
     },
     {
       "id": "s_88",
@@ -18663,7 +18841,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "128.3",
         "79.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe Collector wails terribly as its aura fades, causing its body to crumble to the floor, now nothing more than a heap of lifeless stone. You walk over to the main console and fiddle with the controls until you figure out how to open the rest of the cages. Nothing else should suffer from this monster’s pursuits. When you return to Frosthaven, you meet up with the sister and her brothers, who made it safely back. They are injured, but they will live and are very grateful for all your help.\n\nRewards:\nGain 2 morale.\n\nwhat a person would do when they finally suppose got out, but you doubt they would do this. intervene. them, Crain Tallengyr, the Quatryl scholar you you rescued from the Unfettered catacombs, scavenge has transformed his previously clean, device albeit sparse, room into the cluttered, cramped nest of an academic. Somehow “But between last night and this morning, out the Quatryl has gathered several books part.” and a large stack of parchment and he’s on arranged everything on the floor around hint him like a flimsy mosaic. Behind him is a plate of half-eaten eggs and hard biscuits and several empty teacups. The bed is still made but the top sheet has been confiscated to sop up a large puddle of ink on the floor. His door is open and when you knock on the frame, his face lifts into a manic smile.\n\nwe are the ones best equipped to I’ve had plenty of time to study you see, and I am confident that if bring me back into their facility to for some materials, I can create a that will deactivate the Unfettered. that,” Crain says pointedly, pulling his book again, “is not the exciting The Quatryl clearly wants to move from those memories, so you take the and ask what he’s working on.\n\nRewards:\nNew Scenario: Scrap Pit 35\n\nSection Links:\nRead 190.4 now.",
+      "conclusionZh": "結論：\n隨著周圍的靈氣消散，收藏者（The Collector）發出一聲駭人的哀嚎，身軀轟然坍塌在地，化作一堆毫無生氣的石塊。你們走到主控制台前，擺弄了一番控制裝置，總算弄清楚該怎麼打開其餘的籠子。再也不該有任何生靈繼續遭受這頭怪物的折磨了。\n\n回到霜港鎮（Frosthaven）後，你們見到了那位姊姊和她的兩個兄弟——他們都平安歸來了。雖然身上帶傷，但都保住了性命，而且對你們的幫助感激不盡。\n\n獎勵：\n獲得 2 點士氣（morale）。\n\n（QC 備註：原文在「Rewards: Gain 2 morale.」後方誤植了一段與本劇本無關的克萊恩・塔倫吉爾（Crain Tallengyr）與「廢料坑（Scrap Pit）35」劇情文字，疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_89",
@@ -18684,7 +18864,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "158.5",
         "83.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\ngrabs Vanjal’s lifeless body and drags outside, tossing it into the center of the on top of his broken statue. She deeply and painfully, letting all of hatred escape her shaking body. The of the Algox flee in terror. Vanjal defeated and his army the neighboring Algox clans to the stronghold to raid the stores, up their stolen supplies. They all you profusely and offer you a share what was recovered.\n\nRewards:\nGain 2 collective and 2 collective . PERMISSION.",
+      "conclusionZh": "結論：\n她一把抓起凡加爾（Vanjal）毫無生氣的屍體拖到外頭，將他扔在廣場中央那座碎裂的雕像上。她發出深沉而痛苦的悲鳴，讓胸中所有的仇恨隨著顫抖的身軀宣洩出來。其餘的阿爾戈克斯人（Algox）嚇得四散奔逃。隨著 Vanjal 被擊敗、他的軍隊潰散，鄰近的 Algox 氏族紛紛湧入這座據點，搶回先前被掠奪的物資。他們連聲向你們致謝，並主動分給你們一份尋回的戰利品。\n\n獎勵：\n獲得 2 點與 2 點集體獎勵。"
     },
     {
       "id": "s_90",
@@ -18704,7 +18886,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "121.2",
       "linkedSections": [
         "121.2"
-      ]
+      ],
+      "conclusionEn": "The last monster falls. You stand on the ice, your breath steaming in the frigid air. You’ve had enough of your adventure on the ice floes—time to head back to Frosthaven for a warm meal and a stiff drink. The jolly boat returns, picking you up from the ice. You reach the ship, and climb gratefully aboard, your treasure clinking in a sack. Rattusca appears from below decks, eyeing your haul. “Looks like things went well out there,” she laughs. “Time to split up the loot.”\n\nRewards:\nGain 1 each. Each character gains 10 gold for each numbered token they looted.\n\nSection Links:\nIf you give Rattusca her share, read 132.3 now. Otherwise, read 146.2 now.",
+      "conclusionZh": "結論：\n最後一頭怪物倒下了。你們站在冰面上，呼出的氣息在刺骨的寒氣中化作白霧。浮冰上的冒險已經夠折騰人了——是時候回霜港鎮（Frosthaven）吃頓熱騰騰的飯、喝杯烈酒了。\n\n小艇折返回來，將你們從冰面上接走。你們如釋重負地爬上大船，裝著財寶的袋子發出清脆的叮噹聲。拉圖斯卡（Rattusca）從甲板下方走了出來，盯著你們的戰利品。「看來外頭一切順利嘛，」她笑著說。「該來分贓囉。」\n\n獎勵：\n每人獲得 1 點。每名角色每拾取一個編號標記，便獲得 10 枚金幣（gold）。\n\n章節連結：\n若你們將 Rattusca 的份分給她，現在閱讀 132.3；否則，現在閱讀 146.2。"
     },
     {
       "id": "s_91",
@@ -18724,7 +18908,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "122.2",
       "linkedSections": [
         "122.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nlast you reach the end of the cliff and able to scramble up the slope to safety. on the beach, the Lurkers hiss and their claws, angry that their quarry escaped. Beyond them, the storm that up so suddenly is at last playing out. It has died down to just a few of rain and the odd gust of wind. hear voices from behind nearby Cautiously approaching, you see holding out her hand as a pair bedraggled sailors count coins into her your approach, she turns. “That quite the run. But I knew you were",
+      "conclusionZh": "結論：\n你們終於抵達了懸崖盡頭，成功爬上斜坡脫險。在海灘下方，潛伏者們（Lurkers）憤怒地嘶吼並喀喀揮動雙鉗，氣惱獵物竟然逃脫了。在牠們後方，方才驟然襲來的暴風雨也終於漸漸平息，只剩下零星的雨滴與偶爾吹過的陣風。\n\n這時，你們聽見附近岩石後方傳來人聲。小心翼翼地靠近一看，只見……她正伸出手，而兩名狼狽不堪的水手正把硬幣一枚枚數進她手裡。一發現你們靠近，她便轉過身來。「剛才那陣狂奔可真精彩。不過我就知道你們一定……」（QC 備註：原文左側邊緣缺字，且末句截斷於「But I knew you were」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_92",
@@ -18744,7 +18930,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "152.4",
       "linkedSections": [
         "152.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nGAINS, You throw the last bits of loot into ACQUIRED.” Doghogger’s waiting arms right as the deck tips over. You nearly lose your “A footing, holding onto the railings of your Doghogger ship as you watch the stricken vessel slowly disappear beneath the waves, the silhouettes of multiple trapped Lurkers encircling the doomed hull. “That was close,” sighs Doghogger as he lays out a rope for you to climb. “Lucrative... but close. I also see you’ve signed up a new crewmember.” “HE-RO-IC-S IS PROGRAMMED TO BE A VALUABLE AND PRODUCTIVE MEMBER OF SOCIETY,” chirps the automaton, whirring dangerously close to Doghogger’s beard. “I FLY SLASH HOVER SLASH STAND READY TO RETRIEVE TREASURE, LOOT, PLUNDER, OR MISCELLANEOUS\n\nILL-GOTTEN OR LAWFULLY loud crewmember,” grumbles as he sets a course for home.\n\nRewards:\nCollectively lose 5xC/2 loot tokens (rounded down), first taken from HE-RO-IC-S’ pile, then taken as evenly as possible from the characters’ collected loot tokens. If any loot tokens remain in the HE-RO-IC-S pile, distribute them as evenly as possible to all characters. Loot tokens are then traded in for loot cards.\n\nSection Links:\nAdd 181.2 to the calendar in one week. PERMISSION.",
+      "conclusionZh": "結論：\n就在甲板即將翻覆的那一刻，你們把最後一點戰利品扔進了狗豬（Doghogger）張開的雙臂裡。你們死死抓著自家船隻的欄杆，差點站不穩腳步，眼睜睜看著那艘受創的船隻緩緩沉入浪花之下，好幾隻被困住的潛伏者（Lurkers）剪影還圍繞著那艘註定沉沒的船體。\n\n「好險啊，」Doghogger 鬆了口氣，一邊拋下一條繩索讓你們爬上來。「收穫很豐……但真他媽險。而且我還看見你們簽了個新船員呢。」\n\n「HE-RO-IC-S 已被編程為社會中有價值且具生產力的成員，」那台自動機械（automaton）發出啾啾聲，在 Doghogger 的鬍子附近嗡嗡飛舞得讓人心驚膽戰。「我會飛／懸停／隨時待命，負責回收寶藏、戰利品、掠奪物，或各種非法取得與合法取得的收益。」\n\n「一個吵得要命的新船員，」Doghogger 嘟囔著，調轉船頭朝家鄉駛去。\n\n獎勵：\n集體失去 5×C/2 個戰利品標記（無條件捨去），優先從 HE-RO-IC-S 的堆疊中扣除，不足時再盡可能平均從各角色收集的戰利品標記中扣除。若 HE-RO-IC-S 的堆疊仍有剩餘，則盡可能平均分配給所有角色。隨後將戰利品標記兌換為戰利品卡。\n\n章節連結：\n將 181.2 加入一週後的日曆中。"
     },
     {
       "id": "s_93",
@@ -18765,7 +18953,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "20.2",
         "192.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nScabwit turns to you and grins. “Well, that will teach them to call us vermin,” he says. “I’m sure there will be more conflict in the future, but we will grow strong and be able to fend for ourselves. For helping us this day, however, you have\n\nour thanks. Perhaps you will accept one of our woodland friends as a small gift of appreciation?”\n\nRewards:\nGain “Small Rat” 235.",
+      "conclusionZh": "結論：\n瘡智（Scabwit）轉過頭朝你們咧嘴一笑。「哼，這下夠他們記得別再叫我們害蟲了，」他說道。「我敢肯定以後還會有更多衝突，但我們會變得強大，學會保護自己。不過今天謝謝你們幫忙，或許你們會願意收下我們一位林間小夥伴，當作小小的謝禮？」\n\n獎勵：\n獲得「小老鼠（Small Rat）」235。"
     },
     {
       "id": "s_94",
@@ -18788,7 +18978,9 @@ window.FH_GAMEDATA = {
         "150.2",
         "20.3",
         "87.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nexit the facility and can already hear bundled Vermling weeping with joy. rushes out of hiding, nearly collapsing the fallen snow as he grabs hold of family member with balled fists. he offers them the clothing his back and whatever little snacks he’s to store away. is a tender moment. So much so that though Eros may be pained to hear of search for Camilla, a great sense of washes over you.. As you ways, you understand: some treasures be measured by the hand.\n\nRewards:\nGain 10 each. PERMISSION.",
+      "conclusionZh": "結論：\n你們走出這座設施，已經能聽見裹得嚴嚴實實的維爾姆林人（Vermling）喜極而泣的聲音。他從藏身處衝了出來，差點摔倒在積雪裡，握緊拳頭緊緊抱住自己的家人。他把身上披著的衣物和藏起來的所有小點心全都塞給了他們。\n\n這一幕如此溫柔動人。儘管伊洛斯（Eros）得知尋找卡蜜拉（Camilla）的結果可能會心痛，但一股強烈的暖意還是湧上了你們心頭。當你們各自道別時，你們終於明白：有些寶藏，是無法用雙手去衡量的。\n\n獎勵：\n每人獲得 10 點。"
     },
     {
       "id": "s_95",
@@ -18811,7 +19003,9 @@ window.FH_GAMEDATA = {
         "84.1",
         "149.3",
         "43.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\ndarkness seems to gather a little about the grave, and the clouds faster. As the cold earth is tossed upon the coffin, you recite prayers the Oak in Camilla’s name while family, who arrived once the area made safe, waves smoldering oak infusing the air with smoke. is certainly far from your typical role. can only hope you’ve played it well At the very least, everything in graveyard, including Camilla herself, calmed. two granddaughters invite you back their house for a reception, though you The payment is fine, of course, the night feels somehow solemn more suited to quiet contemplation You step away and pause to look up the black sky. Rest in peace, Camilla.\n\nRewards:\nGain 1 morale. Gain 10 gold each. PERMISSION.",
+      "conclusionZh": "結論：\n黑暗似乎在墳墓周圍凝聚得更濃重了幾分，頭頂的烏雲也越聚越快。當冰冷的泥土覆蓋上棺木時，你們以卡蜜拉（Camilla）的名義向橡樹誦讀禱文；在區域安全後趕來的家屬們則揮舞著燃燒的橡木枝，讓空氣裡瀰漫著濃煙。這顯然跟你們平常扮演的角色大不相同，但你們只希望自己表現得還算稱職。至少，墓地裡的一切——包括 Camilla 本人——總算都平靜了下來。\n\n她的兩位孫女邀請你們回家參加喪宴；儘管這份報酬確實不錯，但這個夜晚卻帶著一種肅穆的氣氛，更適合靜靜沉思。你們悄然退開，停下腳步抬頭望向漆黑的夜空。安息吧，Camilla。\n\n獎勵：\n獲得 1 點士氣（morale）。每人獲得 10 枚金幣（gold）。"
     },
     {
       "id": "s_96",
@@ -18832,7 +19026,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "79.2",
         "18.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou rush down the staircase and away from the automated systems hell-bent on your demise. They stop where they stand, uninterested in chasing you farther underground. With no place else to go, you continue your way through the passages. You’re about to give up and brave riding the rail line back home when the corridor opens into a wide lobby of sorts. Rushing around are small robots, scrubbing and polishing the metal floor to a pristine shine. A set of elongated metal arms strapped",
+      "conclusionZh": "結論：\n你們衝下樓梯，遠離那些一心想置你們於死地的自動化系統。牠們就這樣停在原地，似乎沒有興趣繼續追進地底深處。既然無處可去，你們只好繼續沿著通道往前走。就在你們差點放棄、打算冒險搭著鐵軌回家時，走廊豁然開朗，通往一座類似寬敞大廳的地方。四周有一群小機器人忙著奔走，把金屬地板擦洗得一塵不染。一套綁著……（QC 備註：原文末句截斷於「metal arms strapped」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_97",
@@ -18852,7 +19048,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "43.3",
       "linkedSections": [
         "43.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith the final blow to the Program Director, the remaining machines fall lifeless to the floor. The cleaning robots boop into the walls for the last time, and the flecks of light fade from the indicators dotting the walls. There is a moment of uneasy silence. Before you have the chance to catch your breath, a single red light begins flashing. Then another, then a third. A puff of steam emanates from a dormant console, then, with sickening slowness, a wall support beam buckles under the weight of the room. This whole place is coming down!",
+      "conclusionZh": "結論：\n隨著最後一擊落到程式主管（Program Director）身上，其餘的機器全都毫無生氣地倒在了地板上。清潔機器人最後一次撞上牆壁發出「嗶」的一聲，牆面上點綴的指示燈微光也隨之熄滅。\n\n現場陷入了一陣令人不安的沉默。還沒等你們有機會喘口氣，一盞紅燈突然開始閃爍。接著是第二盞、第三盞。一股蒸氣從休眠的控制台噴出；隨即，一道牆壁支撐樑在整個房間的重量下，慢得令人作嘔地開始彎曲變形。這整座地方就要塌下來了！"
     },
     {
       "id": "s_98",
@@ -18873,7 +19071,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "177.1",
         "160.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou burst free from the exit, gulping down fresh, crisp air. The mountain gives a last rumble as it settles itself, sealing the facility under a permanent blanket of rock and snow. You’re certain whatever forgotten activity they were doing down there is now never to see the light of day.\n\nRewards:\nGain 1 prosperity.",
+      "conclusionZh": "結論：\n你們猛地衝出出口，大口呼吸著新鮮而清冽的空氣。整座山發出了最後一陣隆隆巨響，隨即重新歸於平靜，將那座設施永遠埋葬在岩石與白雪的覆蓋之下。你們很確定，無論他們當初在地底進行著什麼早被遺忘的勾當，從今以後都再也不會重見天日了。\n\n獎勵：\n獲得 1 點繁榮度（prosperity）。"
     },
     {
       "id": "s_99",
@@ -18894,7 +19094,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "189.5",
         "127.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nGem waddles up to the sealed box you recovered from the cell. She grabs it from your hands and nuzzles against the wood container. “Zu! My sweet, sweet Zu. What have they done to you? Terrible!” She pops the lid and a dozen bugs try to escape. She scoops them back inside with a “tut-tut” and addresses you. “Alright, they’re a bit out of sorts after being sealed away for so long. We’ll need to send you into the Harrower’s hive-mind to string it back together.” She cracks\n\nthe lid of the box just enough to slip one long crystalline finger inside. With a slow exhale she settles into place, breathing with measured practice. The crystals along Gem’s back glow with a dull yellow light. After a moment she squints an eye open. “Well? What’re you waiting for? Get a good handful of a crystal on my back and let’s get on with it.”\n\nRewards:\nGain 10 gold each. New Scenario: Inside the Swarm 100\n\nground in a chaotic halo of snow and dirt, and a profound crack sounds across the countryside. You’re only a few titan-strides from Frosthaven. Nearby, you spot a child fishing on a bridge over an icy creek. A splash from the robot’s impact has soaked her head to foot. Her mouth is agape. You grin sheepishly and wave. Another job well done?\n\nRewards:\nGain 1 morale and 1 inspiration. PERMISSION.",
+      "conclusionZh": "結論：\n寶石（Gem）搖搖晃晃地走到你們從牢房裡找回的那只密封木盒旁。她一把從你們手中抓過盒子，親暱地用臉蹭著木盒。「祖（Zu）！我親愛、親愛的 Zu。他們對你做了什麼？太可怕了！」她掀開盒蓋，十幾隻蟲子立刻想逃出來，她連忙一邊發出「嘖嘖」聲，一邊把它們撥回盒子裡，接著轉向你們說道：「好啦，被關起來這麼久，牠們現在有點神智不清了。我們得把你們送進掘蟲人（Harrower）的蜂巢意識裡，幫它重新拼湊起來。」\n\n她把盒蓋掀開一條剛夠伸進一根修長水晶手指的縫隙。伴隨著緩慢的吐氣，她擺出熟練的姿勢穩定呼吸。Gem 背上的水晶隨即泛起淡淡的黃光。過了片刻，她瞇開一隻眼睛。「喂，還愣著幹嘛？抓一把我背上的水晶，我們這就開始吧。」\n\n獎勵：\n每人獲得 10 枚金幣（gold）。解鎖新劇本：蟲群內部（Inside the Swarm）100。\n\n（QC 備註：原文在「Rewards:」後方誤植了一段與本劇本無關的巨型機器人落地與釣魚女孩結論文字，疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_100",
@@ -18915,7 +19117,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "147.1",
         "141.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith the last figment downed, the walls coalesce into crisp focus. Your mind snaps back to your real body with a crackle that leaves the lingering feeling of ash at the back of your throat. Every breath you inhale reeks of overwhelming citrus, your brain still unsure which senses mean what. Gem opens the wooden box and dumps in a satchel of stale-looking ants, which combine with the existing bugs in a swirling mass and pour out onto the floor. The old Orchid looks delighted at the sight. “Zu! My sweet Zu, I could not be happier to see you! Here, I have a cloak for you.” The mass of Harrower responds in halted, startled words: “What? No! How could thissss bee? Gemmm… it was a life sentence.” “Sure, and it lasted all the guards’ lives and then some,” Gem retorts. “But you and I, we live longer than this lot. Do you want the cloak or not?” “We have yet to pay my penanccce.” Zu drags out the last word, a hint of sorrow in their voice. Gem puts her hands on her hips. “Enough moping. What we did is done, but I need your help to find Bartlet. You owe that much to the poor Savvas.” The Harrower bows their head, defeated. “Give us the cloak.”\n\nRewards:\nGain 5 gold each and 10 each. New Scenario: Harrower Library 101",
+      "conclusionZh": "結論：\n隨著最後一個幻影倒下，四周的牆壁重新清晰地凝聚起來。你們的意識伴隨著一陣劈啪聲猛然彈回現實身體，喉嚨深處仍殘留著一股彷彿灰燼般的餘味。每一口呼吸都充滿了濃烈到讓人頭暈的柑橘味，大腦一時間還搞不清楚哪種感官代表什麼。\n\n寶石（Gem）打開木盒，倒進了一小袋看起來不怎麼新鮮的螞蟻；牠們與原有的蟲群匯合，捲成一團翻湧的蟲潮，傾瀉到地板上。這位年邁的蘭族人（Orchid）看著眼前一幕，顯得心滿意足。「祖（Zu）！我親愛的 Zu，能再見到你真是太高興了！給，我為你準備了一件斗篷。」\n\n這團掘蟲人（Harrower）用停頓而驚訝的語氣回應道：「什、麼？不！這怎麼……可能……？Gem……那可是無期徒刑啊。」「沒錯，而且這刑期比所有守衛的一輩子加起來都還要長呢，」Gem 頂回去。「不過你我活得都比這群傢伙久。這件斗篷你到底要不要？」「我們還沒償還罪……孽呢。」Zu 拉長了最後一個音，聲音裡透著一絲悲傷。Gem 雙手叉腰：「別再唉聲嘆氣了。過去的事就過去了，但我現在需要你幫忙找巴特利特（Bartlet）。你欠那位可憐的薩瓦斯人（Savvas）這份情。」這名 Harrower 認命地垂下頭。「把斗篷給我們吧。」\n\n獎勵：\n每人獲得 5 枚金幣（gold）與 10 點。解鎖新劇本：痛苦使者圖書館（Harrower Library）101。"
     },
     {
       "id": "s_101",
@@ -18937,7 +19141,9 @@ window.FH_GAMEDATA = {
         "137.4",
         "126.2",
         "194.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nZu finishes consuming the last of the repositories, drawing to a full height that towers over you. The remaining Algox take this as their cue to leave and hustle out without putting up any more fight. Gem waddles into the room and notes the number of corpses. “Well, you lot certainly have a way about you.” Her tone is anything but admonishing. If anything, it’s envious. Zu contemplates for a moment, communing with their new knowledge, then speaks: “We know where Bartlet is. But why should we disturb the Savvas’s rest?” The old Orchid addresses the Harrower as though she’s standing before the dumbest creature on the planet. “Because we can finally put it to rest, once and for all. You have the knowledge of thousands of years of Harrowers stuffed into that cloak and you still don’t see it, do you?” Zu pulses in thought, then gives a nod in your direction. “Has sshe told you we werre like you?”\n\nGem shakes her head. “Come on now, Zu! You’ll scare the poor crew.” She sees your confusion, then rolls her eyes. “We were mercenaries some time ago. A long time ago. We adventured together—Zu, Bartlet, and I. And... another.” You can’t help but notice the catch in her voice. “Then we made a mistake, and, well, now we’re here to put old ghosts to rest. “That’s all I’ll say, and you’ll deal with it, because we’re the clients, and you’re the mercenaries.” She brightens up, “My, it’s a good feeling to say that. Wouldn’t want to be in your shoes.” She lets out a snorting chuckle. “Now, my dear Zu, lead the way! I can’t wait to get the old band back together.”\n\nRewards:\nGain 1 each and 10 each. New Scenario: Into the Black 102 PERMISSION.",
+      "conclusionZh": "結論：\n祖（Zu）吞噬完最後一座典藏庫後，身軀伸展至高聳入雲、俯視著你們的完整高度。剩下的阿爾戈克斯人（Algox）見狀，立刻識趣地拔腿開溜，連一點反抗的意思都沒有。寶石（Gem）搖搖晃晃地走進房間，掃視著地上的屍體數量。「哎呀，你們這群人確實很有一套嘛。」她的語氣裡絲毫沒有責備，真要說的話，還帶著幾分羨慕。\n\nZu 沉思了片刻，消化著剛獲得的新知識，隨後開口道：「我們知道巴特利特（Bartlet）在哪裡了。但為什麼要去打擾那位薩瓦斯人（Savvas）的安息？」這位年邁的蘭族人（Orchid）像是對著全世界最笨的生物一樣對這名掘蟲人（Harrower）說道：「因為我們終於能讓這件事徹底畫上句點了。你那件斗篷裡塞滿了 Harrowers 數千年的知識，結果你還是看不明白嗎？」Zu 微微脈動著似乎在思考，接著朝你們點了點頭。「她有告訴你們，我們以前也跟你們一樣嗎？」\n\nGem 搖了搖頭。「行了啦，Zu！你會嚇到這群可憐的傢伙的。」看見你們一臉困惑，她忍不住翻了個白眼。「我們很久以前也是傭兵。非常久以前了。我們曾一起冒險——Zu、Bartlet，還有我。以及……另一位。」你們不禁注意到她聲音裡的遲疑。「後來我們犯了一個錯，然後嗯，現在我們來這裡就是為了讓舊日的幽靈安息。」\n\n「我就只說這麼多，你們乖乖接受就是了，因為我們是委託人，你們是傭兵。」她頓時眉開眼笑，「天哪，這句話說起來真痛快。我才不想站在你們的立場呢。」她發出一聲嗤笑。「好了，親愛的 Zu，帶路吧！我等不及讓老樂團重聚了！」\n\n獎勵：\n每人獲得 1 點與 10 點。解鎖新劇本：深入黑暗（Into the Black）102。"
     },
     {
       "id": "s_102",
@@ -18957,7 +19163,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "142.3",
       "linkedSections": [
         "142.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou feel the world stretch to impossible heights, and with a snap of clarity you’re sitting back in the cave with Gem and Zu. Mental travel is exhausting. Gem retracts her fingertip from Bartlet’s head. “You did well. I can feel Barlet shifting… there is a peace there that did not exist before. Thank you. It’s good to see mercenaries bettering the world— don’t ever let anyone convince you that you aren’t enough.”\n\nThe old Orchid crosses her legs and sits beside her old Savvas companion. She looks up at the Harrower. “Zu, would you care to sit with me for a while?” The Harrower shifts protectively beside her. “It turnsss out we havveee no otherrr plansss.”\n\nRewards:\nGain 20 each.",
+      "conclusionZh": "結論：\n你們感覺整個世界被拉扯到難以想像的高度；隨即伴隨著一陣清脆的回神感，你們重新坐在洞穴裡，身旁是寶石（Gem）與祖（Zu）。心靈旅行真是耗盡體力。\n\nGem 將指尖從巴特利特（Bartlet）的額頭上收回。「你們做得很好。我能感覺到 Bartlet 有了轉變……那裡出現了過去不曾有過的平靜。謝謝你們。真高興能看見傭兵讓世界變得更好——別讓任何人說服你們說你們不夠好。」\n\n這位年邁的蘭族人（Orchid）盤起雙腿，坐在她那位老薩瓦斯（Savvas）同伴身旁，抬起頭望向掘蟲人（Harrower）。「Zu，願意陪我坐一會兒嗎？」Harrower 保護性地挪動到她身旁。「看……來我們也……沒有別的……計畫了。」\n\n獎勵：\n每人獲得 20 點。"
     },
     {
       "id": "s_103",
@@ -18979,7 +19187,9 @@ window.FH_GAMEDATA = {
         "158.2",
         "30.4",
         "11.7"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nthe last pillar shattered, the dark prison begins to crumble. The melt into a black ichor, the demons as they fade to nothing. shock of the cold cavern pinpricks its over you as your mind returns to your and the feeling of madness lingers a moment before reality sets in. Gem Zu are standing over Bartlet’s body. watch as a tear runs down Gem’s following the jagged contours of the crystals and falling noiselessly the ground. She turns to Zu, her voice “Do you think it was enough?” Zu can respond, Bartlet draws in breath for the last time, releasing it as long sigh. The Savvas’s chest fades to",
+      "conclusionZh": "結論：\n最後一根石柱碎裂後，這座黑暗的牢籠開始崩塌。那些惡魔融化成黑色的膿液，在消散於無形的過程中發出嘶吼。冰冷洞窟帶來的刺激讓你們的心神重回現實身體，發瘋般的暈眩感仍停留了片刻，現實才終於重新落定。\n\n寶石（Gem）與祖（Zu）正站在巴特利特（Bartlet）的遺體旁。你們看見一滴眼淚順著 Gem 的臉頰滑落，沿著水晶崎嶇的輪廓無聲地滴落地面。她轉向 Zu，聲音微微顫抖：「你覺得這樣夠了嗎？」還沒等 Zu 回答，Bartlet 最後一次吸進空氣，化作一聲悠長的嘆息緩緩吐出。這名薩瓦斯人（Savvas）的胸膛逐漸黯淡成……（QC 備註：原文左側邊緣缺字，且末句截斷於「fades to」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_104",
@@ -19000,7 +19210,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "10.2",
         "164.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nAt last, you have found a clue that might help you discover the nature of these keys. Atop the pedestals, you find two halves to a mold in the shape of a key. The mold is made of stone, with engravings that dictate all four elements. You look around at the enemies you defeated. Each wears\n\none of these two symbols, either the leaf before representing spring or the snowflake fully representing winter. You remove these icons from the fallen and, to your delight, they fit directly into the inset carvings on the mold. Some magic within the stone triggers, and the carvings throb with pale light: green for spring, and blue for winter. It seems there is more you must uncover\n\nthe secrets of the key will be made known to you.\n\nRewards:\nGain 2 collective . Add event WR-49 to the winter road deck. PERMISSION.",
+      "conclusionZh": "結論：\n總算讓你們找到了一條能解開這些鑰匙本質的線索。在高台上，你們發現了兩半鑰匙形狀的模具。這組模具由石頭製成，上面刻著代表四大元素的銘文。你們環顧剛才擊敗的敵人，每個身上都佩帶著這兩種符號之一：代表春天的樹葉，或是代表冬天的雪花。你們從倒下的敵人身上取下這些徽記，令人驚喜的是，它們正好能完美嵌進模具的凹槽裡。石頭裡的某種魔法隨即觸發，雕刻紋路脈動著淡光：春天是綠色，冬天是藍色。看來在鑰匙的秘密完全揭曉之前，還有更多謎團等著你們去發掘。\n\n獎勵：\n獲得 2 點集體獎勵。將事件 WR-49 加入冬季道路事件牌堆。"
     },
     {
       "id": "s_105",
@@ -19021,7 +19233,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "165.1",
         "191.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nAt the very back of the room, once the guardians have been dealt with, you find single bar of metal on a pedestal. Judging by the writing on the wall, it is called the elemental alloy, and it shimmers in your hands, as if begging to be melted down at a forge. The alloy could be used with a mold to forge a new key, but you know that a regular blacksmith’s forge won’t do the trick. There are etchings on the side of the alloy, printed there by whoever mined the substance: “The Tempus Forge.” That’s where you need to go next.\n\nRewards:\nGain 2 collective .\n\nSection Links:\nAdd 159.4 to the calendar in four weeks.",
+      "conclusionZh": "結論：\n在解決掉所有守衛後，你們在房間的最深處發現了高台上擺著的一根金屬條。從牆上的銘文判斷，這東西叫做「元素合金（elemental alloy）」，在你們手中閃閃發光，彷彿渴望著在熔爐中被融化。這塊合金可以搭配模具鍛造出一把新鑰匙，但你們很清楚，普通的鐵匠熔爐絕對辦不到。合金側面留有當初開採者的蝕刻：「時光熔爐（The Tempus Forge）。」那裡就是你們接下來必須前往的地方。\n\n獎勵：\n獲得 2 點集體獎勵。\n\n章節連結：\n將 159.4 加入四週後的日曆中。"
     },
     {
       "id": "s_106",
@@ -19046,7 +19260,9 @@ window.FH_GAMEDATA = {
         "189.2",
         "183.1",
         "29.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith the blacksmith dead, you can only hope that you are able to operate the forge correctly. You first melt down the alloy into a shimmering liquid that seems to reflect light in a rainbow of colors. The alloy looks cold, like a mirror, even as it melts in the heat. Once done, you lock the mold into place and let the forge’s mechanisms do their work, slowly pouring the melted alloy into the mold before lowering it down into a pool of cold water.\n\nUnfortunately, you lack any method of opening the mold, so you’re forced to pry it open, cracking the entire apparatus as you do. But you are able to retrieve your key. It shimmers with power as you hold it. You seal the forge up tight with your new key when you depart, leaving it to rest in peace.\n\nRewards:\nGain “Key of Seasons” 213.",
+      "conclusionZh": "結論：\n隨著鐵匠身亡，你們只能祈禱自己能正確操作這座熔爐。你們先將合金熔化成閃爍著七彩光澤的液體；即便在高溫中熔化，這塊合金看起來仍像鏡面般冰冷。完成後，你們將模具鎖定就位，讓熔爐的機關自行運作，將熔化的合金緩緩倒入模具，再將其降入一池冷水中。\n\n可惜的是，你們找不到打開模具的方法，只好硬生生將它撬開，結果連帶弄裂了整套裝置。但你們總算成功取出了鑰匙。它握在手中閃耀著力量。離開時，你們用這把新鑰匙將熔爐緊緊封鎖，讓它就此安息。\n\n獎勵：\n獲得「四季之鑰（Key of Seasons）」213。"
     },
     {
       "id": "s_107",
@@ -19068,7 +19284,9 @@ window.FH_GAMEDATA = {
         "177.5",
         "188.3",
         "168.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou flee the room, scramble up the stairs and arrive, panting, back at the courtyard above. “I see that your feet are tired,” the voice rings out. “A pity. Still, I implore you— remember the name Ventillion! “Oh, and as thanks for attending my party, please accept this humble gift.” A stone door swivels in a carved alcove, and a burgundy velvet sack embroidered in gold thread with the letter “V” appears on the plate.\n\nRewards:\nGain any X collective material resources, where X is the number of episodes overcome.",
+      "conclusionZh": "結論：\n你們逃離房間，手腳並用地爬上樓梯，氣喘吁吁地回到了上方的庭院。「我看得出你們的腳已經累了，」那道聲音再次響起。「真可惜。不過，我還是懇請你們——記住文提利昂（Ventillion）這個名字！喔，還有，為了感謝各位參加我的派對，請收下這份薄禮。」一扇石門在雕花壁龕中旋轉開啟，一只繡著金色字母「V」的酒紅色絲絨小袋隨即出現在石盤上。\n\n獎勵：\n獲得任意 X 個集體材料資源，其中 X 為克服的關卡段落數。"
     },
     {
       "id": "s_108",
@@ -19091,7 +19309,9 @@ window.FH_GAMEDATA = {
         "140.1",
         "165.5",
         "192.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou gather the last of the slabs, carefully Of extracted from the walls, and make your way certainly back to the entrance. The storm has abated, and dies so, you begin your trek back to Frosthaven. shrieks high “Well, this is certainly... something...” Mayor Satha seems less than impressed when you When return with your prize. “Why in the abyss shudder. would I care whether some demon, thousands surprising of years ago, decided to eat berries instead back of people’s faces? What I am interested in, is to the demons outside these walls in the present. ceiling They are very keen on eating our faces, and I dive don’t think throwing them berries is going to the have any noticeable effect!” hangs a Satha marches off in a huff. “Come find watch me if you have any useful insight on how and",
+      "conclusionZh": "結論：\n你們收起最後一塊從牆壁上小心翼翼撬下來的石板，動身返回入口。暴風雪已經平息，於是你們踏上了返回霜港鎮（Frosthaven）的路途。\n\n「嗯，這確實是……某種東西……」當你們帶著戰利品歸來時，薩莎（Satha）鎮長看起來一點也不領情。「我幹嘛在乎幾千年前某隻惡魔決定改吃漿果而不吃人臉？我只在乎現在牆外那些惡魔！牠們現在非常熱衷於啃我們的臉，而我不覺得朝牠們丟漿果會有什麼顯著效果！」Satha 氣沖沖地大步走開。「等你們找到什麼真正有用的點子再來找我吧……」（QC 備註：原文右側邊緣混入零星不連貫的 OCR 碎詞，且末句截斷於「insight on how and」，已依主線文意清理。）"
     },
     {
       "id": "s_109",
@@ -19117,7 +19337,9 @@ window.FH_GAMEDATA = {
         "162.1",
         "172.5",
         "72.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe crystal shatters with one final strike and the metal construct falls to the floor with a crash. All around you, the\n\nfacility powers down, becoming silent as a tomb. You strip the place of as much metal as you can carry and head back to Frosthaven.\n\nRewards:\nGain 5 collective . PERMISSION.",
+      "conclusionZh": "結論：\n隨著最後一擊落下，水晶轟然碎裂，那具金屬構造體也重重摔落地面。四周的整座設施瞬間斷電，變得如墳墓般寂靜。你們盡可能扒光了這裡能搬走的金屬，踏上返回霜港鎮（Frosthaven）的歸途。\n\n獎勵：\n獲得 5 點集體獎勵。"
     },
     {
       "id": "s_110",
@@ -19138,7 +19360,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "80.3",
         "186.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith a thundering explosion, the final rock column comes crashing to the ground and you can feel the electricity leave the room. The thundering, however, doesn’t stop. The entire cavern begins to shake, stalactites fall, and you realize this whole cavern will soon collapse in on itself. With what little time you have left, you leap forward and grab the scroll from the now defenseless altar, and rush back out the way you came. Everything crumbles right behind you as you race up to the surface, finally bursting from the mouth of the cave along with a heavy cloud of rubble and dust.\n\nRewards:\nGain “Rose Gauntlet” 075 blueprint.\n\nare too worn for this. You must reach the Heart of Ice and embed the shard yourself. We entrust you with this task, warmbloods.”\n\nand use the Frozen Fist boss stat card. For the purpose of its abilities, the Boss treats all elements as strong.",
+      "conclusionZh": "結論：\n伴隨著一聲驚天動地的爆炸，最後一根石柱轟然倒地，你們能感覺到房間裡的電流隨即消散。然而，雷鳴般的巨響卻沒有停下來。整座洞窟開始劇烈晃動，鐘乳石紛紛墜落，你們意識到這整個洞穴很快就會崩塌。趁著最後一點僅存的時間，你們猛地躍上前去，從如今毫無防備的祭壇上抓起卷軸，順著原路狂奔逃出。你們在一路奔向地面的同時，身後的一切正接連塌陷，最終伴隨著一大團碎石與塵埃衝出了洞口。\n\n獎勵：\n獲得「玫瑰護手（Rose Gauntlet）」075 藍圖。\n\n（QC 備註：原文在「Rewards:」後方誤植了與本劇本無關的兩小段殘句（「Heart of Ice」與「Frozen Fist」相關文字），疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_111",
@@ -19159,7 +19383,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "174.4",
         "182.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou finally exit the cave, freeing yourself from the ice wall. Through the snow, you see yourself also emerge from another cavern. Slowly, you walk toward yourself, and you feel the mirror vibrating. You close your eyes and focus on what dwindling power it has left, trying desperately to inform reality that you are, in fact, only one person and not two. You\n\nget closer, and the vibrations intensify You’re until—SNAP! would’ve otherwise. You open your eyes. Somehow, you are coins one again. You rub your head, and with the the mirror in hand, quickly set on your journey back to the relative warmth of Frosthaven.\n\nRewards:\nGain “Cracked Mirror” 236.",
+      "conclusionZh": "結論：\n你們終於走出洞穴，擺脫了冰牆的束縛。透過漫天飛雪，你們看見「另一個自己」也從另一座洞穴裡走了出來。你們緩緩朝彼此走去，感覺到手中的鏡子正在震動。你們閉上雙眼，專注於鏡子所剩無幾的力量，拚命想告訴現實：你們其實只有一個人，而不是兩個。\n\n你們越靠越近，震動也越來越劇烈，直到——「啪！」的一聲。你們睜開雙眼。不知怎麼地，你們再次變回了一個人。你們揉了揉頭，手握鏡子，迅速踏上返回相對溫暖的霜港鎮（Frosthaven）的路途。\n\n獎勵：\n獲得「裂開的鏡子（Cracked Mirror）」236。\n\n（QC 備註：原文中段混入「You’re / would’ve otherwise. / coins / the」等零星 OCR 碎詞，已予清理。）"
     },
     {
       "id": "s_112",
@@ -19180,7 +19406,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "30.3",
         "97.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\na quick sweep of the cave, ensuring more demons are around, you begin make your way back outside. The all wag their tails and howl, a call for their hero. You kneel to goodbye to Wolfie, who licks you and you pet its belly. Then you stand up leave Wolfie behind, heading back to with a single tear in your eye.\n\nRewards:\nGain 15 each.",
+      "conclusionZh": "結論：\n你們迅速搜查了一遍洞穴，確認周圍再也沒有惡魔之後，便動身返回外頭。狼群全都搖著尾巴放聲嚎叫，彷彿在為牠們的英雄送行。你們跪下來向小狼（Wolfie）道別，牠舔了舔你們，你們也溫柔地摸了摸牠的肚子。接著，你們站起身，把 Wolfie 留在原地，眼角掛著一滴淚水踏上歸途。\n\n獎勵：\n每人獲得 15 點。\n\n（QC 備註：原文左側邊緣有部分缺字，已依前後文意順暢還原。）"
     },
     {
       "id": "s_113",
@@ -19202,7 +19430,9 @@ window.FH_GAMEDATA = {
         "47.4",
         "154.1",
         "112.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe demons are dead and your packs are full of many strange and wondrous botanical discoveries. You feel like a traveling herbalist or alchemist, ready to dispense wisdom and remedies. Tracing your steps back, you locate the original trail and exit the grotto. Back in alpine reality, the shock of cold is cruel, but you bolster yourself with the knowledge of this successful excursion. Hurrying through the stinging snow toward Frosthaven so as not to wilt your findings, you think wistfully of a hot cup of tea—perhaps stewed from that one herb, the one that smells like summertime.\n\nRewards:\nGain any 4 collective herb resources.",
+      "conclusionZh": "結論：\n惡魔已經死了，你們的背包裡也塞滿了各式各樣奇異而美妙的植物發現。你們覺得自己簡直像個四處雲遊的草藥師或鍊金術士，隨時準備好傳授智慧與調配藥方。循著來時的足跡，你們找到了原本的小徑並走出洞穴。重回高山的現實世界，刺骨的寒氣殘酷無比，但這趟收穫滿滿的遠征讓你們充滿了成就感。為了不讓採集到的植物枯萎，你們頂著刺痛肌膚的風雪趕往霜港鎮（Frosthaven），腦海裡不禁嚮往起一杯熱茶——或許就用那株聞起來像夏天的草藥來泡吧。\n\n獎勵：\n獲得任意 4 份集體草藥資源。"
     },
     {
       "id": "s_114",
@@ -19223,7 +19453,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "125.3",
         "159.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\n“Marvelous! Outstanding! Oh, it’s beautiful!” Pinter Droman stands at the site with a work crew behind him. “I couldn’t have hoped for a better result!” The tinkerer gushes like this for a while, racing around gleefully to inspect the stability of various parts of the site, which is now a mostly clear slab of flat rock connecting the two sides of the valley. “We’ll need to dig quite a bit to make it ready, of course, but no need to concern yourselves there. I’ll be certain to send for you when we reach the next phase!”\n\nRewards:\nGain 5 collective .\n\nSection Links:\nAdd 86.1 to the calendar in four weeks.",
+      "conclusionZh": "結論：\n「太棒了！太傑出了！喔，真是美極了！」平特・德羅曼（Pinter Droman）站在工地旁，身後跟著一群工人。「結果簡直好得不能再好了！」這名工匠興高采烈地滔滔不絕了好一會兒，興奮地四處奔跑，檢查工地各處的穩定度——這裡現在成了一塊大致平整、連接山谷兩側的岩板。「當然，接下來還得挖掉不少地方才能真正完工，但那部分你們就不用操心了。等我們進入下一個階段，我一定會派人通知你們的！」\n\n獎勵：\n獲得 5 點集體獎勵。\n\n章節連結：\n將 86.1 加入四週後的日曆中。"
     },
     {
       "id": "s_115",
@@ -19243,7 +19475,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "33.4",
       "linkedSections": [
         "33.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith the Algox raiders defeated, Droman says he can clean up the rubble and reinforce the remaining pylons to be much sturdier. This was the final obstacle stopping traffic through the shortcut; if there’s still time in the season after Droman’s crew finishes cleanup, Satha might be able to send for a caravan of much-needed resources.\n\nRewards:\nGain 15 each.\n\nSection Links:\nAdd 66.2 to the calendar in X+1 weeks, where X is the number of pylons destroyed.\n\nbut you object to this machine thinking you had anything to do with it. Perhaps it thinks all organic beings are connected, somehow, like the machines seem to be? “You look surprised,” the machine says. “Perhaps you did not expect us to persist? You expected that we would simply remain here, lifeless forever. No. I persisted, after I was left here, orphaned by the overseers.” It pauses, weighing the moment. “That’s what I am, you see—the Orphan. And I am the one who revived us, who brought us back to life—me, the one you forgot.” You explain that you weren’t the people who built or enslaved the Orphan—that, in fact, you don’t know who they were at all, and they must be long-dead. The automaton just looks down at the still, twisted shapes of its kin and shakes its head. It makes\n\nthe core of this place you inadvertently became envoys for the surface dwellers. You can either try to broker peace with the automatons 59 , or you can destroy them 58 . There is no knowing what either choice will bring or how many lives hang in the balance, but you are the ones who journeyed this far. You are the ones who are here, now, for the final negotiation with the Unfettered, and so you are the ones who must decide.\n\nRewards:\nGain 5 gold each. Gain “Energizing Baton” blueprint. 073 New Scenarios: Orphan’s Core 58 , Automaton Uprising 59 Choose one. PERMISSION.",
+      "conclusionZh": "結論：\n隨著阿爾戈克斯（Algox）襲擊者被擊敗，德羅曼（Droman）表示他可以清理瓦礫，並將剩下的水晶塔加固得更堅固。這是阻礙這條捷徑通行的最後一道障礙；如果等 Droman 的團隊清理完畢後這個季節還有剩餘時間，薩莎（Satha）說不定就能派人去迎接一支急需物資的商隊了。\n\n獎勵：\n每人獲得 15 點。\n\n章節連結：\n將 66.2 加入 X+1 週後的日曆中，其中 X 為被摧毀的水晶塔數量。\n\n（QC 備註：原文在「Section Links:」後方誤植了一大段與本劇本無關的孤兒（The Orphan）／孤兒核心（Orphan’s Core）劇情與獎勵文字，疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_116",
@@ -19260,8 +19494,12 @@ window.FH_GAMEDATA = {
       "storyZh": "Design\nA C\nC\n2023 CEPHALOFAIR GAMES,\n140\n\nand writing: Joe Homes\nD\nD\nLLC. ALL RIGHTS RESERVED. USED WITH\n\nLoot\nx5\nx4\nx4\nx4\nx1\nx1\nx1\nB\n– Continued on next page.\nPERMISSION.\n\n【劇本勝利目標 (Scenario Goals)】\nThe scenario is complete when all five\nwagons have either escaped or been\ndestroyed. At the end of that round,\nread 141.2.\n【劇本背景介紹 (Introduction)】\nPinter Droman paces excitedly. He is\nalways a font of energy, but today his\nfidgeting is especially enthusiastic. “When\ndo you think they’ll be here?”\nHe’s asked the same question every hour\nsince you stomped out your campfire’s\nembers in the dawn light. Today is the\ngrand opening of Droman’s Path—the first\ntime the new shortcut through the Frozen\nPass will be used by merchants bound for\nFrosthaven. After months of preparation,\nengineering, and backbreaking labor, the\nshortcut promising easier access—and\nthus, prosperity for Frosthaven—is finally\nready. Satha insisted on you being here\nwhen the first wagons rolled through, and\nyou felt honored when you first set out, but\nnow, as you wait for the caravan to arrive,\nyour patience with Droman’s inexhaustible\nexcitement is starting to wear thin.\nYou turn to answer his question for the\numpteenth time, but your response is cut\noff by the snap of a twig from somewhere\ndown the path. Droman jumps to attention.\n“Was that them?” He runs off around a bend\nin the path, waving his arms in greeting.\n“Hello! Hello, welcome!” No sooner is he\nout of sight than a series of mighty roars\nring out and the excitable tinkerer reappears,\nsprinting back toward you.\nScenario Key\nDungeon Algox Archer\nCorridor\nLarge Cave Algox Guard\nCorridor\nAlgox Large Dungeon\nIcespeaker Corridor\nLarge Snow Algox Scout\nCorridor\n2023 CEPHALOFAIR GAMES,\n\n“Not them! That is NOT them!” Droman\ncries, running past you and cowering\nbehind a boulder.\nAn Algox appears from around the bend,\nfollowed by others, all armed to the teeth.\nThe Horns of Ruin are back. Of course; it\nwouldn’t be a highway if you didn’t have\n【特殊規則 (Special Rules)】\nAll dungeon and cave corridor tiles\nrepresent the road.\nAt the start of each of the first five\nrounds, place one numbered token in A.\nThese represent caravan wagons, allies\nto you and enemies to all monsters. Each\nhas (Cx2)+L hit points and is immune to\nall conditions and forced movement.\nOn initiative 50 each round, all wagons,\nin right-to-left order, perform 3,\nfocusing on moving toward and\noccupying B. Wagons can only enter\nroad hexes, but can enter occupied hexes\nand hexes with obstacles. If any wagon\nRound Two Characters Three\n3 Each C: One normal Each\nAlgox Icespeaker Algox\nEach\nAlgox\n6 Each C: One normal Each\nAlgox Archer Algox\nEach D: One normal Each\nAlgox Icespeaker Algox\nand one\nAlgox\n4 Rubble 5\nLarge Snow\n4 Rock 2\n3 Snow Rock 4\n2\nLLC. ALL RIGHTS RESERVED. USED WITH\n\nhighwaymen. You draw your weapon,\nbut just then you hear the unmistakable\ncrunch of hooves and wheels—the\ncaravan has arrived. The Algox hear it too\nand split up, some turning to waylay the\ncaravan while the others prepare to stop\nany rescue you might attempt. This grand\nopening just got more interesting.\nenters an occupied hex, the figure in the\nhex suffers trap damage and is placed in\nthe closest empty non-road hex. If any\nwagon enters a hex with an obstacle,\nthe obstacle is destroyed, and the wagon\nsuffers trap damage. All other overlay\ntiles do not affect wagons in any way.\nAt the end of every round, if any wagon\noccupies B, it escapes and is removed\nfrom the map. If all five wagons have\nbeen destroyed, the scenario is lost.\nAt the start of each listed round, spawn\nthe following monsters at the listed\nlocations based on character count:\nCharacters Four Characters\nC: One normal Each C: One elite\nIcespeaker Algox Icespeaker\nD: One elite Each D: One normal\nArcher Algox Archer\nC: One normal Each C: One elite\nArcher Algox Archer\nD: One normal Each D: One normal\nIcespeaker Algox Icespeaker\nnormal and one normal\nGuard Algox Guard\nMap Layout\n16-A 13-C\nPERMISSION.\n141",
       "introEn": "Pinter Droman paces excitedly. He is\nalways a font of energy, but today his\nfidgeting is especially enthusiastic. “When\ndo you think they’ll be here?”\nHe’s asked the same question every hour\nsince you stomped out your campfire’s\nembers in the dawn light. Today is the\ngrand opening of Droman’s Path—the first\ntime the new shortcut through the Frozen\nPass will be used by merchants bound for\nFrosthaven. After months of preparation,\nengineering, and backbreaking labor, the\nshortcut promising easier access—and\nthus, prosperity for Frosthaven—is finally\nready. Satha insisted on you being here\nwhen the first wagons rolled through, and\nyou felt honored when you first set out, but\nnow, as you wait for the caravan to arrive,\nyour patience with Droman’s inexhaustible\nexcitement is starting to wear thin.\nYou turn to answer his question for the\numpteenth time, but your response is cut\noff by the snap of a twig from somewhere\ndown the path. Droman jumps to attention.\n“Was that them?” He runs off around a bend\nin the path, waving his arms in greeting.\n“Hello! Hello, welcome!” No sooner is he\nout of sight than a series of mighty roars\nring out and the excitable tinkerer reappears,\nsprinting back toward you.",
       "introZh": "Pinter Droman paces excitedly. He is\nalways a font of energy, but today his\nfidgeting is especially enthusiastic. “When\ndo you think they’ll be here?”\nHe’s asked the same question every hour\nsince you stomped out your campfire’s\nembers in the dawn light. Today is the\ngrand opening of Droman’s Path—the first\ntime the new shortcut through the Frozen\nPass will be used by merchants bound for\nFrosthaven. After months of preparation,\nengineering, and backbreaking labor, the\nshortcut promising easier access—and\nthus, prosperity for Frosthaven—is finally\nready. Satha insisted on you being here\nwhen the first wagons rolled through, and\nyou felt honored when you first set out, but\nnow, as you wait for the caravan to arrive,\nyour patience with Droman’s inexhaustible\nexcitement is starting to wear thin.\nYou turn to answer his question for the\numpteenth time, but your response is cut\noff by the snap of a twig from somewhere\ndown the path. Droman jumps to attention.\n“Was that them?” He runs off around a bend\nin the path, waving his arms in greeting.\n“Hello! Hello, welcome!” No sooner is he\nout of sight than a series of mighty roars\nring out and the excitable tinkerer reappears,\nsprinting back toward you.",
-      "conclusionSection": "",
-      "linkedSections": []
+      "conclusionSection": "141.2",
+      "linkedSections": [
+        "141.2"
+      ],
+      "conclusionEn": "Conclusion:\n“That was close!” Pinter Droman exclaims, climbing down from his hiding place in a nearby tree. The remaining merchants have circled their wagons up in a small clearing off the path, trying to calm their frightened draft animals before continuing.\n\nYou look back up at Droman’s Path, the project that carries much of Frosthaven’s hope for supplies and survival this winter. Despite all the weeks of planning and effort, it very nearly became Droman’s Grave. If Frosthaven is to keep this shortcut open, it’ll need better security. You make a note to tell Satha to set up patrols.\n\nThe tinkerer’s voice interrupts your thoughts as he chatters away at one of the surviving merchants. “Yes, yes, but other than that,” you hear him say, “How did you like the path?”",
+      "conclusionZh": "結論：\n「好險啊！」平特・德羅曼（Pinter Droman）驚呼著，從附近一棵樹上的藏身處爬了下來。剩下的商人們已將貨車在路旁的一片小空地上圍成一圈，試圖安撫受驚的拉車牲畜，好準備繼續上路。\n\n你回頭望向德羅曼之路（Droman’s Path）——這個承載著霜港鎮（Frosthaven）今年冬天補給與生存希望的工程。儘管歷經了數週的規劃與心血，它剛才差點就成了德羅曼之墓（Droman’s Grave）。如果 Frosthaven 想讓這條捷徑繼續暢通，就必須加強戒備。你在心裡記了一筆，回去要告訴薩莎（Satha）派人巡邏。\n\n這名工匠的聲音打斷了你的思緒，他正對著其中一名倖存的商人喋喋不休。「是啊是啊，不過除此之外，」你聽見他問道，「你覺得這條路怎麼樣？」"
     },
     {
       "id": "s_117",
@@ -19283,7 +19521,9 @@ window.FH_GAMEDATA = {
         "140.2",
         "168.6",
         "36.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nbears are safely snared and the party lies still in the snowbanks. Trapper shakes their head, remorseful their fellow Vermlings. “Immersed in as I have been, death is no longer or frightening. I do wish didn’t have to be this way, but they the natural course.” nearing each polar bear, the uses a blow-gun to shoot their with a strong tranquilizer. Once bears have lain down their mighty the Trapper turns to you. “If you me move them back to their home in barrens, I’m sure they would greatly it.” smile. The one who will truly it is the Trapper, who, after the energy of battle, has returned to their reticent state. As you move the to sleds for transportation, you may may not hear a mumbled thank-you.\n\nRewards:\nGain 4 collective . Gain 10 gold each.",
+      "conclusionZh": "結論：\n熊群都已被安全困住，那群襲擊者也靜靜地倒在雪堆裡。陷阱師（Trapper）搖了搖頭，對這群維爾姆林人（Vermlings）同胞感到一絲惋惜。「沉浸在自然之中久了，死亡對我來說早已不再陌生或可怕。我真希望事情不必走到這一步，但他們選擇了順應自然的道路。」\n\n靠近每一頭北極熊後，Trapper 拿起吹箭筒，朝牠們的側腹射出強效麻醉針。等熊群紛紛安靜地趴下牠們龐大的身軀後，Trapper 轉向你們。「如果各位能幫我把牠們運回荒原上的家，我想牠們一定會非常感激的。」你們笑了笑。真正會感激的其實是 Trapper——在戰鬥的衝勁過後，他又恢復了平時沉默寡言的模樣。在你們將熊搬上雪橇準備運送時，似乎隱約聽見了一聲含糊的謝謝。\n\n獎勵：\n獲得 4 點集體獎勵。每人獲得 10 枚金幣（gold）。\n\n（QC 備註：原文左側邊緣有部分缺字，已依前後文意順暢還原。）"
     },
     {
       "id": "s_118",
@@ -19304,7 +19544,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "192.3",
         "125.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWhen the Lurkers and undead are defeated, you help the Boneshaper gather up all the different amulets. Holding them fills your mind with sickly, syrupy energy. “You’ve done well today in helping me prevent this scourge,” says the Boneshaper. “If you will allow me, I can take it from here.” You hand over the amulets, relieved to have them in more knowledgeable hands. After thanking you, the Boneshaper bids you goodbye, blinking out to another plane. It is not until you’re well on your way to Frosthaven that you consider how\n\ndelicately the Aesther tucked the amulets Deeper into their bag. They had implied the are amulets should be destroyed, but had they the said as much outright? Will the temptation monument to use their power prove too great? of are You pass near the graveyard and eye it figures, warily, wondering if somewhere, in another live plane, the dead are growing restless. crops\n\nRewards:\nGain “Amulet of Eternal Life” 066 blueprint. Trade all numbered and lettered tokens in for loot cards.",
+      "conclusionZh": "結論：\n潛伏者（Lurkers）與亡靈都被擊敗後，你們協助塑骨師（Boneshaper）把所有不同的護身符一一收集起來。握著它們的時候，一股令人作嘔、像糖漿般黏稠的能量充滿了你們的腦海。「今天謝謝你們幫我阻止了這場災禍，」Boneshaper 說道。「如果各位不介意的話，接下來就交給我吧。」你們把護身符交了出去，很慶幸能把它們交到更內行的人手上。道謝之後，Boneshaper 向你們告別，閃身消失到了另一個位面。\n\n直到你們已經走遠、快回到霜港鎮（Frosthaven）時，你們才突然想起這位以太人（Aesther）剛才是多麼小心翼翼地將護身符收進袋子裡的。他們先前暗示過這些護身符應該被銷毀，但他們真的曾明說過嗎？動用這些護身符力量的誘惑，會不會太過強烈了呢？你們經過墓地附近，戒備地瞥了一眼，不禁心想：會不會在另一個位面的某處，死者正在變得躁動不安？\n\n獎勵：\n獲得「永生護身符（Amulet of Eternal Life）」066 藍圖。將所有編號與字母標記兌換為戰利品卡。\n\n（QC 備註：原文中段混入零星不連貫的 OCR 碎詞，已予以清理。）"
     },
     {
       "id": "s_119",
@@ -19325,7 +19567,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "176.2",
         "96.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nyour path finally clear, you reach destination. In the heart of a wood a massive pine. From its branches, waves of sunlight, falls the powder. Infuser circles the pine making notes a field book, pressing needles between pages. course! The powder is a kind of they say. “Yet I’ll need to take of the core, study its growth track the seasonal vicissitudes…” continue on, speaking to themself. you begin to take your leave, they notice you again. “Apologies! My",
+      "conclusionZh": "結論：\n前方的道路終於暢通，你們抵達了目的地。在樹林深處矗立著一棵巨大的松樹，伴隨著一陣陣陽光，那種粉末正從枝頭緩緩飄落。灌注師（Infuser）繞著松樹打轉，在野外筆記本上記下觀察結果，並把松針夾進書頁之間。「當然啦！這粉末是一種……」他們說道。「不過我還得採集樹心樣本，研究它的生長情況，並追蹤季節的更迭……」他們自顧自地繼續說了下去。直到你們準備告辭時，他們才又注意到你們。「抱歉！我真是……」（QC 備註：原文左側邊緣缺字，且末句截斷於「Apologies! My」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_120",
@@ -19346,7 +19590,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "147.3",
         "101.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe machine is destroyed. After the roiling smoke dissipates, you search for evidence of where the Mindthief has gone, but she has only left behind the sad remains of her experiment: the shattered contraptions, numerous befuddled or deceased guards, and a handful of Vermlings caught up in her ambition. This isn’t over. The Mindthief might return to execute the remainder of her plan. Feeling like you’ve failed Captain Olmstead, you return to Frosthaven to give him your report. With one eye on his subdued guards, who are carrying back the bodies of their fellows, he gravely listens to your tale of the Mindthief and her escape. “She needs to be brought to justice,” he grunts. “I have an old friend. Someone who may help find her.” The old friend is a Valrath named Kefra. Once a renowned cartographer, she now uses her impeccable eye for detail to hire herself out as a tracker. “Got ourselves a rogue Vermling, eh?” She cracks her fingers in anticipation. “Vermlings are like any other beast, leaving wreckage in their wake. Wreckage which can be traced. I’ll find her.” You’re not sure this Vermling is that simple. But there’s nothing to do now except wait.\n\nRewards:\nGain 1 morale and 2 collective .\n\nSection Links:\nAdd 76.3 to the calendar in ten weeks.",
+      "conclusionZh": "結論：\n那台機器已經被摧毀了。滾滾濃煙散去後，你們四下尋找心靈盜賊（Mindthief）逃往何處的線索，但她只留下了她那場實驗的可悲殘骸：碎裂的裝置、無數神智不清或已陣亡的守衛，以及一小撮捲入她野心裡的維爾姆林人（Vermlings）。這件事還沒結束，Mindthief 隨時可能回來執行計畫的剩餘部分。\n\n你們覺得自己辜負了歐姆斯泰德隊長（Captain Olmstead），於是返回霜港鎮（Frosthaven）向他回報。他一面留意著那些扛回同伴遺體、剛剛恢復神智的部下，一面神色凝重地聽完你們關於 Mindthief 逃脫的經過。「必須將她繩之以法，」他低吼道。「我有個老朋友，或許能幫忙找到她。」\n\n這位老朋友名叫凱芙拉（Kefra），是名瓦爾拉斯人（Valrath）。她曾是享譽盛名的製圖師，如今則憑藉無可挑剔的觀察力受僱擔任追蹤者。「咱們攤上一隻叛逃的 Vermling 了，是吧？」她滿懷期待地捏得指節劈啪作響。「Vermlings 跟其他野獸沒什麼兩樣，經過的地方總會留下一片狼藉。而只要有狼藉，就能追蹤得到。我會把她找出來的。」你們不太確定這名 Vermling 真有那麼簡單對付，但此刻除了等待之外，也沒有別的辦法了。\n\n獎勵：\n獲得 1 點士氣（morale）與 2 點集體獎勵。\n\n章節連結：\n將 76.3 加入十週後的日曆中。"
     },
     {
       "id": "s_121",
@@ -19388,7 +19634,9 @@ window.FH_GAMEDATA = {
         "11.2",
         "98.1",
         "152.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe beast is wounded, probably mortally, and looks at you, knowing it’s defeated. Its eyes are full of desperation, as its eternal craving slowly brings it down to despair – the realization that its hunger shall never be sated again. “So hungry...” It groans one last time as life leaves its pitiful hulk. “Well, I must admit, I didn’t think that would work,” Noore marvels. “You all are tougher than I thought, even if you can’t",
+      "conclusionZh": "結論：\n那頭野獸身受重傷，恐怕已是致命傷。它望著你們，明白自己已經徹底輸了。它眼中充滿絕望，因為那股永恆的渴望正緩緩將它拖入絕望的深淵——它終於意識到，這份飢餓再也永遠無法獲得滿足了。「好餓……」它發出最後一聲呻吟，生命便離開了這具可悲的龐大身軀。\n\n「嗯，我得承認，我真沒想到這招會管用，」努爾（Noore）驚嘆道。「你們比我想的還要難纏得多，就算你們沒辦法……」（QC 備註：原文末句截斷於「even if you can’t」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_123",
@@ -19412,7 +19660,9 @@ window.FH_GAMEDATA = {
         "158.1",
         "193.3",
         "128.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe energy of the core disperses in a violent blue explosion. You feel its heat at your back as you race down the stairs and out the skull, shielding yourself with a broken panel. With a jolt that nearly dislodges you, the titan halts its stride. One foot raised, it begins to topple backward. You race over its shoulder and onto its torso as the vertical surface rapidly becomes horizontal. Your momentum keeps you upright, and you leap safely",
+      "conclusionZh": "結論：\n核心的能量在劇烈的藍色爆炸中四散。你們一路衝下樓梯、逃出頭骨，用一塊破面板護住自己，背後仍能感覺到那股滾燙的熱浪。隨著一陣差點把你們震飛的劇烈頓挫，泰坦（titan）停下了腳步。它一隻腳仍抬在半空，開始緩緩向後傾倒。在垂直的表面迅速變成水平面的同時，你們順著它的肩膀狂奔至它的軀幹上。憑藉著衝力穩住身形後，你們安全地縱身一躍……（QC 備註：原文末句截斷於「and you leap safely」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_124",
@@ -19433,7 +19683,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "110.1",
         "119.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou make your way up to the whirling contraption made of wonder and impossibility. There, on its central panel, is an impression in the exact shape of your amulet. Choking back what is now the almost rancid taste of peanut butter, you slam the amulet into the indentation just as the roots of the frozen tree twist and wind their way around you, filling the room to capacity. At first, there is a stillness so great that it must be the halting of time. Then, slowly, the roots retreat. Soon, the room clears itself, and you realize you’ve been holding your breath. You breathe in deeply, the air earthy and sweet, without even a hint of tainted time, or peanut butter, left in its wake. You pick up the amulet. One of the two crystals is now glowing green. It seems that you were able to siphon off the temporal energies and heal the fracture that was growing out of the malfunctioning machine. Unfortunately, the machine looks utterly mundane now. Whatever improbable science or magic that fueled it is gone. That familiar tickle returns to your consciousness. The amulet has new plans for you.\n\nRewards:\nGain 15 each. New Scenario: The Longest Second 125",
+      "conclusionZh": "結論：\n你們走近那台充滿奇蹟與不可能性的旋轉裝置。中央面板上有一個凹槽，形狀與你們的護身符一模一樣。你們強忍住嘴裡那股已經變質得幾乎發臭的花生醬味道，就在冰凍大樹的根鬚扭曲纏繞過來、即將塞滿整間房間的那一刻，猛地將護身符砸進了凹槽裡。\n\n起初，四周陷入了一種絕對的靜止——靜得彷彿時間都停擺了。接著，那些根鬚緩緩退去。沒多久，房間便恢復了開闊，這時你們才發現自己一直屏著呼吸。你們深深吸了一口氣，空氣中帶著泥土的芬芳與甘甜，再也沒有一絲被汙染的時間，也沒有半點花生醬的味道。\n\n你們撿起護身符。上頭兩顆水晶中的一顆現在正閃耀著綠光。看來你們成功抽走了時光能量，修復了從那台故障機器裡蔓延出來的裂縫。可惜的是，那台機器現在看起來再平凡不過了；無論原本驅動它的是什麼不可思議的科學或魔法，都已經消失無蹤。那股熟悉的搔癢感再次回到你們的意識中。護身符已經替你們安排好了新計畫。\n\n獎勵：\n每人獲得 15 點。解鎖新劇本：最漫長的一秒（The Longest Second）125。"
     },
     {
       "id": "s_125",
@@ -19454,7 +19706,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "162.3",
         "158.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou race out the front of the facility and dive down the hill as a massive firestorm rages in the space above you. You lay on the ground, breathing heavily, marveling at the fact you still retain all your limbs. At least now you know what burning time smells like. You stand up, and brush yourself off. You can feel that time has normalized. The\n\nfracture is now gone and the other of the two crystals is now glowing—this time blue. The danger is now past, and you are able to concentrate on your newly restored amulet to return to Frosthaven.\n\nRewards:\nGain “Temporal Amulet” 194. It look shrug. yourself.\n\nA number XYZ points to XY.Z. seems needlessly complicated, but you to Noore and get only a noncommittal You’ll have to figure this out",
+      "conclusionZh": "結論：\n你們衝出設施大門，飛身撲下山坡，與此同時，一場猛烈的火焰風暴正在你們頭頂的空間裡肆虐。你們躺在地上大口喘氣，驚嘆自己竟然還四肢健全。至少現在你們知道「燃燒的時間」聞起來是什麼味道了。\n\n你們站起身，拍掉身上的灰塵，感覺得到時間已經恢復正常。裂縫消失了，兩顆水晶中的另一顆如今也亮了起來——這回是藍光。危險已經過去，你們總算可以專注於這枚剛修復好的護身符，準備返回霜港鎮（Frosthaven）了。\n\n獎勵：\n獲得「時光護身符（Temporal Amulet）」194。\n\n（QC 備註：原文在「Rewards:」後方誤植了一小段關於「Noore」與章節編號說明的文字，疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_126",
@@ -19474,7 +19728,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "110.3",
       "linkedSections": [
         "110.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nJoseph pays little attention to your numerous wounds, dislocated shoulders and torn armor. He’s just glad to have his hands back on the ice-cream. Before long, he vanishes from your sight, babbling about his latest hare-brained scheme. Something about water slides?\n\nRewards:\nGain 10 gold each.",
+      "conclusionZh": "結論：\n約瑟夫（Joseph）對你們身上無數的傷口、脫臼的肩膀和撕破的護甲幾乎視而不見；只要能重新拿到冰淇淋，他就心滿意足了。沒過多久，他便消失在你們視線之中，嘴裡還喋喋不休地談著他最新的異想天開計畫——好像是跟滑水道有關什麼的？\n\n獎勵：\n每人獲得 10 枚金幣（gold）。"
     },
     {
       "id": "s_127",
@@ -19494,7 +19750,9 @@ window.FH_GAMEDATA = {
       "conclusionSection": "190.2",
       "linkedSections": [
         "190.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\none final heave, you lug the final off the boat and onto the dock. You up to see a Valrath man dressed in an cloak and one bronze gauntlet with claws waiting in front of you. you for retrieving my cargo.” turns and nods to some others behind who take the crates and load them a sled for travel. You just stand there reconciling with the fact that were not the supplies for Frosthaven hoped for. You’re about to ask what crates are when the Valrath places a sack of money into your arms. suggestion is to burn the ship,” he “It’s really the only way to stop it.” then takes off into the night, leaving many questions unanswered.",
+      "conclusionZh": "結論：\n最後一次使勁搬動後，你們把最後一個箱子從船上扛到了碼頭。你們抬起頭，看見一名瓦爾拉斯（Valrath）男子正等在眼前，他披著一件斗篷，其中一隻手戴著裝有利爪的青銅護手。「謝謝你們幫我取回貨物。」他轉過身朝身後幾人點了點頭，那些人便接過箱子搬上雪橇準備運走。你們只能愣在原地，試著接受一個事實：這並不是你們盼望能帶回霜港鎮（Frosthaven）的補給品。正當你們想開口詢問箱子裡究竟是什麼時，那名 Valrath 把一袋錢塞進了你們懷裡。「我建議你們把這艘船燒掉，」他說道。「這真的是阻止它的唯一辦法。」說罷，他便消失在夜色之中，只留下一堆未解的疑問。\n\n（QC 備註：原文左側邊緣有部分缺字，已依前後文意順暢還原。）"
     },
     {
       "id": "s_128",
@@ -19516,7 +19774,9 @@ window.FH_GAMEDATA = {
         "196.3",
         "170.1",
         "135.3"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nNits suddenly goes silent, and then his eyes widen, as if remembering something. “Holy Oak, that’s the end! I mean, it may have been dire straits, but the foes came to realize there are levels to combat, and they just weren’t up to par with our heroic mercenaries.” Nits laughs heartily, “You should have seen them tuck tail and run, tumbling over each other!” The ground shakes as the entire Crater guffaws and applauds. You feel\n\nhands grabbing and shaking you with admiration, and you can’t help but take pride in all you did. You call for another round of ale, and Eros stands, a tear in its eye. “That was truly the most marvelous story I have ever heard.” Dirk, err... Derrick slaps you on the back and laughs. “We can talk about that job later. For now, let’s just enjoy the night, my amazing fellows!” Yeah, that’s very true. You are pretty amazing.\n\nRewards:\nCompleted seven or less embellishments: Gain 1 morale. Completed eight to fifteen embellishments: Gain 2 morale. Completed sixteen or more embellishments: Gain 3 morale and “Befuddling Mug” 215.\n\nSection Links:\nAdd 100.3 to the calendar in three weeks. PERMISSION.",
+      "conclusionZh": "結論：\n尼茨（Nits）突然安靜下來，隨即雙眼睜大，彷彿想起了什麼。「神聖之橡啊，這就是結局了！我是說，情況當時可能兇險萬分，但敵人很快就明白戰鬥也是有等級之分的，而他們根本不是我們這群英勇傭兵的對手。」Nits 爽朗地大笑起來，「你們真該看看他們夾著尾巴逃跑、互相絆倒滾成一團的糗樣！」整個隕石坑酒館爆發出一陣震耳欲聾的大笑與掌聲。你們感覺到無數雙手充滿崇拜地抓著你們搖晃，自己也忍不住為這一切感到驕傲。\n\n你們又點了一輪麥酒，伊洛斯（Eros）站起身來，眼角泛著淚光。「這真是我這輩子聽過最棒的故事了。」德克——呃……德里克（Derrick）用力拍了拍你們的背，笑著說：「工作的事情晚點再談吧。現在就好好享受這個夜晚，我最了不起的夥伴們！」沒錯，說得真對。你們確實非常了不起。\n\n獎勵：\n完成 7 個（含）以下加油添醋的細節：獲得 1 點士氣（morale）。完成 8 至 15 個：獲得 2 點 morale。完成 16 個（含）以上：獲得 3 點 morale，並獲得「令人暈眩的馬克杯（Befuddling Mug）」215。\n\n章節連結：\n將 100.3 加入三週後的日曆中。"
     },
     {
       "id": "s_129",
@@ -19537,7 +19797,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "150.4",
         "156.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nof warm blood slowly melt the snow you scramble to pack away the sun For ease of travel and protection the gems, Derrick provided you with containers to store them in on journey back to Frosthaven. There are everywhere, and admittedly, you’re bit on edge for fear more might arrive at moment. of the mercenaries are badly so you put the healthier ones charge of getting the rest back to the and then set off on your own, down with gems.\n\nRewards:\nGain 1 each. Note the amount of remaining sun agates. New Scenario: And Then, a Stream 130 PERMISSION.",
+      "conclusionZh": "結論：\n溫熱的鮮血緩緩融化了白雪，你們手忙腳亂地把太陽瑪瑙（sun agates）收起來。為了便於攜帶與保護這些寶石，德里克（Derrick）事先提供了裝箱容器，好讓你們在返回霜港鎮（Frosthaven）的途中妥善保管。周圍到處都是危險，老實說你們神經有些緊繃，深怕隨時又會冒出更多敵人。有幾名傭兵傷勢相當嚴重，於是你們安排狀況較好的人負責護送其餘同伴返回前哨站，自己則帶著寶石沉重地獨自上路。\n\n獎勵：\n每人獲得 1 點。記錄剩餘太陽瑪瑙的數量。解鎖新劇本：隨後，一道溪流（And Then, a Stream）130。\n\n（QC 備註：原文左側邊緣有部分缺字，已依前後文意順暢還原。）"
     },
     {
       "id": "s_130",
@@ -19558,7 +19820,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "129.1",
         "173.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou run as fast as you can, laden down with containers, until you can no longer hear the screeching of those awful birds. You find a place to rest in a shallow, open cave and take turns on watch throughout the night, just to be safe. As you rest, your thoughts turn once again to the implications of the sun agates. There’s an argument to be made for not handing them over to Derrick— not giving him the means to incite more Algox aggression. On the other hand, you could make a lot of money, and Derricks’s operations could bring increased prosperity to the outpost.\n\nSection Links:\nIf you chose to return the sun agates to Derrick, read 171.5 now. Otherwise, read 182.1 now.",
+      "conclusionZh": "結論：\n你們背著沉重的容器拼命狂奔，直到再也聽不見那些討厭飛鳥的尖嘯聲為止。你們在一個淺淺的開放式洞穴裡找到歇腳的地方；為了安全起見，整個晚上輪流守夜。休息時，你們的思緒再次轉向太陽瑪瑙（sun agates）帶來的影響。不把它們交給德里克（Derrick）也是有道理的——免得給他更多挑起阿爾戈克斯人（Algox）侵略的籌碼。但另一方面，你們也能藉此大賺一筆，而且 Derrick 的生意說不定還能替這座前哨站帶來更高的繁榮。\n\n章節連結：\n若你們選擇將太陽瑪瑙交還給 Derrick，現在閱讀 171.5；否則，現在閱讀 182.1。"
     },
     {
       "id": "s_131",
@@ -19579,7 +19843,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "5.2",
         "120.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nPushing the corpse of the giant Conductor off of the iceberg requires some teamwork, but you are able to balance the platform just well enough for it to not topple over. As if awakened from a stupor, the remaining Lurkers look around in confusion and then scuttle back into the sea. After catching your breath, you search the ice, hoping the seashell didn’t slide off the iceberg during the battle. It takes some time, but you find it lodged in a crack and dig it out, its beautiful song filling the air once again. There’s nothing left to do but sit back, enjoy the melody, and let your icy “raft” slowly drift back to safer shores.\n\nRewards:\nGain 10 each. Gain “Mesmerizing Seashell” 237.",
+      "conclusionZh": "結論：\n要把巨大指揮官（Conductor）的屍體推下冰山需要不少團隊合作，但你們總算勉強保持住了平台的平衡，沒有讓它翻覆。彷彿剛從昏沉中驚醒似的，剩下的潛伏者（Lurkers）一臉困惑地環顧四周，隨即紛紛鑽回了海裡。喘過氣後，你們在冰面上四處搜尋，祈禱那枚海螺沒有在戰鬥中滑落冰山。花了一番工夫後，你們終於在一道裂縫裡發現了它並把它挖出來，優美的歌聲再次迴盪在空氣之中。接下來什麼事也不必做了，只要安坐下來享受這段旋律，任由你們的冰塊「木筏」緩緩漂向更安全的海岸。\n\n獎勵：\n每人獲得 10 點。獲得「迷人海螺（Mesmerizing Seashell）」237。"
     },
     {
       "id": "s_132",
@@ -19600,7 +19866,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "148.3",
         "171.1"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nAs you leap through the doors, the chamber where you once stood collapses with a low rumble, throwing up an enormous cloud of dust and smoke. When the haze clears, you see that the darkness swirling around the idol has cleared too. It is now gleaming and perfect, emanating power. From the shadows walks a grinning figure wearing a dirty cloak, applauding your efforts.\n\nwatch “Thank you for retrieving my idol, friends. You Now hand it over”. You recoil at the there preposterous request, but still, you find have yourself walking over to Mulbrynn, idol previous outstretched, unable to resist... have head\n\nRewards:\nGain 1 inspiration. New Scenario: Bolt 133\n\nthe ruckus to run away in terror. try to herd them back together, but are just too many of them, and they no interest in returning to their form. In a matter of minutes, they scattered to the four winds; even the is nowhere to be found.\n\nRewards:\nAdd event WR-48 to the winter road deck.",
+      "conclusionZh": "結論：\n就在你們躍出大門的那一刻，方才站立的密室伴隨著低沉的隆隆聲轟然塌陷，揚起一團龐大的塵煙。等霧氣散去，你們看見原本盤繞在神像周圍的黑暗也隨之消散。神像此刻光彩奪目、完美無瑕，不斷散發著力量。一個身穿骯髒斗篷、滿臉笑容的身影從陰影中走了出來，為你們的表現鼓掌喝采。\n\n「謝謝你們替我找回了神像，朋友們。現在把它交出來吧。」這個無禮的要求讓你們本能地往後退縮，然而雙腳卻不受控制地朝馬爾布林（Mulbrynn）走了過去，雙手捧著神像往前遞出，根本無法抗拒……\n\n獎勵：\n獲得 1 點靈感（inspiration）。解鎖新劇本：閃電箭（Bolt）133。\n\n（QC 備註：原文在「Rewards:」後方誤植了一段與本劇本無關的獸群驚逃文字與 WR-48 獎勵，疑為來源擷取錯誤，已予省略。）"
     },
     {
       "id": "s_133",
@@ -19623,7 +19891,9 @@ window.FH_GAMEDATA = {
         "173.3",
         "186.1",
         "124.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nThe idol lets out a meow of relief as you finally reach the surface back into the fresh air. Once again, you feel its voice echo inside your head: “I have seen the chaos the creatures of this land will cause with my power, and so I sealed myself away. But you have changed that fate. Those who would do harm are now buried beneath this mountain, and I am free to aid you in your adventures, though my power is diminished...”\n\nThe voice falls silent, and you look down at the idol. It is clearly cracked, but has at least stopped leaking power. Also, the compulsion to hold onto it has faded, so you stow it in your pack and return to Frosthaven.\n\nRewards:\nGain “Cracked Idol” 238.",
+      "conclusionZh": "結論：\n當你們終於重返地面、呼吸到新鮮空氣時，那尊神像發出了一聲如釋重負的喵叫。你們再次感覺到牠的聲音在腦海中迴盪：「我曾預見這片土地上的生靈會藉著我的力量釀成大禍，所以我將自己封印了起來。但你們改變了這個命運。心懷惡意之人如今已被埋葬在這座山下，而我也得以自由地協助你們的冒險，儘管我的力量已經減弱……」\n\n那道聲音歸於沉寂，你們低頭看著這尊神像。它明顯裂開了，但至少已經停止外洩力量。而且那股迫使人緊握著它的衝動也消失了，於是你們將它收進背包，踏上返回霜港鎮（Frosthaven）的歸途。\n\n獎勵：\n獲得「裂開的神像（Cracked Idol）」238。"
     },
     {
       "id": "s_134",
@@ -19650,7 +19920,9 @@ window.FH_GAMEDATA = {
         "11.6",
         "30.5",
         "154.4"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nWith a thunderous crash, the steel automaton falls. The lights in its eyes blink out. The remaining machines also power down, slumping into immobility. The bolts holding the trap door snap open. It is finally possible to escape. Stepping forward cautiously, you prod the fallen metal monster with your foot. Something clicks, and a hatch pops open\n\nin its chest, revealing a cavity within. You reach inside, and pull out what can only be the Tome of Conflict. Perhaps this is what was powering this whole mechanical nightmare.\n\nRewards:\nGain “Tome of Conflict” 219.",
+      "conclusionZh": "結論：\n伴隨著一聲雷鳴般的巨響，鋼鐵自動機械（automaton）轟然倒下，雙眼裡的光芒驟然熄滅。其餘的機器也紛紛斷電，癱軟下來不再動彈。鎖住活板門的門栓喀噠彈開，終於能逃出去了。你們小心翼翼地走上前，用腳輕輕踢了踢那具倒下的金屬怪物。裡頭傳來一聲輕響，胸口處的一扇小艙蓋隨即彈開，露出內部的一個空腔。你們伸手進去，取出了一本肯定是《衝突之書（Tome of Conflict）》的書卷。或許就是這個東西，一直在為這整場機械夢魘提供動力。\n\n獎勵：\n獲得「衝突之書（Tome of Conflict）」219。"
     },
     {
       "id": "s_135",
@@ -19671,7 +19943,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "134.1",
         "87.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nBelara falls to the ground, clutching its chest. Whatever attention it had been paying to your fight pales in comparison to the effort it was expending to keep its mind coherent enough for the battle. With its concentration lost, the two forces at war within its body erupt in violent energy, shattering outwards with a burst of light and darkness that ricochets off the walls. The keep fills with an eerie ringing sound, tiny pathways appearing before you like a thousand hallways filled with otherworldly creatures. They flicker in and out of view, and before you can react they coalesce into a horrific visage of light and darkness. You shut your eyes. When you reopen them you’re outside of the keep, laying in the snow. You stand just in time to watch the structure collapse in on itself, sealing whatever remains of Belara inside. You hurry back to Frosthaven and recount your story to Eddica in the Library.\n\n“That. Is. Incredible!” She claps her hands You in excitement, reaching for a quill. “Could that you even imagine? A first-hand account like here? this—every library in the world will want corpse a copy! I’ll be on the shelves in White Oak! In Jhinda! Demonsgate will undoubtedly want two copies.” She gasps. “Oh my… Velcyll Harbor will certainly want to hear about this. Perhaps there’s even a chance for an audience with the Orchid High Council themselves! Could you imagine?” Eddica straightens her skirt and pushes up her red-rimmed glasses, trying her best to contain herself. “Alright, now start from the beginning. Tell me everything.”\n\nRewards:\nGain 2 morale, 2 prosperity, and 1 inspiration. Gain “Belara’s Quill” 220.",
+      "conclusionZh": "結論：\n貝拉拉（Belara）捂著胸口倒在地上。與牠為了維持神智清醒好應付戰鬥所耗費的心力相比，牠剛才分給你們的注意力簡直微不足道。隨著牠失去專注，體內兩股相互交戰的力量頓時化作狂暴的能量爆發出來，向外炸裂成一片光芒與黑暗交織的衝擊波，在牆壁間不斷反彈。整座要塞充斥著詭異的鳴響，眼前浮現出無數細小的通道，宛如成千上萬條擠滿異界生物的走廊。牠們在視線裡忽隱忽現，還沒等你們反應過來，便凝聚成一張由光明與黑暗交織而成的駭人面孔。你們緊閉雙眼。\n\n再次睜開眼時，你們已經躺在要塞外頭的雪地裡了。你們剛站起身，正好眼睜睜看著整座建築向內塌陷，將 Belara 的所有殘留都封死在裡面。你們急忙趕回霜港鎮（Frosthaven），在圖書館裡將整個經過講給艾迪卡（Eddica）聽。\n\n「這。真。是。太不可思議了！」她興奮地拍了拍手，伸手抓起一根羽毛筆。「你們能想像嗎？像這樣的第一手紀錄——全世界的圖書館都會搶著要一份副本的！我的書會擺在白橡鎮（White Oak）的書架上！在金達（Jhinda）！惡魔之門（Demonsgate）肯定會想要兩份！」她倒抽一口氣。「天哪……維爾西爾港（Velcyll Harbor）一定也想聽聽這件事。說不定還有機會獲准晉見蘭族最高議會（Orchid High Council）呢！你們敢相信嗎？」Eddica 理了理裙擺，推了推紅框眼鏡，拚命想克制自己的激動。「好了，現在從頭開始說吧。把一切都告訴我！」\n\n獎勵：\n獲得 2 點士氣（morale）、2 點繁榮度（prosperity）與 1 點靈感（inspiration）。獲得「貝拉拉的羽毛筆（Belara’s Quill）」220。"
     },
     {
       "id": "s_136",
@@ -19692,7 +19966,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "11.3",
         "170.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nYou gather up your treasure, taking special care with the ancient coin you found on the rotting shelf. It takes a while to get back up-river to the cave’s exit, but at least you’re not being harassed by eels this time around. In the sun, it is perfectly clear: this is one of the coins Dinah is looking for. There’s still the matter of the other two she wants you to find, and then you can get to the",
+      "conclusionZh": "結論：\n你們收起所有寶藏，並特別小心地保管在腐爛書架上找到的那枚古老硬幣。雖然花了不少時間才逆流而上回到洞穴出口，但至少這回不會再有鰻魚來騷擾你們了。在陽光下看得一清二楚：這正是黛娜（Dinah）在找的其中一枚硬幣。接下來只剩下要找到她委託的另外兩枚，然後就能去處理……（QC 備註：原文末句截斷於「and then you can get to the」，疑為來源擷取不完整。）"
     },
     {
       "id": "s_137",
@@ -19713,7 +19989,9 @@ window.FH_GAMEDATA = {
       "linkedSections": [
         "138.3",
         "191.2"
-      ]
+      ],
+      "conclusionEn": "Conclusion:\nbest of all pirate burdens is the Dinah says, as you row the lootlow-riding dinghy back to the ship. ears are already pierced with multiple gold earrings. On the ship, you divide treasure accordingly, and Dinah even some to Captain Doghogger, became fond of a goblet etched with dolphin. you sail back to Frosthaven, Dinah back against her haul, beaming. know what’s better than all the in the world, though? What picturing right now.” She spreads her expansively. “Barty’s face. He’ll the monsters, and lose himself in caves for hours, then drag his sorry into that chamber. And once he the hull of the ship, and opens treasure chests, do you know what find?” throws back her head and cackles. He’ll find cave rats, gnawing at the I left to lure them in. Just so he’ll of sweet, little ol’ me.” flips a coin in the air, catches it. You her with a goblet, as does Captain and you all make your much wealthier—way back to\n\nRewards:\nGain 2 prosperity and 3 morale. Gain 30 gold each. Add one sticker to a money loot card (the card gives one extra money token when resolved). PERMISSION.",
+      "conclusionZh": "結論：\n「海盜最棒的負擔就是戰利品了！」黛娜（Dinah）笑著說道，一邊與你們將裝滿財寶、吃水極深的小艇划回大船旁。她的耳朵上早已穿滿了好多只金耳環。回到大船上後，你們按規矩分了贓，Dinah 甚至還分了一些給狗豬船長（Captain Doghogger）——他看上了一只刻著海豚的酒杯。\n\n在駛回霜港鎮（Frosthaven）的途中，Dinah 靠在自己的戰利品上，笑得合不攏嘴。「不過你們知道比全世界的黃金加起來還棒的是什麼嗎？就是我現在腦海裡想像的畫面。」她豪邁地張開雙臂。「巴蒂（Barty）的表情！他得殺穿那些怪物，在洞穴裡迷路好幾個小時，再拖著那副狼狽的身子走進那間密室。等到他鑽進船體、打開寶箱之後，你們猜他會看見什麼？」她仰頭發出狂笑。「他只會看見一堆洞穴老鼠，在啃著我留下來的誘餌——只為了讓他想起可愛又迷人的我。」\n\n她把一枚硬幣拋向空中又穩穩接住。你們舉起酒杯與她乾杯，Captain Doghogger 也跟著舉杯，一行人就這樣滿載而歸——比出發時富有了太多太多——踏上了返回 Frosthaven 的歸途。\n\n獎勵：\n獲得 2 點繁榮度（prosperity）與 3 點士氣（morale）。每人獲得 30 枚金幣（gold）。在一張金幣戰利品卡上貼上一張貼紙（該卡結算時額外給予一個金幣標記）。"
     }
   ],
   "puzzles": [

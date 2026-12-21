@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='blCzygcqM5YHG4fIBBndhw==' src='https://contribution.usercontent.google.com/OZ8iqRgO5W1mLkwfa4cV9c5ZafSybrHwFXzNs8bdG7rQn2NtmkU0mU8C-L_ohlne1H87p18qJekxqNT_KMV2OryUSAWsxdD4mPNhAXQ6eGUf-lmiL0Gl9rd8Y61z5Gfzaf8boAM3_mHzT0U09ixaR_D49oqRAaoCeLgi9QJpBxJoJqiN0DMD-Y_t-kcFZ9Ran9JHVQcbRIdJtWbGnXY2lUgoSeKrfAk_k295DN4QQGULmsBvTLQsumj_puNRtZCvCGUzDQE6A5ZdWbBe2E1RssSzJxCiJ0hsO45HX5laHVf0uHD9r9WmkvHLG0FdxBfzHB9AMn01vm5cbn2M_E812mxVl_CCjmeiJH6HS59Oy1zHaarCZBFpeUnl4EVfJEFvLuUVC1zYEl-nit3tclhTeUjLqBSEIA1h3f2EPZAgBwVJp9Vo5qseFn0Cr8CbxWbHoe-TkZC3shGXOvHr3bDbuLA5V9bWnzrWsnThou-BrcdnZAmy9HA-KzPqQ4yU94rOx9p44RYpLwKZKjTnm0ESTs-dzMUlZmN4TUSesfEDlbSTbWVZe5uNJzXqbjmJ-1hIqTrQI_luQNUoCM8bgErV1wCNOOYHLQjCoZYg0aLAlGSocgNhJM0Bb-FwNsbHk05_Ed1va1ky359khC24eUjBDF2XDRtlUBeNdApovxeN4YaPZTOziTIx2sWXN5o2PwbSINj02LRcOWS1sB7pLA'></script>
+<head><script type='text/javascript' nonce='DDcwx81qxGdcdeBut2+t1Q==' src='https://contribution.usercontent.google.com/f5AJEo4PGb4sIxBgy9AMY0HokZaJOOUJD5Qfe4vTSkq9TR7PMLXcf2vpOF1m1ck9nkldv5I735aQQFivkjc0pZyMVOmHFgZFOZBTfxpMiYAoXmzPThodSLPnegt4uxn3AT5mUUYbTvX6MGeW_bTmLT4-EA79A3LqM-Ege77PeO4rRttmEPOow7gulEhBB3cLpUzc2DF2EVn194FLmmIxq4F047n14jN6skHQu5afu1GUK9FOOm9ztLdjmJZq6L5m6CGJ7JEVh-1_zEuQDwpdK9kPpwaCBwlUZpskvgr7WpGhq27zDhBdOnacNkIi597deLR1L1gnlpZTQ7V83F7jNJcwIdUHqSFvlx73Bt6GLZbTRAd0IuuQ1Acymz7AseatnUejtR7vaBGokGtKMnvObg8g9bC12ZgV0fiwzQjxAMLcIk0kJqFEH4nsTOLu4ICCa56-g4ypqo9ZBqChw-Pws06cVyrJflflcZxPDgfOjYt2uqm66YSyK-hULT4qfZY8WFTyKUHlh92HJbef_Wf_k0mlcV1AYb1y5LM2g-FR80aD0Xmsfn0eb9YIYgqdogIXYi2-O6VUO6bRazXi8G9bvEo3aXdWacYDmYdASR2GcR5uzlfCuz_pr96XmSZmLYY_iuk1TSorDRR-dFFsM-dO-7BndulDyTXW6rwQIH0i4G3eLYfKL-TO4Io5uVCDdqaN_7jSJ9Sxx0fjtSmGyw'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -1373,7 +1373,22 @@
           pets: (remote.pets && remote.pets.length) ? remote.pets : structuredClone(GD.pets),
           puzzles: (remote.puzzles && remote.puzzles.length) ? remote.puzzles : structuredClone(GD.puzzles)
         };
-        // Ensure full scenario stories from FH_SCENARIOS are attached if remote lacks them
+        // Ensure full scenario stories & verified QC conclusions from GD.scenarios / FH_SCENARIOS are always attached
+        if (GD.scenarios && state.scenarios) {
+          const gdMap = {};
+          GD.scenarios.forEach(s => { gdMap[String(s.num)] = s; });
+          state.scenarios.forEach(sc => {
+            const g = gdMap[String(sc.num)];
+            if (g) {
+              if (g.conclusionSection) sc.conclusionSection = g.conclusionSection;
+              if (g.conclusionEn) sc.conclusionEn = g.conclusionEn;
+              if (g.conclusionZh) sc.conclusionZh = g.conclusionZh;
+              if (Array.isArray(g.linkedSections) && g.linkedSections.length) {
+                sc.linkedSections = g.linkedSections;
+              }
+            }
+          });
+        }
         if (SCENARIOS_FULL_DB.length && state.scenarios) {
           const fullMap = {};
           SCENARIOS_FULL_DB.forEach(s => { fullMap[String(s.num)] = s; });
@@ -1653,44 +1668,61 @@
       const textEl = document.getElementById("lastScenarioConclusionText");
       if (!box || !ls.num) return;
 
-      const { conclusionSection } = getScenarioSections(ls.num);
+      const scNum = String(ls.num).trim();
+      const gdSc = (GD.scenarios || []).find(s => String(s.num) === scNum);
+      const stSc = (state.scenarios || []).find(s => String(s.num) === scNum);
+      const conclusionSection = (gdSc && gdSc.conclusionSection) || (stSc && stSc.conclusionSection) || getScenarioSections(scNum).conclusionSection;
+      const enConc = (gdSc && gdSc.conclusionEn) || (stSc && stSc.conclusionEn) || "";
+      const zhConc = (gdSc && gdSc.conclusionZh) || (stSc && stSc.conclusionZh) || "";
       const secObj = conclusionSection ? SECTIONS_DB[conclusionSection] : null;
-      if (!secObj) {
+
+      if (!enConc && !zhConc && !secObj) {
         box.classList.add("hidden");
         return;
       }
 
       box.classList.remove("hidden");
-      labelEl.textContent = lang === "zh"
-        ? `📖 劇本 #${ls.num} 結局 (Section ${conclusionSection})`
-        : `📖 Scenario #${ls.num} Conclusion (Section ${conclusionSection})`;
-      jumpBtn.textContent = lang === "zh" ? `檢視完整章節 ${conclusionSection} →` : `Open Section ${conclusionSection} →`;
-      jumpBtn.onclick = () => lookupSectionById(conclusionSection);
+      if (conclusionSection) {
+        labelEl.textContent = lang === "zh"
+          ? `📖 劇本 #${scNum} 結局 (Section ${conclusionSection})`
+          : `📖 Scenario #${scNum} Conclusion (Section ${conclusionSection})`;
+        jumpBtn.textContent = lang === "zh" ? `檢視完整章節 ${conclusionSection} →` : `Open Section ${conclusionSection} →`;
+        jumpBtn.onclick = () => lookupSectionById(conclusionSection);
+        jumpBtn.classList.remove("hidden");
+      } else {
+        labelEl.textContent = lang === "zh" ? `📖 劇本 #${scNum} 結局` : `📖 Scenario #${scNum} Conclusion`;
+        jumpBtn.classList.add("hidden");
+      }
 
       if (lang !== "zh") {
-        textEl.textContent = secObj.enText || secObj.zhText || "";
+        textEl.textContent = enConc || (secObj ? (secObj.enText || secObj.zhText || "") : "");
         return;
       }
 
-      const cached = getZhTransCache()[conclusionSection];
-      if (isSubstantiallyChinese(secObj.zhText)) {
+      if (zhConc) {
+        textEl.textContent = zhConc;
+      } else if (secObj && isSubstantiallyChinese(secObj.zhText)) {
         textEl.textContent = secObj.zhText;
-      } else if (cached && isSubstantiallyChinese(cached)) {
-        textEl.textContent = cached;
-      } else {
-        textEl.textContent = "正在翻譯為繁體中文...";
-        const activeReqSec = conclusionSection;
-        getTranslatedZhText(conclusionSection, secObj.enText, secObj.zhText)
-          .then(zh => {
-            if (lang === "zh" && String(getScenarioSections(state.lastScenario?.num).conclusionSection) === String(activeReqSec)) {
-              textEl.textContent = zh || secObj.enText || "";
-            }
-          })
-          .catch(() => {
-            if (lang === "zh" && String(getScenarioSections(state.lastScenario?.num).conclusionSection) === String(activeReqSec)) {
-              textEl.textContent = (secObj.enText || "") + "\n\n（無法連線至自動翻譯服務，暫顯示原文）";
-            }
-          });
+      } else if (enConc || (secObj && secObj.enText)) {
+        const fallbackEn = enConc || secObj.enText;
+        const cacheKey = conclusionSection || ("scen_" + scNum);
+        const cached = getZhTransCache()[cacheKey];
+        if (cached && isSubstantiallyChinese(cached)) {
+          textEl.textContent = cached;
+        } else {
+          textEl.textContent = "正在翻譯為繁體中文...";
+          getTranslatedZhText(cacheKey, fallbackEn, "")
+            .then(zh => {
+              if (lang === "zh" && String(state.lastScenario?.num).trim() === scNum) {
+                textEl.textContent = zh || fallbackEn;
+              }
+            })
+            .catch(() => {
+              if (lang === "zh" && String(state.lastScenario?.num).trim() === scNum) {
+                textEl.textContent = fallbackEn;
+              }
+            });
+        }
       }
     }
 
