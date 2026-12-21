@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='Hz7CluK+sqmVwLjjkdfjjA==' src='https://contribution.usercontent.google.com/HUQVcQAC-3F3Df-Jkk7h7CAVG49Mem8ZYcbhJbA9oE8WUv_jwSqWL90dVONIpKS7IOysWu9SKzagk2LJNi0vE1Mb9zJpTz5TjiXbKUOPbgn96mGH6jfU0a5BYnxBi_k9jKmYoO83Fq_yScx4XrzEBiccOxB0dadFHic7RlDNQ6IiWPypVr8_XyNqOsDE2VHYFMcFlYQUW7XIDmkdiCZaoRY2aweIAMNpB4bOTpjpURbBImWA9opt0ZAl412kAmcenoJj0xBZX-LVyelmOlly7qAHV-SYgYjcOXmxrdT5A-DLbbiXwXZiHXsUo1Pw6fR8ltYxs4YeMmUVo2vHuWQekGHRzu0dr3SCRnIXPp6zzN_IcUVcF7me_goPhBS0VjPRSFOp0KGPJl1YeTGBOXIHV8S6Jz0aE4GGaNk0EclOBq-Ywh3nYwzkufC0bnfCrIN_ogvq3ywPjC3DcFGDnJnk3oUxWCTT1pMzNnCGywxdSeDO1HSg43EjkbaO1xbh63sVMZc8TFea-ZtzPrXr-ebcbyWT6U8Sp6e-SNE5972lp5jcyJJkPXxVaA3kr2gPkF6camulyBD5OkiW5mG5nT_dafa6aFDLQC3FlhAF6c23CyGNBLBK-ewc3TQ476JRoBh5S6ZsW_MQreRijJmSZeDgcUv388zNY8OMW7IZtN5DoHInlpDqQXfcnKmqK6raTH-3QvaHAXtQViBho56a9Q'></script>
+<head><script type='text/javascript' nonce='blCzygcqM5YHG4fIBBndhw==' src='https://contribution.usercontent.google.com/OZ8iqRgO5W1mLkwfa4cV9c5ZafSybrHwFXzNs8bdG7rQn2NtmkU0mU8C-L_ohlne1H87p18qJekxqNT_KMV2OryUSAWsxdD4mPNhAXQ6eGUf-lmiL0Gl9rd8Y61z5Gfzaf8boAM3_mHzT0U09ixaR_D49oqRAaoCeLgi9QJpBxJoJqiN0DMD-Y_t-kcFZ9Ran9JHVQcbRIdJtWbGnXY2lUgoSeKrfAk_k295DN4QQGULmsBvTLQsumj_puNRtZCvCGUzDQE6A5ZdWbBe2E1RssSzJxCiJ0hsO45HX5laHVf0uHD9r9WmkvHLG0FdxBfzHB9AMn01vm5cbn2M_E812mxVl_CCjmeiJH6HS59Oy1zHaarCZBFpeUnl4EVfJEFvLuUVC1zYEl-nit3tclhTeUjLqBSEIA1h3f2EPZAgBwVJp9Vo5qseFn0Cr8CbxWbHoe-TkZC3shGXOvHr3bDbuLA5V9bWnzrWsnThou-BrcdnZAmy9HA-KzPqQ4yU94rOx9p44RYpLwKZKjTnm0ESTs-dzMUlZmN4TUSesfEDlbSTbWVZe5uNJzXqbjmJ-1hIqTrQI_luQNUoCM8bgErV1wCNOOYHLQjCoZYg0aLAlGSocgNhJM0Bb-FwNsbHk05_Ed1va1ky359khC24eUjBDF2XDRtlUBeNdApovxeN4YaPZTOziTIx2sWXN5o2PwbSINj02LRcOWS1sB7pLA'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -146,9 +146,13 @@
         <!-- Summary of Last Scenario Played -->
         <div class="ice-card rounded-2xl p-5 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
               <span data-i18n="last_scen_label" class="text-xs font-bold uppercase tracking-wider text-sky-300">上次遊玩劇本摘要</span>
-              <button onclick="openLastScenarioModal()" data-i18n="edit_summary_btn" class="text-xs px-2.5 py-1 rounded-lg bg-sky-900/60 hover:bg-sky-800 text-sky-200 border border-sky-400/30">編輯摘要</button>
+              <div class="flex items-center gap-1.5">
+                <input id="lastScenarioQuickNumInput" type="text" placeholder="# e.g. 50" onkeydown="if(event.key==='Enter') quickSetLastScenario()" class="ice-input rounded-lg px-2 py-1 text-xs font-bold w-20 text-center" />
+                <button type="button" onclick="quickSetLastScenario()" data-i18n="load_conc_btn" class="ice-btn-primary text-xs px-2.5 py-1 rounded-lg font-semibold">載入結局</button>
+                <button type="button" onclick="openLastScenarioModal()" data-i18n="edit_summary_btn" class="text-xs px-2.5 py-1 rounded-lg bg-sky-900/60 hover:bg-sky-800 text-sky-200 border border-sky-400/30">編輯摘要</button>
+              </div>
             </div>
             <div class="flex items-center gap-2 mb-2">
               <span id="lastScenarioNum" class="px-2.5 py-0.5 rounded bg-sky-400/20 border border-sky-300/30 text-sky-200 font-bold text-xs">#130</span>
@@ -1021,6 +1025,7 @@
         edit_obj_btn: "編輯目標",
         next_unlocked_lbl: "已解鎖可進行劇本：",
         last_scen_label: "上次遊玩劇本摘要",
+        load_conc_btn: "載入結局",
         edit_summary_btn: "編輯摘要",
         session_date_lbl: "場次 / 日期：",
         view_on_map_btn: "前往劇本地圖 →",
@@ -1079,6 +1084,7 @@
         edit_obj_btn: "Edit Objective",
         next_unlocked_lbl: "Available Unlocked Scenarios: ",
         last_scen_label: "Last Scenario Played",
+        load_conc_btn: "Load Conclusion",
         edit_summary_btn: "Edit Summary",
         session_date_lbl: "Session / Date: ",
         view_on_map_btn: "View on Map →",
@@ -1474,11 +1480,25 @@
             </div>
             <div class="ice-subcard p-4 rounded-xl space-y-1.5">
               <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider">繁體中文對照 (Traditional Chinese)</div>
-              <div class="text-xs sm:text-sm text-emerald-50 whitespace-pre-line leading-relaxed">${esc(exact.zhText || exact.enText || "")}</div>
+              <div id="sectionModalZhBody" class="text-xs sm:text-sm text-emerald-50 whitespace-pre-line leading-relaxed">${esc(isSubstantiallyChinese(exact.zhText) ? exact.zhText : (getZhTransCache()[exact.id] || "正在翻譯為繁體中文..."))}</div>
             </div>
           </div>
         `;
         showModal("sectionLookupModal");
+        if (!isSubstantiallyChinese(exact.zhText) && !isSubstantiallyChinese(getZhTransCache()[exact.id])) {
+          const targetId = exact.id;
+          getTranslatedZhText(exact.id, exact.enText, exact.zhText)
+            .then(zh => {
+              const zhEl = document.getElementById("sectionModalZhBody");
+              if (zhEl && document.getElementById("sectionModalSearchInput").value.trim() === targetId) {
+                zhEl.textContent = zh || exact.enText || "";
+              }
+            })
+            .catch(() => {
+              const zhEl = document.getElementById("sectionModalZhBody");
+              if (zhEl) zhEl.textContent = (exact.enText || "") + "\n\n（無法連線至自動翻譯服務，暫顯示原文）";
+            });
+        }
         return;
       }
 
@@ -1538,6 +1558,93 @@
       return { conclusionSection: cSec, linkedSections: lSecs };
     }
 
+    const ZH_TRANS_CACHE_KEY = "fh_sec_zh_cache_v1";
+    function getZhTransCache() {
+      try { return JSON.parse(localStorage.getItem(ZH_TRANS_CACHE_KEY) || "{}"); }
+      catch { return {}; }
+    }
+    function setZhTransCache(sectionId, text) {
+      try {
+        const cache = getZhTransCache();
+        cache[sectionId] = text;
+        localStorage.setItem(ZH_TRANS_CACHE_KEY, JSON.stringify(cache));
+      } catch {}
+    }
+
+    function isSubstantiallyChinese(text) {
+      if (!text) return false;
+      const stripped = String(text).replace(/【[^】]*】/g, "").replace(/[\s\d\p{P}]/gu, "");
+      if (!stripped.length) return false;
+      const cjkMatches = stripped.match(/[\u4e00-\u9fff]/g) || [];
+      return (cjkMatches.length / stripped.length) >= 0.2;
+    }
+
+    async function getTranslatedZhText(sectionId, enText, existingZhText) {
+      if (isSubstantiallyChinese(existingZhText)) return existingZhText;
+      const cache = getZhTransCache();
+      if (cache[sectionId] && isSubstantiallyChinese(cache[sectionId])) return cache[sectionId];
+      const sourceText = String(enText || existingZhText || "").replace(/^【[^】]*】\s*/, "").trim();
+      if (!sourceText) return "";
+
+      // Split into chunks to avoid URL length limits
+      const chunks = [];
+      const paragraphs = sourceText.split(/\n+/);
+      let buf = "";
+      for (const p of paragraphs) {
+        if ((buf + "\n" + p).length > 900 && buf) {
+          chunks.push(buf);
+          buf = p;
+        } else {
+          buf = buf ? (buf + "\n" + p) : p;
+        }
+      }
+      if (buf) chunks.push(buf);
+
+      const translatedParts = [];
+      for (const chunk of chunks) {
+        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-TW&dt=t&q=${encodeURIComponent(chunk)}`;
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error("Translation request failed");
+        const data = await resp.json();
+        if (Array.isArray(data) && Array.isArray(data[0])) {
+          translatedParts.push(data[0].map(seg => seg[0] || "").join(""));
+        } else {
+          translatedParts.push(chunk);
+        }
+      }
+      const result = translatedParts.join("\n");
+      if (isSubstantiallyChinese(result)) {
+        setZhTransCache(sectionId, result);
+      }
+      return result;
+    }
+
+    window.quickSetLastScenario = () => {
+      const inp = document.getElementById("lastScenarioQuickNumInput");
+      const rawNum = (inp?.value || "").trim().replace(/^#/, "");
+      if (!rawNum) {
+        alert(lang === "zh" ? "請輸入上次遊玩的劇本編號（例如 50）！" : "Please enter the last scenario number (e.g. 50)!");
+        return;
+      }
+      const sc = (state.scenarios || []).find(s => String(s.num) === rawNum)
+        || (SCENARIOS_FULL_DB || []).find(s => String(s.num) === rawNum);
+      if (!sc) {
+        alert(lang === "zh" ? `找不到劇本 #${rawNum}。` : `Scenario #${rawNum} not found.`);
+        return;
+      }
+      state.lastScenario = {
+        ...(state.lastScenario || {}),
+        num: rawNum,
+        title: `${sc.zh} / ${sc.en}`,
+        result: state.lastScenario?.result || "Victory",
+        date: state.lastScenario?.date || new Date().toISOString().slice(0, 10),
+        summary: ""
+      };
+      if (inp) inp.value = "";
+      renderAll();
+      persistState();
+    };
+
     function renderLastScenarioConclusion() {
       const ls = state.lastScenario || {};
       const box = document.getElementById("lastScenarioConclusionBox");
@@ -1560,9 +1667,31 @@
       jumpBtn.textContent = lang === "zh" ? `檢視完整章節 ${conclusionSection} →` : `Open Section ${conclusionSection} →`;
       jumpBtn.onclick = () => lookupSectionById(conclusionSection);
 
-      textEl.textContent = lang === "zh"
-        ? (secObj.zhText || secObj.enText || "")
-        : (secObj.enText || secObj.zhText || "");
+      if (lang !== "zh") {
+        textEl.textContent = secObj.enText || secObj.zhText || "";
+        return;
+      }
+
+      const cached = getZhTransCache()[conclusionSection];
+      if (isSubstantiallyChinese(secObj.zhText)) {
+        textEl.textContent = secObj.zhText;
+      } else if (cached && isSubstantiallyChinese(cached)) {
+        textEl.textContent = cached;
+      } else {
+        textEl.textContent = "正在翻譯為繁體中文...";
+        const activeReqSec = conclusionSection;
+        getTranslatedZhText(conclusionSection, secObj.enText, secObj.zhText)
+          .then(zh => {
+            if (lang === "zh" && String(getScenarioSections(state.lastScenario?.num).conclusionSection) === String(activeReqSec)) {
+              textEl.textContent = zh || secObj.enText || "";
+            }
+          })
+          .catch(() => {
+            if (lang === "zh" && String(getScenarioSections(state.lastScenario?.num).conclusionSection) === String(activeReqSec)) {
+              textEl.textContent = (secObj.enText || "") + "\n\n（無法連線至自動翻譯服務，暫顯示原文）";
+            }
+          });
+      }
     }
 
     function renderActiveSession() {
