@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='DYuEWqvWObyr7ps48iY7Rg==' src='https://contribution.usercontent.google.com/UyFU2RKaQ9dEaB-VkN7dja8wcgypjSnHNzSI7VpHYRLBnhMIXP-hUl5UWrKa-0tTrFeDLzP0d2emN2J8htokJTmPEPcte7T9Woix0l-hftNvcqx24aqVlNk8qa-sh8pILNM7sgEnxdQqbqfVShR0WKgM3g_GXZtMKK5-QLEvi6ni2AvtvCr5-szqzrw_m2y2JfXHqOZjFau6JLwAA9IKe_umnlNOHYkaMLr53ylSVzFSRMe1VsN8Utit6iKBs_nuC0Rsdq_mWSRz-DiHHAhEmE8IVeFeYCflBsfMM1F67bj2Sq8-xCqhgHNb1TSviTLlLjn7QImkNJ8w97BKL-noo1vGIAGGRVFE7cVd34pyQZ5q7h0iUnfmqm36oHEIQ7o6oSSX8YYU4NWVAfigowM6OP9fhjPAQKgItOdvXaFXe49MVAOmM8eSGXEXaPtC9IxxfRVMCVWpvT1lFQMi6UNIDpa_xRTEKaX20cc0VNmH8E9uCXrj5VBWd6LzoOqUbYVcGlcNKTCrZrA5WQi6I7PDuq5oL7KKh9t-0E5HY1iCnyYz3XDUlo5wRpT-O0rlyIFXXonYE8Nne46J_9AuRy-HStVm2n1b1pfHIEv-b6aelFH6qHq4MC1wVJ8ZKsHb5NQ-reV5phKvIj2XriJt9h3icqCcBFOtH5vERD2j6rRu9wIxOaD4GuiqsTAqLYDWuJ6zqsnBCXTZxJ_aVoJ27w'></script>
+<head><script type='text/javascript' nonce='C2MjHSzHODfnrIUVbGb5Bw==' src='https://contribution.usercontent.google.com/V9_U2WQAm_NFGnFa_EX6qDvgVPWTB2N3Vj-isp_qgrGGLpiQlxx6JYUjtWi0q6hzVS9Bf0NIz9Mm7j15USUtxPDRFJp5C19S_5mcqhSBfjsLl6PHcDTXhJ80UVlrqimsqmToH5snok-hmHPxK0qNzkfwHS_C9kq_ZmFKVebn1BUqAB4Cp20mI-TKds7WK8oQ_vvF0dE_5BIY-4lfe8BIgiYZ-6drzwE7uZQEM3L3mGszKVvXd9APQGdR1wXh2LrvmfPt-lrf29Yxa476_fdWS0DXp2IZu6hY8BSB8DECOws4CDQQ4RH_Erjpf7tU8R-QoUwMrDPJy9sAkk92Ip7-z-3P61wnT52Ppg2vq7ZLW2dKq46wO8SNQEq5-Pq8uLbr1rm_MhvcU-jLftWvwZTS9Em5nRQQXQPQ5s3fqQiIntX08o_q34G99oheVhWRjrNGoWVXrpqMSJh8nKBoyCmcpU1nAvEX8iMJ1PZ-dsShVzbDN60e80cMU_S4fN0qnXppl-OQUSQ7Q6g9g_lv4-Rjh0WzG80OJ11hJLCEblioysBmSCNCmZAcncwmdEUOn8E7M-xOb4Ex2I63lt3v7y5b-ZBMkuwFpxmUU2c4q1U31f2-eyRTn-2aExehvs9_0SVItkQCU_BGqQWzkp_u_eM5zSUXVp3hJuuftPCSz1ZEr6j12GxHkg5n4CM3RBSPOi_AexvV0naVfBp68w_rAw'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -120,6 +120,9 @@
     <!-- ==================== TAB 1: OVERVIEW ==================== -->
     <section id="view-overview" class="space-y-6">
 
+      <!-- Row 0: Active Scenario Session ("Start Scenario" / "Adventuring") -->
+      <div id="activeSessionBanner" class="ice-card rounded-2xl p-5 border-cyan-300/40 shadow-lg shadow-cyan-500/10"></div>
+
       <!-- Row 1: Current Party Objective & Last Scenario Played -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Current Party Objective -->
@@ -153,6 +156,14 @@
               <span id="lastScenarioResult" class="ml-auto px-2.5 py-0.5 rounded bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-semibold">Victory</span>
             </div>
             <p id="lastScenarioSummary" class="text-sm text-sky-100/90 whitespace-pre-line leading-relaxed"></p>
+            <!-- Auto-extracted Scenario Conclusion (EN / ZH) -->
+            <div id="lastScenarioConclusionBox" class="hidden mt-3 pt-3 border-t border-sky-300/15 space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span id="lastScenarioConclusionLabel" class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">📖 劇本結局 (Conclusion)</span>
+                <button id="lastScenarioConclusionJumpBtn" type="button" class="text-[11px] text-cyan-300 hover:underline font-semibold"></button>
+              </div>
+              <div id="lastScenarioConclusionText" class="text-xs sm:text-sm text-emerald-50/95 leading-relaxed whitespace-pre-line bg-emerald-950/30 border border-emerald-400/25 p-3 rounded-xl max-h-48 overflow-y-auto"></div>
+            </div>
           </div>
           <div class="mt-4 pt-3 border-t border-sky-300/15 flex items-center justify-between text-xs text-sky-200/80">
             <span><span data-i18n="session_date_lbl">場次 / 日期：</span><strong id="lastScenarioDate" class="text-white"></strong></span>
@@ -1149,6 +1160,13 @@
         summary: "順利完成劇本並獲得戰利品與哨站資源。"
       },
       notes: "",
+      activeSession: {
+        active: false,
+        scenarioNum: "",
+        charLoot: {},
+        resLoot: { Lumber: 0, Metal: 0, Hide: 0 },
+        herbLoot: { Arrowvine: 0, Axenut: 0, Corpsecap: 0, Flamefruit: 0, Rockroot: 0, Snowthistle: 0 }
+      },
       activeEvent: {
         code: "FH-WRE-01",
         revealed: false,
@@ -1367,6 +1385,8 @@
         document.getElementById("campaignNotesInput").value = state.notes || "";
       }
 
+      renderActiveSession();
+      renderLastScenarioConclusion();
       renderEventVoting();
       renderResources();
       renderCharacters();
@@ -1438,7 +1458,296 @@
       showModal("sectionLookupModal");
     };
 
+    // ==================== 0B. ACTIVE SCENARIO SESSION ("Start Scenario" / "Adventuring") ====================
+    function getScenarioSections(scenNum) {
+      const sc = (state.scenarios || []).find(s => String(s.num) === String(scenNum))
+        || (SCENARIOS_FULL_DB || []).find(s => String(s.num) === String(scenNum));
+      if (!sc) return { conclusionSection: "", linkedSections: [] };
+      let cSec = sc.conclusionSection || "";
+      let lSecs = Array.isArray(sc.linkedSections) ? [...sc.linkedSections] : [];
+      if (!cSec && sc.storyEn) {
+        const gMatch = sc.storyEn.match(/Scenario\s+Goals?\s*([\s\S]*?)(?:Scenario\s+Effects?|Introduction|Special\s+Rules|Conclusion|Map\s+Key|$)/i);
+        if (gMatch && gMatch[1]) {
+          const readMatches = [...gMatch[1].matchAll(/read\s+(?:section\s*)?(\d{1,3}\.\d{1,2})/gi)].map(m => m[1]);
+          for (const cand of readMatches) {
+            if (SECTIONS_DB[cand]) { cSec = cand; break; }
+          }
+          if (!cSec) {
+            const anyMatches = [...gMatch[1].matchAll(/\b(\d{1,3}\.\d{1,2})\b/g)].map(m => m[1]);
+            for (const cand of anyMatches) {
+              if (SECTIONS_DB[cand]) { cSec = cand; break; }
+            }
+          }
+        }
+      }
+      if (!lSecs.length && sc.storyEn) {
+        const refs = [...sc.storyEn.matchAll(/\b(\d{1,3}\.\d{1,2})\b/g)].map(m => m[1]);
+        refs.forEach(r => { if (SECTIONS_DB[r] && !lSecs.includes(r)) lSecs.push(r); });
+      }
+      if (cSec && !lSecs.includes(cSec)) lSecs.unshift(cSec);
+      return { conclusionSection: cSec, linkedSections: lSecs };
+    }
+
+    function renderLastScenarioConclusion() {
+      const ls = state.lastScenario || {};
+      const box = document.getElementById("lastScenarioConclusionBox");
+      const labelEl = document.getElementById("lastScenarioConclusionLabel");
+      const jumpBtn = document.getElementById("lastScenarioConclusionJumpBtn");
+      const textEl = document.getElementById("lastScenarioConclusionText");
+      if (!box || !ls.num) return;
+
+      const { conclusionSection } = getScenarioSections(ls.num);
+      const secObj = conclusionSection ? SECTIONS_DB[conclusionSection] : null;
+      if (!secObj) {
+        box.classList.add("hidden");
+        return;
+      }
+
+      box.classList.remove("hidden");
+      labelEl.textContent = lang === "zh"
+        ? `📖 劇本 #${ls.num} 結局 (Section ${conclusionSection})`
+        : `📖 Scenario #${ls.num} Conclusion (Section ${conclusionSection})`;
+      jumpBtn.textContent = lang === "zh" ? `檢視完整章節 ${conclusionSection} →` : `Open Section ${conclusionSection} →`;
+      jumpBtn.onclick = () => lookupSectionById(conclusionSection);
+
+      textEl.textContent = lang === "zh"
+        ? (secObj.zhText || secObj.enText || "")
+        : (secObj.enText || secObj.zhText || "");
+    }
+
+    function renderActiveSession() {
+      const el = document.getElementById("activeSessionBanner");
+      if (!el) return;
+      const sess = state.activeSession || { active: false, scenarioNum: "" };
+      const activeChars = (state.characters || []).filter(c => !c.retired);
+
+      if (!sess.active) {
+        el.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-cyan-200 text-lg font-bold">⚔</div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-cyan-300">${lang === "zh" ? "冒險場次控制器" : "Scenario Session Control"}</div>
+                <div class="font-fantasy text-lg font-bold text-white">${lang === "zh" ? "準備好開始下一個劇本了嗎？" : "Ready to embark on your next scenario?"}</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <input id="startScenarioNumInput" type="text" placeholder="${lang === "zh" ? "輸入劇本 # (e.g. 50)" : "Scenario # (e.g. 50)"}"
+                onkeydown="if(event.key==='Enter') startScenarioSession()"
+                class="ice-input rounded-xl px-3.5 py-2 text-sm font-bold w-44" />
+              <button onclick="startScenarioSession()" class="ice-btn-primary px-5 py-2 rounded-xl text-sm font-bold shadow transition">
+                ${lang === "zh" ? "▶ 開始冒險 (Start Scenario)" : "▶ Start Scenario"}
+              </button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const scNum = String(sess.scenarioNum || "");
+      const scObj = (state.scenarios || []).find(s => String(s.num) === scNum);
+      const scTitle = scObj
+        ? (lang === "zh" ? `#${scObj.num} ${scObj.zh} (${scObj.en})` : `#${scObj.num} ${scObj.en} (${scObj.zh})`)
+        : `#${scNum}`;
+      const { conclusionSection, linkedSections } = getScenarioSections(scNum);
+
+      const sectionChipsHtml = linkedSections.length
+        ? linkedSections.map(sid => {
+            const isConc = sid === conclusionSection;
+            return `<button type="button" onclick="lookupSectionById('${esc(sid)}')"
+              class="px-2.5 py-1 rounded-lg text-xs font-bold border transition ${isConc ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-200 hover:bg-emerald-500/35' : 'bg-sky-900/70 border-sky-400/35 text-cyan-200 hover:bg-sky-800'}">
+              📖 ${esc(sid)}${isConc ? (lang === "zh" ? " (結局)" : " (Goal/Conclusion)") : ""}
+            </button>`;
+          }).join("")
+        : `<span class="text-xs text-sky-300/60">${lang === "zh" ? "未偵測到關聯章節" : "No linked sections found"}</span>`;
+
+      const charLootMap = sess.charLoot || {};
+      const charInputsHtml = activeChars.map(c => {
+        const cl = charLootMap[c.id] || { xp: 0, gold: 0 };
+        return `
+          <div class="ice-subcard p-3 rounded-xl flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              ${getClassSvg(c.classId)}
+              <div class="min-w-0">
+                <div class="font-bold text-white text-xs sm:text-sm truncate">${esc(c.name)}</div>
+                <div class="text-[10px] text-sky-300/75">${esc(c.player)} • Lvl ${c.level}</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <div class="flex flex-col items-center">
+                <span class="text-[10px] text-sky-300">XP</span>
+                <input type="number" min="0" value="${cl.xp || 0}" onchange="updateSessionCharLoot('${esc(c.id)}', 'xp', this.value)"
+                  class="ice-input w-16 rounded-lg px-2 py-1 text-xs text-center font-bold" />
+              </div>
+              <div class="flex flex-col items-center">
+                <span class="text-[10px] text-amber-300">${lang === "zh" ? "金幣" : "Coins"}</span>
+                <input type="number" min="0" value="${cl.gold || 0}" onchange="updateSessionCharLoot('${esc(c.id)}', 'gold', this.value)"
+                  class="ice-input w-16 rounded-lg px-2 py-1 text-xs text-center font-bold text-amber-200" />
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const resLoot = sess.resLoot || {};
+      const herbLoot = sess.herbLoot || {};
+      const matKeys = ["Lumber", "Metal", "Hide"];
+      const herbKeys = Object.keys(HERB_LABELS);
+
+      const matInputsHtml = matKeys.map(k => `
+        <div class="ice-subcard p-2 rounded-xl flex items-center justify-between gap-2">
+          <span class="inline-flex items-center gap-1.5 text-xs text-sky-200">${getResourceSvg(k)}${esc(RES_LABELS[k]?.[lang].split(" ")[0] || k)}</span>
+          <input type="number" min="0" value="${resLoot[k] || 0}" onchange="updateSessionMatLoot('resLoot', '${k}', this.value)"
+            class="ice-input w-14 rounded-lg px-1.5 py-1 text-xs text-center font-bold" />
+        </div>
+      `).join("");
+
+      const herbInputsHtml = herbKeys.map(h => `
+        <div class="ice-subcard p-2 rounded-xl flex items-center justify-between gap-2">
+          <span class="inline-flex items-center gap-1.5 text-xs text-emerald-200">${getResourceSvg(h)}${esc(HERB_LABELS[h]?.[lang].split(" ")[0] || h)}</span>
+          <input type="number" min="0" value="${herbLoot[h] || 0}" onchange="updateSessionMatLoot('herbLoot', '${h}', this.value)"
+            class="ice-input w-14 rounded-lg px-1.5 py-1 text-xs text-center font-bold text-emerald-200" />
+        </div>
+      `).join("");
+
+      el.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-sky-300/15 pb-3">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="px-3 py-1 rounded-full bg-amber-400/20 border border-amber-400/50 text-amber-200 text-xs font-extrabold animate-pulse">
+                ● ${lang === "zh" ? "冒險中" : "Adventuring"}
+              </span>
+              <h2 class="font-fantasy text-lg sm:text-xl font-bold text-white">${esc(scTitle)}</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button onclick="openStoryModal('${esc(scNum)}')" class="px-3 py-1.5 rounded-lg bg-sky-900/70 hover:bg-sky-800 border border-sky-400/30 text-sky-200 text-xs font-semibold">
+                📜 ${lang === "zh" ? "查看劇本" : "View Scenario"}
+              </button>
+              <button onclick="cancelScenarioSession()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold">
+                ${lang === "zh" ? "取消場次" : "Cancel"}
+              </button>
+              <button onclick="finishScenarioSession()" class="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow transition">
+                ✓ ${lang === "zh" ? "完成冒險並套用戰利品" : "Finish & Apply Loot"}
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold text-cyan-300">${lang === "zh" ? "關聯章節 (點擊開啟)：" : "Linked Sections:"}</span>
+            ${sectionChipsHtml}
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div class="lg:col-span-6 space-y-2">
+              <div class="text-xs font-bold uppercase tracking-wider text-sky-300">${lang === "zh" ? "各角色獲得 XP 與金幣" : "Character XP & Coins Looted"}</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${charInputsHtml}</div>
+            </div>
+            <div class="lg:col-span-6 space-y-2">
+              <div class="text-xs font-bold uppercase tracking-wider text-emerald-300">${lang === "zh" ? "共享戰利品：材料與草藥" : "Shared Loot: Materials & Herbs"}</div>
+              <div class="grid grid-cols-3 gap-2">${matInputsHtml}</div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">${herbInputsHtml}</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    window.startScenarioSession = () => {
+      const inp = document.getElementById("startScenarioNumInput");
+      const rawNum = (inp?.value || "").trim().replace(/^#/, "");
+      if (!rawNum) {
+        alert(lang === "zh" ? "請先輸入劇本編號（例如 50）！" : "Please enter a scenario number (e.g. 50)!");
+        return;
+      }
+      state.activeSession = {
+        active: true,
+        scenarioNum: rawNum,
+        charLoot: {},
+        resLoot: { Lumber: 0, Metal: 0, Hide: 0 },
+        herbLoot: { Arrowvine: 0, Axenut: 0, Corpsecap: 0, Flamefruit: 0, Rockroot: 0, Snowthistle: 0 }
+      };
+      renderActiveSession();
+      persistState();
+    };
+
+    window.updateSessionCharLoot = (charId, field, val) => {
+      if (!state.activeSession) return;
+      if (!state.activeSession.charLoot) state.activeSession.charLoot = {};
+      if (!state.activeSession.charLoot[charId]) state.activeSession.charLoot[charId] = { xp: 0, gold: 0 };
+      state.activeSession.charLoot[charId][field] = Math.max(0, Number(val) || 0);
+    };
+
+    window.updateSessionMatLoot = (group, key, val) => {
+      if (!state.activeSession) return;
+      if (!state.activeSession[group]) state.activeSession[group] = {};
+      state.activeSession[group][key] = Math.max(0, Number(val) || 0);
+    };
+
+    window.cancelScenarioSession = () => {
+      if (!confirm(lang === "zh" ? "確定要取消目前冒險場次嗎？未套用的輸入將會清除。" : "Cancel the current adventuring session?")) return;
+      state.activeSession = {
+        active: false, scenarioNum: "", charLoot: {},
+        resLoot: { Lumber: 0, Metal: 0, Hide: 0 },
+        herbLoot: { Arrowvine: 0, Axenut: 0, Corpsecap: 0, Flamefruit: 0, Rockroot: 0, Snowthistle: 0 }
+      };
+      renderActiveSession();
+      persistState();
+    };
+
+    window.finishScenarioSession = () => {
+      const sess = state.activeSession;
+      if (!sess || !sess.active) return;
+
+      // Apply XP & Coins to each character and recalculate level
+      const charLoot = sess.charLoot || {};
+      (state.characters || []).forEach(c => {
+        const gain = charLoot[c.id];
+        if (!gain) return;
+        const addXp = Number(gain.xp) || 0;
+        const addGold = Number(gain.gold) || 0;
+        if (addXp > 0 || addGold > 0) {
+          c.xp = Math.max(0, (Number(c.xp) || 0) + addXp);
+          c.gold = Math.max(0, (Number(c.gold) || 0) + addGold);
+          c.level = calcLevelFromXp(c.xp);
+        }
+      });
+
+      // Apply Materials & Herbs to Outpost supply
+      for (const [k, v] of Object.entries(sess.resLoot || {})) {
+        const amt = Number(v) || 0;
+        if (amt > 0) state.resources[k] = (state.resources[k] || 0) + amt;
+      }
+      for (const [h, v] of Object.entries(sess.herbLoot || {})) {
+        const amt = Number(v) || 0;
+        if (amt > 0) state.herbs[h] = (state.herbs[h] || 0) + amt;
+      }
+
+      // Update Last Scenario Played so Conclusion box refreshes immediately
+      const scNum = String(sess.scenarioNum || "");
+      const scObj = (state.scenarios || []).find(s => String(s.num) === scNum);
+      if (scObj) {
+        scObj.status = "cleared";
+        state.lastScenario = {
+          num: scNum,
+          title: `${scObj.en} / ${scObj.zh}`,
+          result: "Victory",
+          date: new Date().toISOString().slice(0, 10),
+          summary: lang === "zh" ? `完成劇本 #${scNum} 並自動套用角色經驗、金幣與哨站戰利品。` : `Cleared Scenario #${scNum} and applied XP, coins, and loot.`
+        };
+      }
+
+      state.activeSession = {
+        active: false, scenarioNum: "", charLoot: {},
+        resLoot: { Lumber: 0, Metal: 0, Hide: 0 },
+        herbLoot: { Arrowvine: 0, Axenut: 0, Corpsecap: 0, Flamefruit: 0, Rockroot: 0, Snowthistle: 0 }
+      };
+      renderAll();
+      persistState();
+      alert(lang === "zh" ? `✅ 已完成劇本 #${scNum}，所有戰利品已套用至角色與哨站！` : `✅ Finished Scenario #${scNum}! All loot applied.`);
+    };
+
     // ==================== 1. OVERVIEW: TEXT & CARD IMAGE EVENT + 3-VOTER SYSTEM ====================
+
     window.toggleEventCardImage = () => {
       forceShowEventCard = !forceShowEventCard;
       renderEventVoting();
@@ -1957,35 +2266,73 @@
       return (it && it.cost) ? it.cost : { gold: 0, res: {}, herbs: {} };
     }
 
+    function getReqItemsArray(costObj) {
+      if (!costObj) return [];
+      if (Array.isArray(costObj.reqItems) && costObj.reqItems.length) {
+        return costObj.reqItems.map(r => String(r).replace(/^item-/i, "").trim().toLowerCase()).map(s => {
+          const m = s.match(/^(\d+)([a-z]?)$/);
+          return m ? m[1].padStart(3, "0") + m[2] : s;
+        });
+      }
+      if (costObj.reqItem) {
+        const s = String(costObj.reqItem).replace(/^item-/i, "").trim().toLowerCase();
+        const m = s.match(/^(\d+)([a-z]?)$/);
+        return [m ? m[1].padStart(3, "0") + m[2] : s];
+      }
+      return [];
+    }
+
     function getChainedItemCost(itemNum, buyerChar = null) {
-      const visited = new Set();
-      const total = { gold: 0, res: {}, herbs: {} };
-      const chain = [];
       const directCost = getEffectiveItemCost(itemNum);
+      const ownedPool = buyerChar ? [...(buyerChar.itemNums || [])].map(x => String(x).toLowerCase()) : [];
+      const consumedOwned = [];
+      const netCost = { gold: 0, res: {}, herbs: {} };
+      const fullCost = { gold: 0, res: {}, herbs: {} };
+      const directReqItems = getReqItemsArray(directCost);
 
-      // Check if buyer directly owns the immediate prerequisite item
-      const ownsImmediateReq = !!(directCost.reqItem && buyerChar && (buyerChar.itemNums || []).includes(directCost.reqItem));
-
-      function accumulate(numStr) {
-        const clean = String(numStr).replace(/^item-/i, "").padStart(3, "0");
-        if (visited.has(clean)) return;
-        visited.add(clean);
-        chain.unshift(clean);
-        const c = getEffectiveItemCost(clean);
-        total.gold += (Number(c.gold) || 0);
+      function addTo(target, c) {
+        target.gold += (Number(c.gold) || 0);
         for (const [rk, rv] of Object.entries(c.res || {})) {
-          if (rv > 0) total.res[rk] = (total.res[rk] || 0) + Number(rv);
+          if (rv > 0) target.res[rk] = (target.res[rk] || 0) + Number(rv);
         }
         for (const [hk, hv] of Object.entries(c.herbs || {})) {
-          if (hv > 0) total.herbs[hk] = (total.herbs[hk] || 0) + Number(hv);
-        }
-        if (c.reqItem) {
-          accumulate(c.reqItem);
+          if (hv > 0) target.herbs[hk] = (target.herbs[hk] || 0) + Number(hv);
         }
       }
 
-      accumulate(itemNum);
-      return { directCost, totalCost: total, chain, ownsImmediateReq };
+      // Compute full base cost from scratch (including all prerequisites recursively)
+      function accumulateFull(numStr, depth = 0) {
+        if (depth > 8) return;
+        const clean = String(numStr).replace(/^item-/i, "").toLowerCase();
+        const c = getEffectiveItemCost(clean);
+        addTo(fullCost, c);
+        for (const req of getReqItemsArray(c)) {
+          accumulateFull(req, depth + 1);
+        }
+      }
+      accumulateFull(itemNum, 0);
+
+      // Compute net cost considering items the buyer already owns
+      function accumulateNet(numStr, isRoot = false, depth = 0) {
+        if (depth > 8) return;
+        const clean = String(numStr).replace(/^item-/i, "").toLowerCase();
+        if (!isRoot) {
+          const ownIdx = ownedPool.indexOf(clean);
+          if (ownIdx > -1) {
+            ownedPool.splice(ownIdx, 1);
+            consumedOwned.push(clean);
+            return;
+          }
+        }
+        const c = getEffectiveItemCost(clean);
+        addTo(netCost, c);
+        for (const req of getReqItemsArray(c)) {
+          accumulateNet(req, false, depth + 1);
+        }
+      }
+      accumulateNet(itemNum, true, 0);
+
+      return { directCost, totalCost: fullCost, netCost, consumedOwned, directReqItems };
     }
 
     function canAffordCostBundle(costObj, buyerChar) {
@@ -2002,11 +2349,8 @@
 
     function canAffordItem(item, buyerChar) {
       if (!buyerChar) return false;
-      const { directCost, totalCost, ownsImmediateReq } = getChainedItemCost(item.num, buyerChar);
-      if (ownsImmediateReq) {
-        return canAffordCostBundle(directCost, buyerChar);
-      }
-      return canAffordCostBundle(totalCost, buyerChar);
+      const { netCost } = getChainedItemCost(item.num, buyerChar);
+      return canAffordCostBundle(netCost, buyerChar);
     }
 
     function formatCostObjText(costObj) {
@@ -2022,17 +2366,18 @@
     }
 
     function formatItemCostBadge(item, buyerChar) {
-      const { directCost, totalCost, chain, ownsImmediateReq } = getChainedItemCost(item.num, buyerChar);
-      if (chain.length <= 1) {
+      const { directCost, totalCost, netCost, consumedOwned, directReqItems } = getChainedItemCost(item.num, buyerChar);
+      if (!directReqItems.length) {
         return formatCostObjText(directCost);
       }
-      const chainLabel = chain.map(n => `#${n}`).join(" → ");
-      const directStr = formatCostObjText(directCost);
+      const reqLabel = directReqItems.map(n => `#${n}`).join(" + ");
+      const netStr = formatCostObjText(netCost);
       const totalStr = formatCostObjText(totalCost);
-      if (ownsImmediateReq) {
-        return `${lang === "zh" ? "升級價" : "Upgrade"} (含 #${directCost.reqItem}): ${directStr} | ${lang === "zh" ? "全套總計" : "Full Total"}: ${totalStr}`;
+      if (consumedOwned.length > 0) {
+        const ownedLabel = consumedOwned.map(n => `#${n}`).join(" + ");
+        return `${lang === "zh" ? "需前置" : "Requires"} ${reqLabel} | ${lang === "zh" ? "已有" : "Owned"} ${ownedLabel} → ${lang === "zh" ? "差額" : "Net"}: ${netStr}`;
       }
-      return `${lang === "zh" ? "全套合成總計" : "Total Craft"} (${chainLabel}): ${totalStr}`;
+      return `${lang === "zh" ? "需前置" : "Requires"} ${reqLabel} | ${lang === "zh" ? "全套總計" : "Full Total"}: ${totalStr}`;
     }
 
     window.renderShop = () => {
@@ -2141,19 +2486,19 @@
       const it = GD.items[String(itemNum).toLowerCase()];
       if (!buyer || !it || !canAffordItem(it, buyer)) return;
 
-      const { directCost, totalCost, ownsImmediateReq } = getChainedItemCost(it.num, buyer);
-      const costToCharge = ownsImmediateReq ? directCost : totalCost;
-
-      buyer.gold = Math.max(0, (buyer.gold || 0) - (costToCharge.gold || 0));
-      for (const [rKey, rAmt] of Object.entries(costToCharge.res || {})) {
+      const { netCost, consumedOwned } = getChainedItemCost(it.num, buyer);
+      buyer.gold = Math.max(0, (buyer.gold || 0) - (netCost.gold || 0));
+      for (const [rKey, rAmt] of Object.entries(netCost.res || {})) {
         state.resources[rKey] = Math.max(0, (state.resources[rKey] || 0) - rAmt);
       }
-      for (const [hKey, hAmt] of Object.entries(costToCharge.herbs || {})) {
+      for (const [hKey, hAmt] of Object.entries(netCost.herbs || {})) {
         state.herbs[hKey] = Math.max(0, (state.herbs[hKey] || 0) - hAmt);
       }
-      if (ownsImmediateReq && directCost.reqItem && buyer.itemNums) {
-        const reqIdx = buyer.itemNums.indexOf(directCost.reqItem);
-        if (reqIdx > -1) buyer.itemNums.splice(reqIdx, 1);
+      if (consumedOwned.length && buyer.itemNums) {
+        consumedOwned.forEach(reqCode => {
+          const reqIdx = buyer.itemNums.findIndex(x => String(x).toLowerCase() === reqCode);
+          if (reqIdx > -1) buyer.itemNums.splice(reqIdx, 1);
+        });
       }
       if (!buyer.itemNums) buyer.itemNums = [];
       buyer.itemNums.push(it.num);
@@ -2189,8 +2534,12 @@
               if (!/^\d{3}$/.test(num)) continue;
               const unlockedYes = (cols[4] || "").toLowerCase() === "yes";
               if (unlockedYes) state.unlockedItems[num] = true;
-              const reqRaw = (cols[15] || "").replace(/^item-/i, "").trim();
-              const reqItem = reqRaw ? reqRaw.padStart(3, "0") : "";
+              const reqRaw = (cols[15] || "").trim();
+              const reqItems = [...reqRaw.matchAll(/(?:item[-_\s]*)?(\d{1,3}[a-zA-Z]?)/gi)].map(m => {
+                const mm = m[1].match(/^(\d+)([a-zA-Z]?)$/);
+                return mm ? mm[1].padStart(3, "0") + mm[2].toLowerCase() : m[1].toLowerCase();
+              });
+              const reqItem = reqItems[0] || "";
               state.customItemCosts[num] = {
                 gold: Number(cols[5]) || 0,
                 res: {
@@ -2206,7 +2555,7 @@
                   Rockroot: Number(cols[13]) || 0,
                   Snowthistle: Number(cols[14]) || 0
                 },
-                ...(reqItem ? { reqItem } : {})
+                ...(reqItems.length ? { reqItems, reqItem } : {})
               };
               updatedCount++;
             }
