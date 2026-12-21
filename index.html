@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='C2MjHSzHODfnrIUVbGb5Bw==' src='https://contribution.usercontent.google.com/V9_U2WQAm_NFGnFa_EX6qDvgVPWTB2N3Vj-isp_qgrGGLpiQlxx6JYUjtWi0q6hzVS9Bf0NIz9Mm7j15USUtxPDRFJp5C19S_5mcqhSBfjsLl6PHcDTXhJ80UVlrqimsqmToH5snok-hmHPxK0qNzkfwHS_C9kq_ZmFKVebn1BUqAB4Cp20mI-TKds7WK8oQ_vvF0dE_5BIY-4lfe8BIgiYZ-6drzwE7uZQEM3L3mGszKVvXd9APQGdR1wXh2LrvmfPt-lrf29Yxa476_fdWS0DXp2IZu6hY8BSB8DECOws4CDQQ4RH_Erjpf7tU8R-QoUwMrDPJy9sAkk92Ip7-z-3P61wnT52Ppg2vq7ZLW2dKq46wO8SNQEq5-Pq8uLbr1rm_MhvcU-jLftWvwZTS9Em5nRQQXQPQ5s3fqQiIntX08o_q34G99oheVhWRjrNGoWVXrpqMSJh8nKBoyCmcpU1nAvEX8iMJ1PZ-dsShVzbDN60e80cMU_S4fN0qnXppl-OQUSQ7Q6g9g_lv4-Rjh0WzG80OJ11hJLCEblioysBmSCNCmZAcncwmdEUOn8E7M-xOb4Ex2I63lt3v7y5b-ZBMkuwFpxmUU2c4q1U31f2-eyRTn-2aExehvs9_0SVItkQCU_BGqQWzkp_u_eM5zSUXVp3hJuuftPCSz1ZEr6j12GxHkg5n4CM3RBSPOi_AexvV0naVfBp68w_rAw'></script>
+<head><script type='text/javascript' nonce='Hz7CluK+sqmVwLjjkdfjjA==' src='https://contribution.usercontent.google.com/HUQVcQAC-3F3Df-Jkk7h7CAVG49Mem8ZYcbhJbA9oE8WUv_jwSqWL90dVONIpKS7IOysWu9SKzagk2LJNi0vE1Mb9zJpTz5TjiXbKUOPbgn96mGH6jfU0a5BYnxBi_k9jKmYoO83Fq_yScx4XrzEBiccOxB0dadFHic7RlDNQ6IiWPypVr8_XyNqOsDE2VHYFMcFlYQUW7XIDmkdiCZaoRY2aweIAMNpB4bOTpjpURbBImWA9opt0ZAl412kAmcenoJj0xBZX-LVyelmOlly7qAHV-SYgYjcOXmxrdT5A-DLbbiXwXZiHXsUo1Pw6fR8ltYxs4YeMmUVo2vHuWQekGHRzu0dr3SCRnIXPp6zzN_IcUVcF7me_goPhBS0VjPRSFOp0KGPJl1YeTGBOXIHV8S6Jz0aE4GGaNk0EclOBq-Ywh3nYwzkufC0bnfCrIN_ogvq3ywPjC3DcFGDnJnk3oUxWCTT1pMzNnCGywxdSeDO1HSg43EjkbaO1xbh63sVMZc8TFea-ZtzPrXr-ebcbyWT6U8Sp6e-SNE5972lp5jcyJJkPXxVaA3kr2gPkF6camulyBD5OkiW5mG5nT_dafa6aFDLQC3FlhAF6c23CyGNBLBK-ewc3TQ476JRoBh5S6ZsW_MQreRijJmSZeDgcUv388zNY8OMW7IZtN5DoHInlpDqQXfcnKmqK6raTH-3QvaHAXtQViBho56a9Q'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -877,6 +877,56 @@
           <button type="submit" class="ice-btn-primary px-4 py-2 rounded-lg text-xs font-semibold">儲存</button>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- Item Action Modal (Preview / Sell / Distill Potion) -->
+  <div id="itemActionModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 backdrop-blur-sm">
+    <div class="ice-card rounded-2xl max-w-lg w-full border border-sky-300/40 shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-sky-300/15 flex items-start justify-between gap-3">
+        <div>
+          <span id="itemActionBadge" class="text-[11px] font-bold uppercase tracking-wider text-cyan-300">Item</span>
+          <h3 id="itemActionTitle" class="font-fantasy text-xl font-bold text-white mt-0.5">Item Name</h3>
+          <p id="itemActionOwner" class="text-xs text-sky-200/80 mt-0.5"></p>
+        </div>
+        <button onclick="closeModal('itemActionModal')" class="text-sky-200 hover:text-white text-xl px-1">✕</button>
+      </div>
+      <div class="p-5 space-y-4 max-h-[80vh] overflow-y-auto">
+        <div class="flex justify-center">
+          <img id="itemActionImg" src="" onclick="openImageLightbox(this.src)" alt="Item Card" class="max-h-60 w-auto rounded-xl border border-sky-300/35 shadow-lg cursor-zoom-in" />
+        </div>
+
+        <!-- Sell Item Panel -->
+        <div class="ice-subcard p-3.5 rounded-xl space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="itemSellHeading" class="text-xs font-bold uppercase tracking-wider text-amber-300">💰 Sell Item</span>
+            <span id="itemSellGoldBadge" class="px-2.5 py-0.5 rounded bg-amber-400/20 border border-amber-400/35 text-amber-200 text-xs font-bold">+0 G</span>
+          </div>
+          <p id="itemSellBreakdown" class="text-xs text-sky-100/90 leading-relaxed"></p>
+          <button type="button" onclick="confirmSellItem()" id="itemSellConfirmBtn" class="w-full py-2 px-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-bold shadow transition">
+            💰 出售並獲得金幣 (Sell Item)
+          </button>
+        </div>
+
+        <!-- Distill Potion Panel (Shown for Potions #083–#119) -->
+        <div id="itemDistillPanel" class="hidden ice-subcard p-3.5 rounded-xl space-y-2.5 border border-emerald-400/35 bg-emerald-950/20">
+          <div class="flex items-center justify-between gap-2">
+            <span id="itemDistillHeading" class="text-xs font-bold uppercase tracking-wider text-emerald-300">⚗️ Distill Potion (Alchemist Lvl 3)</span>
+            <span id="itemDistillStatusBadge" class="px-2 py-0.5 rounded text-[10px] font-bold"></span>
+          </div>
+          <p id="itemDistillDesc" class="text-xs text-emerald-100/90 leading-relaxed"></p>
+          <div>
+            <label id="itemDistillHerbLbl" class="block text-[11px] font-semibold text-emerald-200 mb-1">選擇要回收的 1 個草藥（加入哨站庫存）：</label>
+            <select id="itemDistillHerbSelect" class="ice-input w-full rounded-lg px-3 py-2 text-xs sm:text-sm font-semibold"></select>
+          </div>
+          <button type="button" onclick="confirmDistillPotion()" id="itemDistillConfirmBtn" class="w-full py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow transition">
+            ⚗️ 蒸餾並獲得 1 個草藥 (Distill Potion)
+          </button>
+        </div>
+      </div>
+      <div class="p-3.5 border-t border-sky-300/15 flex justify-end bg-[#04101e]/70">
+        <button onclick="closeModal('itemActionModal')" class="px-4 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-200 text-xs font-semibold">關閉 (Close)</button>
+      </div>
     </div>
   </div>
 
@@ -2017,12 +2067,13 @@
         const prevXp = XP_THRESHOLDS[Math.max(0, c.level - 1)];
         const xpPct = c.level >= 9 ? 100 : Math.min(100, Math.max(0, Math.round(((c.xp - prevXp) / Math.max(1, nextXp - prevXp)) * 100)));
 
-        const itemsHtml = itemNums.length ? itemNums.map(num => {
+        const itemsHtml = itemNums.length ? itemNums.map((num, iIdx) => {
           const it = GD.items[String(num).toLowerCase()];
           if (!it) return `<span class="px-2 py-1 rounded bg-slate-800 text-xs text-sky-200">#${esc(num)}</span>`;
           const itLabel = lang === "zh" ? `#${it.num} ${it.zh}` : `#${it.num} ${it.en}`;
+          const isPot = isPotionItem(it);
           return `
-            <button type="button" onclick="openImageLightbox('${esc(it.front)}')" title="點擊預覽道具卡圖" class="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-sky-900/70 hover:bg-sky-800 border border-sky-400/35 text-xs text-sky-100 transition">
+            <button type="button" onclick="openItemActionModal('${esc(c.id)}', ${iIdx})" title="${lang === 'zh' ? '點擊查看、出售或蒸餾此道具' : 'Click to preview, sell, or distill this item'}" class="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-sky-900/70 hover:bg-sky-800 border ${isPot ? 'border-emerald-400/40' : 'border-sky-400/35'} text-xs text-sky-100 transition">
               <img src="${esc(it.front)}" alt="${esc(it.num)}" class="w-5 h-6 rounded object-cover border border-sky-300/40 shrink-0" />
               ${getSlotSvg(it.slot)}
               <span>${esc(itLabel)}</span>
@@ -2938,6 +2989,185 @@ ${p.conclusionEn || p.conclusionZh}`;
           ? "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-sky-400 text-slate-950 shadow transition"
           : "nav-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-sky-100 hover:bg-sky-900/50 transition";
       });
+    };
+
+    // ==================== 2B. SELL ITEM & DISTILL POTION (ALCHEMIST LVL 3) ====================
+    let activeItemAction = { charId: null, itemIndex: -1, itemNum: "" };
+
+    function isPotionItem(it) {
+      if (!it) return false;
+      const n = Number(it.numInt || String(it.num).replace(/[^0-9]/g, ""));
+      return n >= 83 && n <= 119;
+    }
+
+    function getAlchemistLevel() {
+      const bldgs = state.buildings || [];
+      let maxLvl = 0;
+      bldgs.forEach(b => {
+        if (String(b.num) === "35") {
+          maxLvl = Math.max(maxLvl, Number(b.level) || 0);
+        }
+      });
+      return maxLvl;
+    }
+
+    function calculateItemSellValue(itemNum) {
+      const cost = getEffectiveItemCost(itemNum) || { gold: 0, res: {}, herbs: {} };
+      const goldCost = Number(cost.gold) || 0;
+      const resCount = Object.values(cost.res || {}).reduce((acc, v) => acc + (Number(v) || 0), 0);
+      const herbCount = Object.values(cost.herbs || {}).reduce((acc, v) => acc + (Number(v) || 0), 0);
+      const reqList = getReqItemsArray(cost);
+      const componentCount = resCount + herbCount + reqList.length;
+
+      if (goldCost > 0 && componentCount === 0) {
+        const value = Math.floor(goldCost / 2);
+        return {
+          gold: value,
+          isPurchasable: true,
+          breakdown: lang === "zh"
+            ? `購買型道具（標價 ${goldCost} 金幣）：出售獲得一半金額（無條件捨去）= ${value} 金幣。`
+            : `Purchasable item (listed cost ${goldCost} Gold): gain half rounded down = ${value} Gold.`
+        };
+      }
+      if (componentCount > 0) {
+        const value = componentCount * 2;
+        const parts = [];
+        if (resCount > 0) parts.push(`${resCount} ${lang === "zh" ? "資源" : "resource(s)"}`);
+        if (herbCount > 0) parts.push(`${herbCount} ${lang === "zh" ? "草藥" : "herb(s)"}`);
+        if (reqList.length > 0) parts.push(`${reqList.length} ${lang === "zh" ? "前置道具" : "required item(s)"}`);
+        return {
+          gold: value,
+          isPurchasable: false,
+          breakdown: lang === "zh"
+            ? `打造型道具 / 藥水（${parts.join(" + ")} = ${componentCount} 項材料）：每項固定 2 金幣（不計算前置道具金幣半價）= ${value} 金幣。`
+            : `Craftable item / potion (${parts.join(" + ")} = ${componentCount} component(s)): flat 2 Gold per listed component (no half gold value from constituent items) = ${value} Gold.`
+        };
+      }
+      return {
+        gold: 0,
+        isPurchasable: false,
+        breakdown: lang === "zh"
+          ? "無標記購買價格或打造材料，出售獲得 0 金幣。"
+          : "No listed gold cost or crafting components; sell value is 0 Gold."
+      };
+    }
+
+    window.openItemActionModal = (charId, itemIndex) => {
+      const c = (state.characters || []).find(x => x.id === charId);
+      if (!c || !Array.isArray(c.itemNums) || itemIndex < 0 || itemIndex >= c.itemNums.length) return;
+      const itemNum = String(c.itemNums[itemIndex]);
+      const it = GD.items[itemNum.toLowerCase()];
+      if (!it) return;
+
+      activeItemAction = { charId, itemIndex, itemNum: it.num };
+      document.getElementById("itemActionBadge").textContent = `#${it.num} • ${(it.slot || "").toUpperCase()}`;
+      document.getElementById("itemActionTitle").textContent = lang === "zh" ? `${it.zh} (${it.en})` : `${it.en} (${it.zh})`;
+      document.getElementById("itemActionOwner").textContent = lang === "zh"
+        ? `持有者：${c.name} (${c.player}) • 目前金幣：${c.gold} G`
+        : `Owner: ${c.name} (${c.player}) • Current Gold: ${c.gold} G`;
+      document.getElementById("itemActionImg").src = it.front || "";
+
+      // Sell info
+      const sellInfo = calculateItemSellValue(it.num);
+      document.getElementById("itemSellHeading").textContent = lang === "zh" ? "💰 出售道具 (Sell Item)" : "💰 Sell Item";
+      document.getElementById("itemSellGoldBadge").textContent = `+${sellInfo.gold} G`;
+      document.getElementById("itemSellBreakdown").textContent = sellInfo.breakdown;
+      document.getElementById("itemSellConfirmBtn").textContent = lang === "zh"
+        ? `💰 出售道具並獲得 ${sellInfo.gold} 金幣`
+        : `💰 Sell Item for ${sellInfo.gold} Gold`;
+
+      // Distill Potion panel (for potions #083–#119)
+      const distillPanel = document.getElementById("itemDistillPanel");
+      if (isPotionItem(it)) {
+        distillPanel.classList.remove("hidden");
+        const alchLvl = getAlchemistLevel();
+        const canDistill = alchLvl >= 3;
+        document.getElementById("itemDistillHeading").textContent = lang === "zh"
+          ? "⚗️ 蒸餾藥水 (Distill Potion)"
+          : "⚗️ Distill Potion";
+
+        const badgeEl = document.getElementById("itemDistillStatusBadge");
+        badgeEl.textContent = canDistill
+          ? (lang === "zh" ? `煉金術士 Lvl ${alchLvl} ✓` : `Alchemist Lvl ${alchLvl} ✓`)
+          : (lang === "zh" ? `需煉金術士 Lvl 3 (目前 Lvl ${alchLvl})` : `Needs Alchemist Lvl 3 (Now Lvl ${alchLvl})`);
+        badgeEl.className = canDistill
+          ? "px-2 py-0.5 rounded bg-emerald-500/25 text-emerald-200 text-[10px] font-bold"
+          : "px-2 py-0.5 rounded bg-slate-800 text-slate-400 text-[10px] font-bold";
+
+        document.getElementById("itemDistillDesc").textContent = lang === "zh"
+          ? "歸還此藥水卡至供應區（不獲得金幣），並從該藥水任一已揭露配方中選擇 1 個草藥加入城市庫存（3 草藥藥水亦僅獲得 1 個草藥）。"
+          : "Return this potion card to the supply (0 Gold gained) and choose 1 herb from any revealed formula on the Alchemy Chart to add to the city supply (3-herb potions also yield 1 herb).";
+        document.getElementById("itemDistillHerbLbl").textContent = lang === "zh"
+          ? "選擇要加入哨站庫存的 1 個草藥："
+          : "Select 1 herb to add to the city supply:";
+
+        const cost = getEffectiveItemCost(it.num) || {};
+        const recipeHerbs = Object.keys(cost.herbs || {}).filter(h => (cost.herbs[h] || 0) > 0);
+        const allHerbs = Object.keys(HERB_LABELS);
+        const orderedHerbs = [...recipeHerbs, ...allHerbs.filter(h => !recipeHerbs.includes(h))];
+        const sel = document.getElementById("itemDistillHerbSelect");
+        sel.innerHTML = orderedHerbs.map(h => {
+          const isRec = recipeHerbs.includes(h);
+          const lbl = HERB_LABELS[h]?.[lang] || h;
+          const tag = isRec
+            ? (lang === "zh" ? " ★ 配方草藥" : " ★ Recipe Herb")
+            : (lang === "zh" ? " (其他已揭露配方)" : " (Alt. Revealed Formula)");
+          return `<option value="${esc(h)}">${esc(lbl + tag)}</option>`;
+        }).join("");
+        sel.disabled = !canDistill;
+
+        const btn = document.getElementById("itemDistillConfirmBtn");
+        btn.disabled = !canDistill;
+        btn.className = canDistill
+          ? "w-full py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-bold shadow transition cursor-pointer"
+          : "w-full py-2 px-3 rounded-xl bg-slate-800 text-slate-500 text-xs sm:text-sm font-bold cursor-not-allowed";
+        btn.textContent = canDistill
+          ? (lang === "zh" ? "⚗️ 歸還藥水並獲得 1 個草藥 (0 金幣)" : "⚗️ Return Potion & Gain 1 Herb (0 Gold)")
+          : (lang === "zh" ? "🔒 需將煉金術士 (#35) 升至 Lvl 3" : "🔒 Upgrade Alchemist (#35) to Lvl 3");
+      } else {
+        distillPanel.classList.add("hidden");
+      }
+
+      showModal("itemActionModal");
+    };
+
+    window.confirmSellItem = () => {
+      const { charId, itemIndex, itemNum } = activeItemAction;
+      const c = (state.characters || []).find(x => x.id === charId);
+      const it = GD.items[String(itemNum).toLowerCase()];
+      if (!c || !it || !Array.isArray(c.itemNums) || itemIndex < 0 || itemIndex >= c.itemNums.length) return;
+
+      const sellInfo = calculateItemSellValue(it.num);
+      c.itemNums.splice(itemIndex, 1);
+      c.gold = (Number(c.gold) || 0) + sellInfo.gold;
+
+      closeModal("itemActionModal");
+      renderAll();
+      persistState();
+      alert(lang === "zh"
+        ? `已出售「#${it.num} ${it.zh}」，${c.name} 獲得 ${sellInfo.gold} 金幣！`
+        : `Sold #${it.num} ${it.en}. ${c.name} gained ${sellInfo.gold} Gold!`);
+    };
+
+    window.confirmDistillPotion = () => {
+      if (getAlchemistLevel() < 3) return;
+      const { charId, itemIndex, itemNum } = activeItemAction;
+      const c = (state.characters || []).find(x => x.id === charId);
+      const it = GD.items[String(itemNum).toLowerCase()];
+      const herbKey = document.getElementById("itemDistillHerbSelect")?.value;
+      if (!c || !it || !herbKey || !Array.isArray(c.itemNums) || itemIndex < 0 || itemIndex >= c.itemNums.length) return;
+
+      c.itemNums.splice(itemIndex, 1);
+      if (!state.herbs) state.herbs = {};
+      state.herbs[herbKey] = (Number(state.herbs[herbKey]) || 0) + 1;
+
+      closeModal("itemActionModal");
+      renderAll();
+      persistState();
+      const herbLbl = HERB_LABELS[herbKey]?.[lang] || herbKey;
+      alert(lang === "zh"
+        ? `已蒸餾「#${it.num} ${it.zh}」並歸還至藥水供應區，哨站獲得 1 個「${herbLbl}」（0 金幣）！`
+        : `Distilled #${it.num} ${it.en} back to the supply. City gained 1 ${herbLbl} (0 Gold)!`);
     };
 
     window.openImageLightbox = (url) => {
