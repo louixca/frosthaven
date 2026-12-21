@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='DDcwx81qxGdcdeBut2+t1Q==' src='https://contribution.usercontent.google.com/f5AJEo4PGb4sIxBgy9AMY0HokZaJOOUJD5Qfe4vTSkq9TR7PMLXcf2vpOF1m1ck9nkldv5I735aQQFivkjc0pZyMVOmHFgZFOZBTfxpMiYAoXmzPThodSLPnegt4uxn3AT5mUUYbTvX6MGeW_bTmLT4-EA79A3LqM-Ege77PeO4rRttmEPOow7gulEhBB3cLpUzc2DF2EVn194FLmmIxq4F047n14jN6skHQu5afu1GUK9FOOm9ztLdjmJZq6L5m6CGJ7JEVh-1_zEuQDwpdK9kPpwaCBwlUZpskvgr7WpGhq27zDhBdOnacNkIi597deLR1L1gnlpZTQ7V83F7jNJcwIdUHqSFvlx73Bt6GLZbTRAd0IuuQ1Acymz7AseatnUejtR7vaBGokGtKMnvObg8g9bC12ZgV0fiwzQjxAMLcIk0kJqFEH4nsTOLu4ICCa56-g4ypqo9ZBqChw-Pws06cVyrJflflcZxPDgfOjYt2uqm66YSyK-hULT4qfZY8WFTyKUHlh92HJbef_Wf_k0mlcV1AYb1y5LM2g-FR80aD0Xmsfn0eb9YIYgqdogIXYi2-O6VUO6bRazXi8G9bvEo3aXdWacYDmYdASR2GcR5uzlfCuz_pr96XmSZmLYY_iuk1TSorDRR-dFFsM-dO-7BndulDyTXW6rwQIH0i4G3eLYfKL-TO4Io5uVCDdqaN_7jSJ9Sxx0fjtSmGyw'></script>
+<head><script type='text/javascript' nonce='E2zyDj/gj2aIkgS+G3YNgQ==' src='https://contribution.usercontent.google.com/oX7CmG0uAIy-T39tAE8DVvaS5r6OBqiwocXjnDE9XtlGmgI8J2VyPfBhVYKFYLN4xYM68MgjJheLfwqnIhzM11PtScuOTufV3fTwz1NroChZ9jBo1kLj6rhipLZfAqWj725DcJM0-ooG5vFJY8bKEliYmgvmDp4hdexG2YqccpG_s3EyijTF84lCDOk6F7BFjK0mOuNuzTdOd3PvmHLmJNmonS0eLxWhzJ8bX_isK6ra7vdGMOKlmxVPE6ryPiZdtKdNfJzsmsO3Xby2B4bO5KuJAy28Yu0fenq2J8JXHekhqPVV-iq4tZZ_xFLVjs64ZlEsPuRywN7HzpTMd5Y9Q1krvlamlVVgHiFU2o1A9rPYt4GothayLDQiR4hiQ8TWF_DEh7g2U_mtbzLEOPhKLh99xN7Cx4XoGeiLHyqVQX1Af7cS4Bi1Pv5FZM1UCpL-GKJVoIwtAJD9lMKu9L0CVidgH3igRdcMYHj_cwxHNtwPu0MwR5T6lFh10L364z3hB3lXeS6Akex3acilkJUQXe2lxJgyk-1FjChdHpvGFf61XsnKLlaz0mT1Bmm7Oxk6zSTDJQs2_ML0wdgYCTpHBMsCaIGuJeEkM0TeEyxWkF3z-rKwJtBI1prphfzihCg7-zq8BJ2qqAd2Ap7t_YXbiWH66XkSsGMEPr6uZy8JdO020TVIXduP18PYMVA6vIbEs23yRc061N3Vrvgv0w'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -1749,6 +1749,9 @@
               <button onclick="startScenarioSession()" class="ice-btn-primary px-5 py-2 rounded-xl text-sm font-bold shadow transition">
                 ${lang === "zh" ? "▶ 開始冒險 (Start Scenario)" : "▶ Start Scenario"}
               </button>
+              <button onclick="startRandomScenario()" title="${lang === 'zh' ? '從已解鎖可進行劇本中隨機挑選一場開始' : 'Pick a random scenario from unlocked scenarios'}" class="px-4 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/35 border border-amber-400/45 text-amber-200 text-sm font-bold shadow transition">
+                🎲 ${lang === "zh" ? "隨機冒險" : "Random Scenario"}
+              </button>
             </div>
           </div>
         `;
@@ -1863,9 +1866,9 @@
       `;
     }
 
-    window.startScenarioSession = () => {
+    window.startScenarioSession = (overrideNum = null) => {
       const inp = document.getElementById("startScenarioNumInput");
-      const rawNum = (inp?.value || "").trim().replace(/^#/, "");
+      const rawNum = String(overrideNum !== null ? overrideNum : (inp?.value || "")).trim().replace(/^#/, "");
       if (!rawNum) {
         alert(lang === "zh" ? "請先輸入劇本編號（例如 50）！" : "Please enter a scenario number (e.g. 50)!");
         return;
@@ -1879,6 +1882,16 @@
       };
       renderActiveSession();
       persistState();
+    };
+
+    window.startRandomScenario = () => {
+      const unlocked = (state.scenarios || []).filter(s => s.status === "unlocked");
+      if (!unlocked.length) {
+        alert(lang === "zh" ? "目前沒有已解鎖可進行的劇本！請先在「劇本與地圖」解鎖劇本。" : "No unlocked scenarios available! Please unlock a scenario in the Scenario Map tab first.");
+        return;
+      }
+      const picked = unlocked[Math.floor(Math.random() * unlocked.length)];
+      window.startScenarioSession(picked.num);
     };
 
     window.updateSessionCharLoot = (charId, field, val) => {
