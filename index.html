@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="dark">
-<head><script type='text/javascript' nonce='E2zyDj/gj2aIkgS+G3YNgQ==' src='https://contribution.usercontent.google.com/oX7CmG0uAIy-T39tAE8DVvaS5r6OBqiwocXjnDE9XtlGmgI8J2VyPfBhVYKFYLN4xYM68MgjJheLfwqnIhzM11PtScuOTufV3fTwz1NroChZ9jBo1kLj6rhipLZfAqWj725DcJM0-ooG5vFJY8bKEliYmgvmDp4hdexG2YqccpG_s3EyijTF84lCDOk6F7BFjK0mOuNuzTdOd3PvmHLmJNmonS0eLxWhzJ8bX_isK6ra7vdGMOKlmxVPE6ryPiZdtKdNfJzsmsO3Xby2B4bO5KuJAy28Yu0fenq2J8JXHekhqPVV-iq4tZZ_xFLVjs64ZlEsPuRywN7HzpTMd5Y9Q1krvlamlVVgHiFU2o1A9rPYt4GothayLDQiR4hiQ8TWF_DEh7g2U_mtbzLEOPhKLh99xN7Cx4XoGeiLHyqVQX1Af7cS4Bi1Pv5FZM1UCpL-GKJVoIwtAJD9lMKu9L0CVidgH3igRdcMYHj_cwxHNtwPu0MwR5T6lFh10L364z3hB3lXeS6Akex3acilkJUQXe2lxJgyk-1FjChdHpvGFf61XsnKLlaz0mT1Bmm7Oxk6zSTDJQs2_ML0wdgYCTpHBMsCaIGuJeEkM0TeEyxWkF3z-rKwJtBI1prphfzihCg7-zq8BJ2qqAd2Ap7t_YXbiWH66XkSsGMEPr6uZy8JdO020TVIXduP18PYMVA6vIbEs23yRc061N3Vrvgv0w'></script>
+<head><script type='text/javascript' nonce='dEFnKwGAgjrcgimyYcyQlA==' src='https://contribution.usercontent.google.com/ZmmM35sM_1WlI2bmYyOuh_KiTJ-RLouONmfVxrBcYpVSt4rJzQnsBtt9pPY9YivvUWNAJ7Q2qJzJthrfD2UU-qQBb8glm_oh7fXHpumXkrJx-ho0zLL0INVPV_S33qy1BEy3PIstFBQb-7aF7jxUpaZ8Lk-HGs6C7tDTyunv1lw41Lxem6S3zIaWNG2O421U__Qyf2472wmEv3-PnJvu_exsjPB9HAMji4l88j0ufFCItb7NYhWJNmwAiRVXbUb91quTXCFjE7hbOS22iKTK4Sh-Dn7AFU-aZUgTrsEZOGimK_hEvhlSGLomPH0ORgS4oThLP8-gpM_trP0XVguLfEOgSTS_t6sOMD1M5ADn76FfqUTX8K8RPy_p0JxrWwCj19aHd7wwbNjWgcWldZsCHQnl9TeDhvjRSPUGBCi9JsNoJ-QitRNn2cMSinwZUndkkmLEdsdzRE4KceqqAHuuUPT3FHwZwIxuHz5AASqS-xZmiAWk6_UjznthfMbvWd4dTQEH64zpgFcawiG7JqiU84ybrqVWxHovF6zusUlkTSbpl57ZpacRoY0FUw_ZMbJD0hLygMGvvi2CHoATckd8sZGNNKbhIiIGDGFtf__KtxK5MslVMT16n9FULPqmv9KIJTpl9jR2dccBOj3T5gAXCktClqIHSc_C10cTh1_8tarrRjHedtInMPRBEpLQieHUbK_C98T8C4ZsXMeCVg'></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Frosthaven 冰港迷城戰役追蹤器</title>
@@ -1349,10 +1349,52 @@
       el.innerHTML = `<span class="w-2 h-2 rounded-full bg-current"></span> ${status}`;
     }
 
+    function buildSlimFirestorePayload(fullState) {
+      const payload = { ...fullState };
+
+      // 1. Strip large static scenario texts (stories/conclusions already live in gamedata.js & fh-scenarios.js)
+      if (Array.isArray(fullState.scenarios)) {
+        const gdMap = {};
+        (GD.scenarios || []).forEach(s => { gdMap[String(s.num)] = s; });
+        const fullMap = {};
+        (SCENARIOS_FULL_DB || []).forEach(s => { fullMap[String(s.num)] = s; });
+
+        payload.scenarios = fullState.scenarios.map(sc => {
+          const slim = { ...sc };
+          delete slim.conclusionEn;
+          delete slim.conclusionZh;
+          delete slim.introEn;
+          delete slim.introZh;
+          delete slim.linkedSections;
+          const baseStoryEn = fullMap[String(sc.num)]?.storyEn || gdMap[String(sc.num)]?.storyEn || "";
+          const baseStoryZh = fullMap[String(sc.num)]?.storyZh || gdMap[String(sc.num)]?.storyZh || "";
+          if (!slim.storyEn || slim.storyEn === baseStoryEn) delete slim.storyEn;
+          if (!slim.storyZh || slim.storyZh === baseStoryZh) delete slim.storyZh;
+          return slim;
+        });
+      }
+
+      // 2. Only persist customEvents that actually contain user-edited text (static card URLs live in gamedata.js)
+      if (fullState.customEvents && typeof fullState.customEvents === "object") {
+        const slimEvents = {};
+        for (const [code, ev] of Object.entries(fullState.customEvents)) {
+          if (!ev) continue;
+          const hasText = ev.storyZh || ev.storyEn || ev.optAZh || ev.optAEn || ev.optBZh || ev.optBEn || ev.resAZh || ev.resAEn || ev.resBZh || ev.resBEn;
+          if (hasText) {
+            slimEvents[code] = ev;
+          }
+        }
+        payload.customEvents = slimEvents;
+      }
+
+      return payload;
+    }
+
     async function persistState() {
       setSyncBadge(lang === "zh" ? "同步儲存中..." : "Saving...", "text-amber-300");
       try {
-        await setDoc(campaignRef, state);
+        const slimPayload = buildSlimFirestorePayload(state);
+        await setDoc(campaignRef, slimPayload);
         setSyncBadge(lang === "zh" ? "雲端已即時同步" : "Live Synced", "text-emerald-300");
       } catch (err) {
         console.error(err);
